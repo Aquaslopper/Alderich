@@ -69,14 +69,18 @@ const TIMELINE = [
     text: "Word returns from Erathor: Brenna Marlow keeps sixty-one lamps on a spoken royal name, and the temple book enters a lamp as owed. At Mirrormere, Maren begins the weekly lamp tally of grey flames.",
     href: "../chronicles/the-lamp-ledgers.md", link: "The Lamp Ledgers" },
   { moon: "Thawmoon 413", title: "The first question is asked at the Hollow Quay", dread: false,
-    text: "The King asks the Far Lantern what it wants. The flame leans south, then west, then goes white; the Hand speaks “A name” into its cipher and Tola Renwick enters a name called in, not given, for the Crown. No second question is asked.",
+    text: "The King asks the Far Lantern what it wants. The flame leans south, then west, then goes white; the Hand speaks “A name” into its cipher, and Tola Renwick refuses the west's spent-name doctrine: under Aldur no name is spent, every name entered stands bound until paid. No second question is asked.",
     href: "../chronicles/the-first-question.md", link: "The First Question" },
   { moon: "Thawmoon 413", title: "An answer goes out from Alderhelm: a count, not an army", dread: true,
     text: "The Sea-Lords' Towers light west-facing; the ash-fires at Velmora turn west as the dead pass without approaching the Last Gate; grey-crown hobgoblins return with twice-weighed Embervein iron. A weekly western watch and a charge across the sea are posted.",
     href: "../chronicles/the-western-watch.md", link: "The Western Watch" },
+  { moon: "Thawmoon 413", title: "The Ward of the True Word", dread: false,
+    text: "Erathor follows false gods and knows our ink-hand watched it. Justiciar Ysolde Mark strikes their spent-name doctrine from the Crown's tally: no name is spent in Alderich; every name entered stands bound until the debt is paid. The Gullhaven moth-ledger channel is shut.",
+    href: "../chronicles/the-ward-of-the-true-word.md", link: "The Ward of the True Word" },
 ];
 
 const SCROLLS = [
+  ["the-ward-of-the-true-word.md", "The Ward of the True Word", "Thawmoon 413", "False-god wording is struck from the tally; no name is spent in Alderich."],
   ["the-first-question.md", "The First Question", "Thawmoon 413", "The King asks the Far Lantern what it wants; the answer is spoken twice."],
   ["the-western-watch.md", "The Western Watch", "Thawmoon 413", "Ash-fires turn west; twice-weighed iron below the Anvil Gate; the beacons light."],
   ["quest-the-westward-lamps.md", "Quest Scroll: The Westward Lamps", "Thawmoon 413", "Carry the Crown’s count across the Grey Weed Meridian. Do not speak a royal name."],
@@ -126,7 +130,7 @@ const QUESTS = [
     href: "../chronicles/quest-the-southern-convoy.md" },
   { posted: "Hall of the Sun · Thawmoon 413", title: "The Westward Lamps",
     charge: "Carry the tally of the first question and Maren’s grey-flame count west across the Grey Weed Meridian to Gullhaven. Read the moth-ledgers’ dark-street count and the board of our grey flames, and learn whether a sixty-second lamp has been built below the stair down and west.",
-    price: "Paid in kind from the Ravensbridge barns, plus 400 Crowns of Nightscale silver in escrow — take the silver and the Hand will ask for your answer spoken twice. Do not speak a name of Erathor’s blood royal on that shore, and do not gaze into Mirrormere on your return.",
+    price: "Paid in kind from the Ravensbridge barns, plus 400 Crowns of Nightscale silver in escrow — take the silver and the Hand will ask for your answer spoken twice. By the Ward of the True Word, bring back figures only: no western doctrine in your oath or ledger. Do not speak a name of Erathor’s blood royal on that shore, and do not gaze into Mirrormere on your return.",
     href: "../chronicles/quest-the-westward-lamps.md" },
 ];
 

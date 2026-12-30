@@ -37,6 +37,16 @@ do not edit it. Time moves by the chronicle, not by amending the seal: set every
 new turn in `chronicles/`, `codex/`, `Rival/`, `data/`, `site/` and the record
 above, and leave the Core as it was given.
 
+**Only Alderich follows the true gods; Erathor does not.** The rival kingdom
+knows our ink-hand watched it, and its wording is a vector, not merely colour.
+Keep western phrases — *"a name is spent, not borrowed,"* the **Price Law**, the
+**Oath of the Lantern**, the four **Elemental Courts** — under explicit
+attribution as false-god intelligence in `Rival/`. Never let them enter an
+Alduric oath, decree, quest charge, Rune entry, or codex of true-god lore as
+authority. In Alderich a name is **entered, bound, and kept until the debt is
+paid**; the Tithe of the Spheres and the Rune of Aldur stand, not their
+counterfeits. See [The Ward of the True Word](chronicles/the-ward-of-the-true-word.md).
+
 ## What to add
 
 The [quest scrolls](chronicles/quest-the-iron-crown.md) are open charges. The
