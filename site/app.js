@@ -20,18 +20,24 @@ const DATASETS = {
   government:{ label: "Offices",   file: "government.json",title: "Offices & Seats of Power",     icon: "♛", filter: null,
                blurb: "Fourteen seats of power — who can say yes, and who can say no. Includes the Keeper of the Tally, the Justiciar of the Rune, and the Hand that holds no office at all." },
   towns:     { label: "Towns",     file: "towns.json",     title: "Settlements of Alderich",      icon: "⌂", filter: "region",
-               blurb: "Fifteen settlements of the named realm — 106,220 souls in the towns of record. Open the Atlas to see them pinned upon the painted map." },
+               blurb: "Fifteen settlements of the named realm — 106,220 souls in the towns of record, every town with its five doors: inn, market, faith, defence. Open the Atlas to see them pinned upon the painted map." },
+  peoples:   { label: "Peoples",   file: "peoples.json",   title: "The Peoples of Alderich",      icon: "♟", filter: "region",
+               blurb: "Eight peoples by hearth, charter and custom — free houses, embervein clans, wardens, boatmen, lamp-shore folk, and the dead of the Mournlands, who remain a constituency." },
+  ruins:     { label: "Ruins",     file: "ruins.json",     title: "Ruins & Endangered Places",    icon: "☠", filter: "region",
+               blurb: "Seven endangered places rated in crowns of bone, with their defences, lawful entry, and the true price of going in. The price column is where the truth lives." },
 };
 
 const LIST_KEY = {
   spells: "spells", monsters: "monsters", artifacts: "artifacts",
   heroes: "classes", factions: "factions", towns: "towns",
   economy: "commodities", military: "units", government: "offices",
+  peoples: "peoples", ruins: "ruins",
 };
 const NAME_KEY = {
   spells: "name", monsters: "name", artifacts: "name",
   heroes: "class", factions: "name", towns: "name",
   economy: "name", military: "name", government: "name",
+  peoples: "name", ruins: "name",
 };
 
 const TIMELINE = [
@@ -203,6 +209,8 @@ function tagFor(key, it) {
   if (key === "military") return `<span class="tag">${it.region} · ${it.type || ""}</span>`;
   if (key === "government") return `<span class="tag">${it.seat}</span>`;
   if (key === "towns") return `<span class="tag">${it.region} · ${it.type}</span>`;
+  if (key === "peoples") return `<span class="tag">${it.region}</span>`;
+  if (key === "ruins") return `<span class="tag badge b-Legendary">${it.threatLabel}</span>`;
   if (key === "spells") return `<span class="tag">${it.sphere} · Tier ${it.tier}</span>`;
   return "";
 }
@@ -262,7 +270,19 @@ function openDetail(key, it, backFn) {
     add("Leader", it.leader); add("Lore", it.description);
   } else if (key === "towns") {
     add("Region", it.region); add("Type", it.type); add("Population", it.population.toLocaleString());
-    add("Notable", (it.notable || []).join(", ") || "—"); add("Lore", it.description);
+    add("Notable", (it.notable || []).join(", ") || "—");
+    if (it.services) {
+      add("Inn", it.services.inn); add("Market", it.services.market);
+      add("Faith", it.services.faith); add("Defence", it.services.defence);
+    }
+    add("Lore", it.description);
+  } else if (key === "peoples") {
+    add("Region", it.region); add("Homeland", it.homeland); add("Leader", it.leader);
+    add("Custom", it.custom); add("Saying", it.saying); add("Lore", it.description);
+  } else if (key === "ruins") {
+    add("Region", it.region); add("Threat", `<span class="badge b-Legendary">${it.threatLabel}</span>`);
+    add("Defended by", it.defence); add("Lawful entry", it.access);
+    add("Price of entry", it.price); add("Lore", it.description);
   } else if (key === "economy") {
     add("Region", it.region); add("Producer", it.producer); add("Unit", it.unit);
     add("Price", it.pricePennies > 0 ? it.pricePennies + " pennies" : "priced by the question, not the pound");
@@ -325,7 +345,7 @@ async function runGlobalSearch(q) {
   $("browse-eyebrow").textContent = "Search of the Whole Realm";
   $("browse-title").textContent = `“${q}”`;
   $("browse-blurb").textContent = hits.length
-    ? `${hits.length} ${hits.length === 1 ? "entry" : "entries"} found across the nine volumes. Choose one to read its full record.`
+    ? `${hits.length} ${hits.length === 1 ? "entry" : "entries"} found across every volume of the Codex. Choose one to read its full record.`
     : "No volume answers to that name. Try a house, a sphere, a seam, or a lamp.";
   $("filter-chips").innerHTML = "";
   searchInput.value = "";
@@ -380,7 +400,8 @@ function selectTown(t, towns) {
     <h3>${t.name}</h3>
     <p>${t.description}</p>
     <dl><dt>Population</dt><dd>${t.population.toLocaleString()}</dd>
-        <dt>Notable</dt><dd>${(t.notable || []).join(", ") || "—"}</dd></dl>
+        <dt>Notable</dt><dd>${(t.notable || []).join(", ") || "—"}</dd>
+        ${t.services ? `<dt>Inn</dt><dd>${t.services.inn}</dd><dt>Defence</dt><dd>${t.services.defence}</dd>` : ""}</dl>
     <p style="margin-top:14px"><button class="btn btn-small" id="atlas-open-codex">Open in the Codex</button></p>`;
   $("atlas-open-codex").onclick = () => openDetail("towns", t, () => { switchView("atlas"); paintAtlas(towns); });
 }
@@ -445,6 +466,13 @@ async function initLedger() {
     if (!res.ok) throw new Error(`economy.json (${res.status})`);
     tally = (await res.json()).treasury412;
     ledgerEl.querySelectorAll("input[type=checkbox]").forEach(cb => cb.addEventListener("change", renderLedger));
+    ledgerEl.querySelectorAll("[data-quarter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        ledgerQuarter = btn.dataset.quarter;
+        ledgerEl.querySelectorAll("[data-quarter]").forEach(x => x.classList.toggle("active", x === btn));
+        renderLedger();
+      });
+    });
     const stat = $("stat-tally");
     if (stat && tally.closingCoinChest !== undefined) stat.textContent = tally.closingCoinChest.toLocaleString() + " Cr";
     renderLedger();
@@ -453,9 +481,21 @@ async function initLedger() {
   }
 }
 function on(id) { const el = $(id); return el && el.checked; }
+/* Fiscal quarters of the Alderic year — shares set down in codex/finance.md
+   and mirrored in tools/tally_ledger.py. Income/expenditure are the year's
+   coin, divided as the moons actually deliver it. */
+const LEDGER_QUARTERS = {
+  "Seed-Bloom":  { income: 0.15, expense: 0.22, note: "Sowing — the levy musters, tolls thin" },
+  "Hay-Gold":    { income: 0.45, expense: 0.20, note: "Harvest — grain rent in, chest at its fullest" },
+  "Fade-Bone":   { income: 0.18, expense: 0.30, note: "The Veil & deep watch — dearest defence, least income" },
+  "Still-Frost": { income: 0.22, expense: 0.28, note: "Tally & winter — oaths renewed, debts called or rolled" },
+};
+let ledgerQuarter = "Still-Frost";
 function renderLedger() {
   if (!tally) return;
-  let coinIn = tally.incomeCoinRealised, coinOut = tally.expenditureCoin;
+  const q = LEDGER_QUARTERS[ledgerQuarter];
+  let coinIn = Math.round(tally.incomeCoinRealised * q.income);
+  let coinOut = Math.round(tally.expenditureCoin * q.expense);
   const notes = [];
   if (on("lg-seam"))     { coinIn += 5500; notes.push("the seam opens — royalty restored, and whatever sings beneath it listens harder"); }
   if (on("lg-tolls"))    { coinIn += 4020; notes.push("tolls raised a fifth — if the Council and the boatmen allow it"); }
@@ -470,12 +510,13 @@ function renderLedger() {
   const max = Math.max(coinIn, coinOut, 1);
   $("bar-in").style.width = (coinIn / max * 100) + "%";
   $("bar-out").style.width = (coinOut / max * 100) + "%";
+  const kindFlow = Math.round(tally.incomeInKind * q.income - tally.expenditureInKindSupplied * q.expense);
   let verdict;
-  if (chest >= 0) verdict = `Chest ${fmt(chest)} to spare — on paper. The barns, the bond and the Hand will still have their say before Frostmoon.`;
-  else if (chest >= -10000) verdict = `Short by ${fmt(-chest)}: the Embervein bond rolled once more, or Kerrin’s silver again — at the Hand’s renewed price.`;
-  else verdict = `Short by ${fmt(-chest)}: no tally covers this. Something must give — a toll, a seam, a muster, or a name.`;
+  if (chest >= 0) verdict = `Chest ${fmt(chest)} to spare this quarter — on paper. The barns, the bond and the Hand will still have their say before Frostmoon.`;
+  else if (chest >= -10000) verdict = `Short by ${fmt(-chest)} this quarter: the Embervein bond rolled once more, or Kerrin’s silver again — at the Hand’s renewed price.`;
+  else verdict = `Short by ${fmt(-chest)} this quarter: no tally covers this. Something must give — a toll, a seam, a muster, or a name.`;
   verdict += !notes.length
-    ? " As the Council left it: solvent in grain, empty in coin."
+    ? ` As the Council left it (${ledgerQuarter}: ${q.note.toLowerCase()}; kind stores ${kindFlow >= 0 ? "+" : ""}${kindFlow.toLocaleString()} Cr this quarter) — solvent in grain, empty in coin.`
     : " With your choices: " + notes.join("; ") + ".";
   $("ledger-verdict").textContent = verdict;
 }

@@ -34,6 +34,7 @@ When the crewless ship bearing a black scale drifted into the Hollow Quay at the
 | [`geography-and-defenses.md`](geography-and-defenses.md) | The seven regions, travel times, Aurenhold's four districts, the six outer towns, and the six dungeons & ruins with danger ratings |
 | [`magic-faith-and-relics.md`](magic-faith-and-relics.md) | Gods, Elemental Courts, seven peoples, the Price Law, the Seven Schools, six Great Artifacts, and the Bestiary |
 | [`the-dimming-and-parallels.md`](the-dimming-and-parallels.md) | Chronicle timeline, intelligence from Tales I–III, all ten tavern rumours, quest-board notices, and Alderich–Erathor parallels |
+| [`the-second-dossier.md`](the-second-dossier.md) | Frostmoon 413 additions: Tales IV–V (the sixty-one lamps, Brenna Marlow keeping the road, the stair down-and-west), their Ledger Council (lantern tax refused, Ironkin Toll Loan, Emberwatch pay advanced by Duke Cassian), a lamp entered as *owed* — and Alderich's answers: the lamp tally at Mirrormere and the Royal Ledger — see also [The Lamp Ledgers](../chronicles/the-lamp-ledgers.md) |
 
 ---
 
@@ -41,3 +42,4 @@ When the crewless ship bearing a black scale drifted into the Hollow Quay at the
 
 - Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. *Unresolved.*
 - Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. *Unresolved.*
+- Whether the lamp Erathor's temple book entered as *owed* — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. *Unresolved.* See [The Second Dossier](the-second-dossier.md).

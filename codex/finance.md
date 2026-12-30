@@ -78,6 +78,17 @@ Coin follows the moons, and so does danger:
 - **Bone-moon (Night of Nox)** — winter watches are at full pay while income is at its lowest; the Anvil Gate hired forty Iron Brothers in 412 precisely when the chest could least afford them.
 - **Stillmoon** — oaths renewed, account sealed, debts called or rolled. Whatever was not solved by harvest is solved here, on paper, or not at all.
 
+The clerks reckon the year in four fiscal quarters, and both the Royal Ledger in the living Codex and the Keeper's tools ([`tools/tally_ledger.py`](../tools/tally_ledger.py)) turn on them:
+
+| Quarter | Moons | Coin in | Coin out | Character |
+| --- | --- | ---: | ---: | --- |
+| **Seed–Bloom** | Seedmoon · Bloommoon · Greenmoon | 15% | 22% | Sowing; the levy musters; tolls thin |
+| **Hay–Gold** | Haymoon · Goldmoon · Fruitmoon | 45% | 20% | Harvest; grain rent in kind; the chest at its fullest |
+| **Fade–Bone** | Fademoon · Duskmoon · Bone-moon | 18% | 30% | The Veil and deep watch; hired swords dearest |
+| **Still–Frost** | Stillmoon · Frostmoon · Thawmoon | 22% | 28% | Tally and winter; oaths, bonds, and stores paid for |
+
+Read the table as the Treasurer reads it in Frostmoon: nearly half the year's coin arrives in one quarter, and the dearest quarter to defend is the one that pays least. Every southern crisis in this codex is, among other things, a calendar problem.
+
 ## What the Crown Cannot Do (as of Frostmoon 413)
 
 - It cannot open the Embervein seam by tally-vote: the deep seal is the clans' to hold, and the singing beneath it is not in the budget. See [The Embervein Price](../chronicles/the-embervein-price.md).
