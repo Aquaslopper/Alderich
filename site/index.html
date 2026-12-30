@@ -3,39 +3,185 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Codex of Alderich</title>
+  <title>Alderich — Royal Codex of the Tree-and-Crown</title>
+  <meta name="description" content="The living archive of the kingdom of Alderich: codex, atlas, crown, chronicle, quests and the Royal Ledger of Year 412." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <header id="topbar">
+    <button class="brand" data-view="home" aria-label="Alderich — return to the Gate">
+      <svg class="crest-svg" viewBox="0 0 64 72" role="img" aria-label="The tree-and-crown of House Alderich">
+        <path d="M32 4 L36 12 L45 7 L43 16 L54 14 L48 21 L58 24 L49 29 L55 36 L45 34 L46 43 L37 38 L36 68 L28 68 L27 38 L18 43 L19 34 L9 36 L15 29 L6 24 L16 21 L10 14 L21 16 L19 7 L28 12 Z" fill="none" stroke="#c9a24b" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M32 30 C32 40 30 47 32 58 M32 42 C26 38 22 38 18 41 M32 44 C38 40 42 40 46 43 M32 52 C27 50 23 51 20 54 M32 52 C37 50 41 51 44 54" fill="none" stroke="#c9a24b" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="32" cy="26" r="3.2" fill="#c9a24b"/>
+      </svg>
+      <span class="brand-text"><span class="brand-name">Alderich</span><span class="brand-sub">Royal Codex &middot; Fourth Age 412–413</span></span>
+    </button>
+    <nav id="wings" aria-label="Wings of the archive">
+      <button data-view="home" class="active">The Gate</button>
+      <button data-view="codex">The Codex</button>
+      <button data-view="atlas">Atlas</button>
+      <button data-view="crown">Crown &amp; Council</button>
+      <button data-view="chronicle">Chronicle</button>
+      <button data-view="quests">Quest Board</button>
+    </nav>
+    <form id="global-search-form" role="search">
+      <input id="global-search" type="search" placeholder="Search the whole realm…" autocomplete="off" aria-label="Search every volume of the codex" />
+    </form>
+  </header>
+
   <div id="app">
     <aside id="sidebar">
-      <div class="crest">&#9876;</div>
-      <h1>Alderich</h1>
-      <p class="subtitle">Royal Codex &middot; IV Age, 412</p>
-      <nav id="nav"></nav>
-      <footer class="side-foot">Scribed by the<br/>Circle of the Spheres</footer>
+      <div class="side-crest">
+        <svg class="crest-svg big" viewBox="0 0 64 72" role="img" aria-label="Tree and crown">
+          <path d="M32 4 L36 12 L45 7 L43 16 L54 14 L48 21 L58 24 L49 29 L55 36 L45 34 L46 43 L37 38 L36 68 L28 68 L27 38 L18 43 L19 34 L9 36 L15 29 L6 24 L16 21 L10 14 L21 16 L19 7 L28 12 Z" fill="none" stroke="#c9a24b" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M32 30 C32 40 30 47 32 58 M32 42 C26 38 22 38 18 41 M32 44 C38 40 42 40 46 43 M32 52 C27 50 23 51 20 54 M32 52 C37 50 41 51 44 54" fill="none" stroke="#c9a24b" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="32" cy="26" r="3.2" fill="#c9a24b"/>
+        </svg>
+        <p class="side-motto">“Know the realm<br/>before you claim it.”</p>
+        <p class="side-sub">— above the gates of Alderhelm</p>
+      </div>
+      <h2 class="side-head">The Volumes</h2>
+      <nav id="nav" aria-label="Codex volumes"></nav>
+      <div class="side-note">
+        <p><b>Year 413.</b> The chest stands at zero; the barns are full; three lines stand blank for Thornwood.</p>
+        <button class="side-cta" data-view="crown">Open the Royal Ledger</button>
+      </div>
+      <footer class="side-foot">Scribed by the Circle of the Spheres<br/>Keepers welcome — sign the record</footer>
     </aside>
 
     <main id="main">
-      <div id="home" class="view">
-        <h2>&#9876; The Archive of Alderich</h2>
-        <p class="lede">
-          Welcome, traveler, to the living codex of the kingdom of Alderich — a realm of steel,
-          sorcery, and older shadows. Browse the spells, monsters, relics, and factions of the realm,
-          drawn live from the realm's structured records — and now its inside as well: what the realm
-          makes, what the Crown spends, who holds its gates, and who can say no to its King.
-        </p>
-        <img class="map" src="../assets/map-kingdom.png" alt="Map of the kingdom of Alderich" />
-        <p class="hint">Choose a volume from the left to begin. Use the search to find any name.</p>
+      <!-- ================= THE GATE (HOME) ================= -->
+      <div id="view-home" class="view">
+        <section class="hero">
+          <img src="../assets/web/alderhelm-gate.jpg" alt="Alderhelm, the white-stone capital beneath the Hill of Crowns, with the Spire of the Circle" />
+          <div class="hero-veil"></div>
+          <div class="hero-text">
+            <p class="hero-eyebrow">The Kingdom of the Tree-and-Crown &middot; Est. Year 1 of the Fourth Age</p>
+            <h1>Alderich</h1>
+            <p class="hero-lede">A realm of white stone and grey wind — of nine spheres, forty-three lamps, and a
+              treasury solvent in grain with an empty coin chest. This archive is the kingdom itself: its
+              codex, its atlas, its crown, its chronicle, and the debts it has not yet paid.</p>
+            <div class="hero-actions">
+              <button class="btn btn-gold" data-open="spells">Open the Codex</button>
+              <button class="btn btn-ghost" data-view="atlas">View the Atlas</button>
+              <button class="btn btn-ghost" data-view="quests">Take up a Quest</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats" aria-label="The realm in figures">
+          <div class="stat"><b id="stat-years">412</b><span>years of the Crown</span></div>
+          <div class="stat"><b id="stat-souls">106,220</b><span>souls in the named towns</span></div>
+          <div class="stat"><b id="stat-volumes">9</b><span>volumes of the Codex</span></div>
+          <div class="stat"><b id="stat-tally">0 Cr</b><span>in the coin chest, Stillmoon 412</span></div>
+        </section>
+
+        <section class="wing-intro">
+          <h2>The Kingdom Inside the Legend</h2>
+          <p>Rumours and stories brought you here. Underneath them, since Frostmoon 413, stand the ledgers,
+             the muster-rolls, and the council that must pay for the story. Choose a door:</p>
+        </section>
+        <section class="feature-grid">
+          <article class="feature">
+            <img src="../assets/web/council-hall.jpg" alt="The Council of Free Houses, hands upon the tree-and-crown table" loading="lazy" />
+            <div class="feature-body"><h3>Crown &amp; Council</h3><p>Who may say yes — and who can say no to the King. Offices, charters, the Rune of Aldur, and the six open crises.</p>
+            <button class="btn btn-small" data-view="crown">Enter the Council</button></div>
+          </article>
+          <article class="feature">
+            <img src="../assets/web/last-gate.jpg" alt="The Last Gate at Barrowgate, a convoy arriving in winter" loading="lazy" />
+            <div class="feature-body"><h3>The Southern Watch</h3><p>Eleven forces, four frontiers, a levy of free men — and forty Iron Brothers paid half in iron, half in names.</p>
+            <button class="btn btn-small" data-open="military">Read the Muster-Rolls</button></div>
+          </article>
+          <article class="feature">
+            <img src="../assets/web/map-kingdom.jpg" alt="The painted map of the Kingdom of Alderich" loading="lazy" />
+            <div class="feature-body"><h3>The Atlas</h3><p>Fifteen settlements pinned upon the painted map — from the Hollow Quay to Velmora’s ruin. Pins are schematic; the Guild has not finished walking the roads.</p>
+            <button class="btn btn-small" data-view="atlas">Open the Atlas</button></div>
+          </article>
+          <article class="feature">
+            <img src="../assets/web/far-lantern.jpg" alt="The Far Lantern, burning without oil upon the quay" loading="lazy" />
+            <div class="feature-body"><h3>Relics &amp; Dread</h3><p>The Iron Crown lost, the Grey Lamp adrift, a lantern from a dying kingdom leaning south at dusk. Every relic wants something.</p>
+            <button class="btn btn-small" data-open="artifacts">Catalogue the Relics</button></div>
+          </article>
+        </section>
+
+        <section class="gallery">
+          <h2>Portraits from the Archive</h2>
+          <p class="hint">Paintings kept with the codex. Choose one to open its volume.</p>
+          <div class="gallery-grid">
+            <figure data-open="heroes"><img src="../assets/web/hero-paladin.jpg" alt="A paladin of Solvar with a blade of light" loading="lazy" /><figcaption><b>The Paladin</b><span>Heroes of the Realm</span></figcaption></figure>
+            <figure data-open="factions"><img src="../assets/web/thornwood-warden.jpg" alt="A Warden of Thornwood at the treeline" loading="lazy" /><figcaption><b>The Warden</b><span>Factions &amp; Houses</span></figcaption></figure>
+            <figure data-open="monsters"><img src="../assets/web/lich.jpg" alt="The Crowned Lich beneath a grey crown of bone" loading="lazy" /><figcaption><b>The Crowned Lich</b><span>The Bestiary</span></figcaption></figure>
+            <figure data-open="monsters"><img src="../assets/web/elder-dragon.jpg" alt="An elder dragon, firstborn of the world" loading="lazy" /><figcaption><b>The Elder Dragon</b><span>The Bestiary</span></figcaption></figure>
+            <figure data-open="artifacts"><img src="../assets/web/far-lantern.jpg" alt="The Far Lantern of Aurenhold" loading="lazy" /><figcaption><b>The Far Lantern</b><span>Artifacts of Power</span></figcaption></figure>
+            <figure data-view="atlas"><img src="../assets/web/chart-far-shore.jpg" alt="Chart of the far shore, beyond the Sea-Lords' towers" loading="lazy" /><figcaption><b>The Far Shore</b><span>The Atlas</span></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="doors">
+          <h2>Doors Left Ajar</h2>
+          <p class="hint">A finished world is a dead world. These are Alderich’s open questions — take one up.</p>
+          <div class="door-grid">
+            <a class="door" href="../chronicles/the-three-of-the-grey-wind.md"><b>The Debt of Three Lives</b><span>1,800 Crowns bound in the Rune, three blank lines, no answer from Alderhelm.</span></a>
+            <a class="door" href="../chronicles/the-counting-house.md"><b>The First Question</b><span>The Nightscale will be present when the Crown asks the Far Lantern what it wants. It has named its price.</span></a>
+            <a class="door" href="../chronicles/the-seal-of-nine.md"><b>The Broken Drawer</b><span>Seven names struck through. The last two: Vell. Elira. Unresolved.</span></a>
+            <a class="door" href="../codex/military.md"><b>Who Pays the Hobgoblins?</b><span>Grey cloth, a crown of bone, iron spent by someone. A paid enemy is a mustered one.</span></a>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= THE CODEX (BROWSE) ================= -->
+      <div id="view-codex" class="view hidden">
+        <div class="browse-head">
+          <div>
+            <p id="browse-eyebrow" class="eyebrow">The Royal Codex</p>
+            <h2 id="browse-title"></h2>
+            <p id="browse-blurb" class="blurb"></p>
+          </div>
+          <input id="search" type="search" placeholder="Search this volume…" autocomplete="off" aria-label="Search this volume" />
+        </div>
+        <div id="filter-chips" class="chips" aria-label="Filter this volume"></div>
+        <div id="results" class="results"></div>
+      </div>
+
+      <!-- ================= THE ATLAS ================= -->
+      <div id="view-atlas" class="view hidden">
+        <p class="eyebrow">Cartographers’ Guild &middot; Chartered Year 96</p>
+        <h2>The Atlas of the Realm</h2>
+        <p class="blurb">Fifteen settlements upon the painted map. Choose a pin, a region, or a name below.
+          The pins are a keeper’s schematic — the Guild leaves a door where the road ends, and has not yet walked them all.</p>
+        <div id="atlas-chips" class="chips"></div>
+        <div class="atlas-layout">
+          <div class="atlas-map">
+            <img src="../assets/web/map-kingdom.jpg" alt="Map of the Kingdom of Alderich" />
+            <div id="atlas-pins"></div>
+          </div>
+          <aside id="atlas-panel" class="atlas-panel"><p class="hint">Choose a settlement…</p></aside>
+        </div>
+        <div id="atlas-list" class="atlas-list"></div>
+      </div>
+
+      <!-- ================= CROWN & COUNCIL ================= -->
+      <div id="view-crown" class="view hidden">
+        <section class="crown-hero">
+          <img src="../assets/web/council-hall.jpg" alt="The Council of Free Houses in the Hall of the Sun" />
+          <div class="crown-hero-text">
+            <p class="eyebrow">Hall of the Sun &middot; Alderhelm</p>
+            <h2>Crown &amp; Council</h2>
+            <p>Alderich is governed by charter and oath, not by a single chain of command. The King swears at
+               Stillmoon to serve the realm before himself; the free houses consent to war and debt; the Wardens,
+               clans, boatmen and duchies each hold a refusal of their own.</p>
+          </div>
+        </section>
+        <h3 class="section-title">The Seats of Power</h3>
+        <div id="crown-offices" class="results"></div>
 
         <section id="ledger" class="ledger" aria-label="The Royal Ledger of Year 412">
           <h3>&#9876; The Royal Ledger — Year 412 Tally</h3>
-          <p class="ledger-note">
-            The kingdom inside the legend: coin, kind, and the name-price. The figures below are the
-            sealed Stillmoon tally (<a href="../codex/finance.md">Finance of the Crown</a>); the switches
-            are a keeper's “what if” for Frostmoon 413, not canon. The chest closed 412 at zero — test
-            whether your choices do better.
-          </p>
+          <p class="ledger-note">The sealed Stillmoon tally, read live from <code>data/economy.json</code>
+            (<a href="../codex/finance.md">Finance of the Crown</a>): income valued 83,500 Cr, of which only
+            41,200 Cr was coin; expenditure 73,300 Cr valued, 63,900 Cr called in coin; the chest closed at
+            <b>0</b>. The switches are a keeper’s “what if” for Frostmoon 413 — not canon.</p>
           <div class="ledger-controls">
             <label><input type="checkbox" id="lg-seam"> Open the Embervein seam in spring <span>(+5,500 Cr coin royalty — and the singing)</span></label>
             <label><input type="checkbox" id="lg-tolls"> Raise river tolls, road gates &amp; stallage a fifth <span>(needs the Council)</span></label>
@@ -48,17 +194,47 @@
             <div class="bar-row"><span>Coin in</span><div class="bar"><i id="bar-in"></i></div><b id="val-in">—</b></div>
             <div class="bar-row"><span>Coin out</span><div class="bar"><i id="bar-out"></i></div><b id="val-out">—</b></div>
           </div>
-          <p id="ledger-verdict" class="ledger-verdict">Summoning the tally&hellip;</p>
+          <p id="ledger-verdict" class="ledger-verdict">Summoning the tally…</p>
           <p class="hint">Full account: <a href="../codex/finance.md">Finance</a> &middot; <a href="../codex/economy.md">Economy</a> &middot; <a href="../codex/military.md">Military</a> &middot; <a href="../codex/politics.md">Politics</a> &middot; <a href="../chronicles/the-tally-of-stillmoon.md">The Tally of Stillmoon</a></p>
         </section>
+
+        <h3 class="section-title">The Laws That Bite</h3>
+        <div class="law-grid">
+          <div class="law"><b>Aldur Written Law</b><p>What is written holds. A spoken promise is a rumour until the clerks notch it.</p></div>
+          <div class="law"><b>The Rune of Aldur</b><p>An oath upon the law-rune binds until kept — the Crown’s own debts included.</p></div>
+          <div class="law"><b>The Dark Licence Law</b><p>Three drawers, three seals. Unlicensed Dark-working is necromancy, hunted by the Sanctum.</p></div>
+          <div class="law"><b>The Law of Thornwood</b><p>The land is the law. The Wardens license every cut and burn; no king commands in the wood.</p></div>
+          <div class="law"><b>The Veil Road Law</b><p>None travel the southern roads on the Veil. The Last Gate is barred at dusk.</p></div>
+          <div class="law"><b>The Oath-Limit</b><p>Extraordinary levies and great debts need the Council of Free Houses. A king serving the realm may not mortgage it by night.</p></div>
+        </div>
       </div>
 
-      <div id="browse" class="view hidden">
-        <div class="browse-head">
-          <h2 id="browse-title"></h2>
-          <input id="search" type="search" placeholder="Search the realm&hellip;" autocomplete="off" />
-        </div>
-        <div id="results" class="results"></div>
+      <!-- ================= CHRONICLE ================= -->
+      <div id="view-chronicle" class="view hidden">
+        <p class="eyebrow">Year 412 Record &middot; Clerks of Aldur</p>
+        <h2>The Chronicle</h2>
+        <p class="blurb">The turnings of the present year, as the clerks set them down so that no name is lost —
+           from the grey wind at the Veil to the tally-sticks cut at Frostmoon 413.</p>
+        <div id="timeline" class="timeline"></div>
+        <h3 class="section-title">Scrolls of the Archive</h3>
+        <p class="hint">Every chronicle in <code>chronicles/</code>, newest first. The full record lives in the repository.</p>
+        <div id="scrolls" class="scroll-grid"></div>
+      </div>
+
+      <!-- ================= QUEST BOARD ================= -->
+      <div id="view-quests" class="view hidden">
+        <p class="eyebrow">Posted at the Hall of the Sun &amp; the Warden’s Holt</p>
+        <h2>The Quest Board</h2>
+        <p class="blurb">Open charges of the Crown and the Wardens, Year 412–413. Sworn heroes only.
+           The price is always named. The price is never only coin.</p>
+        <div id="quest-board" class="quest-grid"></div>
+        <section class="quest-note">
+          <img src="../assets/web/far-lantern.jpg" alt="The Far Lantern leaning south at dusk" loading="lazy" />
+          <div><h3>The Standing Question</h3><p>Avran of Aurenhold waits at the Hollow Quay for the King’s answer, and the Nightscale
+             has named its price: presence when the first question is asked. Until the Council rules custody of the
+             Far Lantern, every charge below the Last Gate is undertaken in a kingdom arguing with itself.</p>
+             <a class="btn btn-small" href="../chronicles/the-counting-house.md">Read Kerrin’s Record</a></div>
+        </section>
       </div>
     </main>
   </div>

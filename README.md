@@ -21,9 +21,14 @@ gone out.
 
 Open the **Codex of Alderich** in your browser at
 **[aquaslopper.github.io/Alderich](https://aquaslopper.github.io/Alderich/)** —
-served from this repo by GitHub Pages. Browse the nine spheres, the bestiary,
-the relics, the heroes, the factions, and the towns, drawn live from the
-realm's structured records.
+served from this repo by GitHub Pages. The archive now stands as a small kingdom in itself, in six wings:
+
+- **The Gate** — Alderhelm at dawn, the realm's figures, and doors left ajar
+- **The Codex** — nine searchable volumes (spells to offices), filtered and read in full
+- **The Atlas** — fifteen settlements pinned upon the painted map, by region
+- **Crown & Council** — the seats of power, the laws that bite, and the interactive **Royal Ledger** on the sealed 412 tally
+- **The Chronicle** — the Year 412 Record as a timeline, with every scroll of the archive linked
+- **The Quest Board** — open charges on parchment, price always named
 
 To walk it from within the repository, serve the root and enter at `/site/`:
 
@@ -40,8 +45,8 @@ python3 -m http.server 8000
 | 📖 [`codex/`](codex) | The **Royal Codex** — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, the artifacts, and the calendar |
 | 📜 [`chronicles/`](chronicles) | The scrolls — decrees, legends, records, and open **quest charges**, from the Decree of Founding to the word from the far shore |
 | 🗃️ [`data/`](data) | The realm as game-data — spells, monsters, artifacts, heroes, factions, and towns, kept as structured JSON |
-| 🖼️ [`assets/`](assets) | The maps and portraiture — the kingdom map, the far-shore chart, and the faces of the realm |
-| 🌐 [`site/`](site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The small gate that opens the archive in your browser |
+| 🖼️ [`assets/`](assets) | The maps and portraiture — the kingdom map, the far-shore chart, the faces of the realm, and three new paintings: Alderhelm at dawn, the Council’s hands on the tree-and-crown table, and the Last Gate convoy. [`assets/web/`](assets/web) holds light copies for the browser; the full paintings stay here |
+| 🌐 [`site/`](site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The Royal Archive in your browser — Gate, Codex, Atlas, Crown & Council, Chronicle, and Quest Board, drawn live from the realm's records |
 | ⚔️ [`AGENTS.md`](AGENTS.md) | The **Axeon Core** — the sealed law of the world, and the keeper's charge |
 
 **New here? Take this path:**
