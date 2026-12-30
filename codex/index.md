@@ -36,4 +36,9 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[Quest Scroll: The Lantern of Mira](../chronicles/quest-the-lantern-of-mira.md)** — the charge posted at the Warden's Holt, Year 412.
 - **[Quest Scroll: The Snapped Bow](../chronicles/quest-the-snapped-bow.md)** — the charge posted at the Warden's Holt, Year 412.
 
+## Intelligence Dossiers
+Records gathered beyond the borders of Alderich and kept under guild seal:
+
+- **[The Erathor Dossier](../Rival/README.md)** — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: [Crown & Factions](../Rival/crown-and-factions.md), [Geography & Defenses](../Rival/geography-and-defenses.md), [Magic, Faith & Relics](../Rival/magic-faith-and-relics.md), and [The Dimming & Parallels](../Rival/the-dimming-and-parallels.md).
+
 > *The Codex is never finished. Scribe what you find.*
