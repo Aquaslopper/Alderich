@@ -24,6 +24,7 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md)** — Dorn's ledger of Ironhold's Bone-moon watch and the grey crown below the gate.
 - **[The Black Scale Pact](../chronicles/the-black-scale-pact.md)** — a crewless ship at Stormhaven and a warning concerning Mirrormere.
 - **[The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md)** — the Hall of the Sun's roll, with three blank lines for Thornwood.
+- **[The Far Shore](../chronicles/the-far-shore.md)** — a ship out of the western sea brings word of the kingdom of Erathor, and a lantern that will not die.
 - **[Quest Scroll: The Iron Crown](../chronicles/quest-the-iron-crown.md)** — the charge posted at the Hall of the Sun, Year 412.
 - **[Quest Scroll: The Lantern of Mira](../chronicles/quest-the-lantern-of-mira.md)** — the charge posted at the Warden's Holt, Year 412.
 

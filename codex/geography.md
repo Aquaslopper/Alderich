@@ -19,6 +19,9 @@ Alderhelm is a city of white stone and ringing bells, crowned by the **Spire of 
 ## Roads and Rivers
 The **King's Road** runs from Stormreach through Alderhelm to the edge of the Mournlands. The **Silverflow** river joins Lake Mirrormere to the sea, and is the realm's great artery of trade.
 
+## The Far Shores
+Beyond the western sea, past the last of the Sea-Lords' towers, lie shores no Alderic keel has charted. On the last night of Stillmoon, Year 412, a ship out of the west brought word of one of them: the kingdom of **Erathor**, whose capital **Aurenhold** keeps a hundred lanterns lit from a First Flame — and whose lights are dying. Whether Erathor is a true far shore or a face the Still Lake has shown us, the realm does not yet know. See [The Far Shore](../chronicles/the-far-shore.md).
+
 ## Places of Note
 - **The Eastern Ford** — a gap in Thornwood's eastern treeline where the border road crosses a shallow stream. Serrick the Ford-Keeper held it alone against the grey wind in Year 412; his knife still stands in a grey stone there. See [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md).
 - **The Lamp Shore** — the northern bank of Lake Mirrormere, where the village sets the lamps of the Veil adrift. Maren the Lampwright works beside the reeds. See [The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md).
