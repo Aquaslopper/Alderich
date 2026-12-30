@@ -1,0 +1,87 @@
+{
+  "realm": "Alderich",
+  "spheres": ["Air", "Earth", "Fire", "Water", "Spirit", "Mind", "Body", "Light", "Dark"],
+  "spells": [
+    {
+      "id": "flight-of-the-zephyr",
+      "name": "Flight of the Zephyr",
+      "sphere": "Air",
+      "tier": 3,
+      "mana": 12,
+      "description": "The caster is borne aloft on wind for the duration of the encounter.",
+      "effect": "Grants flying movement and +2 to evasion."
+    },
+    {
+      "id": "shield-of-the-mountain",
+      "name": "Shield of the Mountain",
+      "sphere": "Earth",
+      "tier": 2,
+      "mana": 8,
+      "description": "Stone rises to guard the caster or an ally.",
+      "effect": "Grants +6 armor class for 3 rounds."
+    },
+    {
+      "id": "hand-of-the-inferno",
+      "name": "Hand of the Inferno",
+      "sphere": "Fire",
+      "tier": 4,
+      "mana": 18,
+      "description": "A wreath of flame engulfs a foe.",
+      "effect": "Deals 4d6 fire damage; ignites flammable terrain."
+    },
+    {
+      "id": "veil-of-the-still-lake",
+      "name": "Veil of the Still Lake",
+      "sphere": "Water",
+      "tier": 2,
+      "mana": 7,
+      "description": "Cool waters close wounds and wash away poison.",
+      "effect": "Restores 2d8 health and clears one poison."
+    },
+    {
+      "id": "call-of-the-ancestors",
+      "name": "Call of the Ancestors",
+      "sphere": "Spirit",
+      "tier": 5,
+      "mana": 24,
+      "description": "The spirits of the fallen answer, for a price.",
+      "effect": "Summons a wraith-bound ally for 5 rounds."
+    },
+    {
+      "id": "veil-of-forgetfulness",
+      "name": "Veil of Forgetfulness",
+      "sphere": "Mind",
+      "tier": 3,
+      "mana": 11,
+      "description": "The target's recent memory is gently unmade.",
+      "effect": "Target loses recall of the last minute; bypasses non-magical guards."
+    },
+    {
+      "id": "the-heros-endurance",
+      "name": "The Hero's Endurance",
+      "sphere": "Body",
+      "tier": 2,
+      "mana": 6,
+      "description": "Flesh and will are hardened against hardship.",
+      "effect": "Grants +4 to all saves for the encounter."
+    },
+    {
+      "id": "sunlance",
+      "name": "Sunlance",
+      "sphere": "Light",
+      "tier": 4,
+      "mana": 16,
+      "description": "A spear of blessed light strikes from the heavens.",
+      "effect": "Deals 3d8 radiant damage; double vs. undead."
+    },
+    {
+      "id": "cloak-of-the-nightscale",
+      "name": "Cloak of the Nightscale",
+      "sphere": "Dark",
+      "tier": 3,
+      "mana": 13,
+      "description": "Shadow wraps the caster like a thief's cowl.",
+      "effect": "Grants invisibility to sight for 2 rounds."
+    }
+  ]
+}

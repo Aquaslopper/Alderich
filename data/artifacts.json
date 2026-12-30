@@ -1,0 +1,13 @@
+{
+  "realm": "Alderich",
+  "tiers": ["Lesser", "Greater", "Legendary"],
+  "artifacts": [
+    { "id": "iron-crown", "name": "The Iron Crown of Alderich", "tier": "Legendary", "type": "regalia", "power": "Commands the loyalty of the free houses.", "curse": null, "description": "Forged for the Unifier; lost in the Mournlands since the Lich Wars." },
+    { "id": "sunblade", "name": "Sunblade", "tier": "Greater", "type": "weapon", "power": "Burns with Solvar's light; bane of the undead.", "curse": null, "description": "A sword that never dims." },
+    { "id": "tome-first-circle", "name": "Tome of the First Circle", "tier": "Greater", "type": "grimoire", "power": "Grants one spell of any sphere per day.", "curse": null, "description": "Its pages are never the same twice." },
+    { "id": "amulet-solvar", "name": "Amulet of Solvar", "tier": "Greater", "type": "ward", "power": "Turns aside shadow; grants the saint's mercy.", "curse": null, "description": "A sun-disc of beaten gold." },
+    { "id": "mournstone", "name": "The Mournstone", "tier": "Legendary", "type": "relic", "power": "Drinks the life of the land to empower its bearer.", "curse": "Blights all soil within a league.", "description": "Heart of the Mourning, hidden in the south." },
+    { "id": "wardens-horn", "name": "The Warden's Horn", "tier": "Lesser", "type": "signal", "power": "Summons the beasts of Thornwood.", "curse": null, "description": "Carved of elder wood." },
+    { "id": "boots-traveler", "name": "Boots of the Traveler", "tier": "Lesser", "type": "footwear", "power": "Always knows the nearest road home.", "curse": null, "description": "Worn smooth by a thousand roads." }
+  ]
+}

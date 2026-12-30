@@ -1,0 +1,12 @@
+{
+  "realm": "Alderich",
+  "factions": [
+    { "id": "house-alderich", "name": "House Alderich", "type": "royal house", "alignment": "Lawful Good", "sigil": "Tree entwined with a crown", "leader": "King Aldric IV", "description": "The royal house that founded the Fourth Age and rules from Alderhelm." },
+    { "id": "circle-spheres", "name": "The Circle of the Spheres", "type": "mage guild", "alignment": "Neutral", "sigil": "Nine interlocking rings", "leader": "Archmage Vell", "description": "Chartered to govern the study of the nine spheres." },
+    { "id": "sanctum-light", "name": "The Sanctum of Light", "type": "church", "alignment": "Lawful Good", "sigil": "The Sun of Solvar", "leader": "High Matron Elira", "description": "The established faith of Alderich, worshipping Solvar and the gods of Light." },
+    { "id": "thornwood-wardens", "name": "The Thornwood Wardens", "type": "ranger order", "alignment": "Neutral Good", "sigil": "A green leaf on a longbow", "leader": "Warden Cassa", "description": "Keepers of the eastern forests, answering to no duke but the land." },
+    { "id": "nightscale", "name": "The Nightscale", "type": "thieves guild", "alignment": "Chaotic Neutral", "sigil": "A black scale", "leader": "The Faceless Hand", "description": "Traders in secrets, tolerated only so long as they spare the Crown." },
+    { "id": "iron-brotherhood", "name": "The Iron Brotherhood", "type": "mercenary company", "alignment": "True Neutral", "sigil": "Crossed swords on iron", "leader": "Captain Dreya", "description": "Sells sword and shield to the highest bidder." },
+    { "id": "mournland-cults", "name": "The Mournland Cults", "type": "death cult", "alignment": "Chaotic Evil", "sigil": "A grey crown of bone", "leader": "The Crowned Lich", "description": "Broken sects of the south serving the dead and the Mourning." }
+  ]
+}

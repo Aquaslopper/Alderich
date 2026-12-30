@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Codex of Alderich</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="crest">&#9876;</div>
+      <h1>Alderich</h1>
+      <p class="subtitle">Royal Codex &middot; IV Age, 412</p>
+      <nav id="nav"></nav>
+      <footer class="side-foot">Scribed by the<br/>Circle of the Spheres</footer>
+    </aside>
+
+    <main id="main">
+      <div id="home" class="view">
+        <h2>&#9876; The Archive of Alderich</h2>
+        <p class="lede">
+          Welcome, traveler, to the living codex of the kingdom of Alderich — a realm of steel,
+          sorcery, and older shadows. Browse the spells, monsters, relics, and factions of the realm,
+          drawn live from the realm's structured records.
+        </p>
+        <img class="map" src="/assets/map-kingdom.png" alt="Map of the kingdom of Alderich" />
+        <p class="hint">Choose a volume from the left to begin. Use the search to find any name.</p>
+      </div>
+
+      <div id="browse" class="view hidden">
+        <div class="browse-head">
+          <h2 id="browse-title"></h2>
+          <input id="search" type="search" placeholder="Search the realm&hellip;" autocomplete="off" />
+        </div>
+        <div id="results" class="results"></div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
