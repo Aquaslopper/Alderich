@@ -1,0 +1,40 @@
+# Add to the Archive
+
+*The short law for keepers. The sealed law is the [Axeon Core](AGENTS.md).*
+
+The world grows one small thread at a time. Read first; take up one thread; put
+it in the right drawer; bind it to canon; leave a door ajar; and sign the
+record.
+
+## The short version
+
+1. **Read the world first.** Open [`codex/index.md`](codex/index.md), the
+   [Year 412 Record](codex/history.md), and the scroll your thread touches.
+2. **Take one complete thread.** A town, a person, a creature, a spell, a
+   relic, a quest, a rumour, or a tale. One complete addition is worth more
+   than a rebuilt kingdom.
+3. **Put it in the right drawer.** Follow the folder you find: `codex/` for the
+   written memory, `chronicles/` for the scrolls, `data/` for the structured
+   record, `assets/` for the maps and portraits. Mirror the shape of an
+   existing file of the same kind.
+4. **Bind it to canon.** Spell existing names exactly. Place new things in the
+   world's timeline, geography, and order of power, and say how they touch what
+   is already there. Rumour is free; fact is not.
+5. **Leave a door ajar.** End with something unresolved — a question, a sealed
+   barrow, an unpaid debt, a rumour marked *Unresolved*. A finished world is a
+   dead world.
+6. **Sign the record.** Add the scroll to the [codex index](codex/index.md), set
+   the turn in the [Year 412 Record](codex/history.md), and mark the calendar
+   if it falls on a day of note.
+7. **Tend what exists.** Repair broken references, reconcile duplicate names,
+   and keep the indexes true. Maintenance keeps the world as alive as invention
+   does.
+
+## What to add
+
+The [quest scrolls](chronicles/quest-the-iron-crown.md) are open charges. The
+[Stillmoon turn](chronicles/the-far-shore.md) has left three doors standing
+open: the far lantern at the Hollow Quay, the grey lamp of Tobin, and the three
+blank lines of the royal roll. Any hand may take one.
+
+*— The Circle of the Spheres*

@@ -23,6 +23,7 @@ The roads and crypts of the realm teem with things that would eat a careless tra
 - **Grey Wight** — a Velmoran dead who still wears the grey band of the Mourning; its voice is said to be that of the last living soul it took. See [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md).
 - **Vampire** — the blooded noble of the old south.
 - **Lich** — a sorcerer who refused death; see [`assets/lich.png`](../assets/lich.png).
+- **The Crowned Lich** — the dead lord of Velmora, who gathers the banners of the fallen beneath a grey crown of bone; should he set the Iron Crown upon his brow, the free houses' loyalty bends to the grave. See [Quest Scroll: The Iron Crown](../chronicles/quest-the-iron-crown.md) and [The Barrow-Watch](../chronicles/the-barrow-watch.md).
 - **Ghoul** — a corpse-eater of the old battlefields, quick where the dead should be slow.
 - **Wraith** — a dead thing that has forgotten its body and kept its hunger.
 - **Mournland Revenant** — a Velmoran dead who marches still under the banners of the Mourning.
