@@ -77,6 +77,9 @@ const TIMELINE = [
   { moon: "Thawmoon 413", title: "The Ward of the True Word", dread: false,
     text: "Erathor follows false gods and knows our ink-hand watched it. Justiciar Ysolde Mark strikes their spent-name doctrine from the Crown's tally: no name is spent in Alderich; every name entered stands bound until the debt is paid. The Gullhaven moth-ledger channel is shut.",
     href: "../chronicles/the-ward-of-the-true-word.md", link: "The Ward of the True Word" },
+  { moon: "Thawmoon 413", title: "An Open Letter to both shores", dread: false,
+    text: "The Hall of the Sun publishes what Erathor planted and what Alderich did to counter it, nailing the letter to the gates and sending a copy west aboard the Grey Gull for the board at the Gull & Anchor. No cipher — let both shores read the same words.",
+    href: "../OPEN-LETTER.md", link: "An Open Letter from the Hall of the Sun" },
 ];
 
 const SCROLLS = [

@@ -5,6 +5,16 @@
 > 
 > Rival Kingdom: https://github.com/Aquaslopper/Erathor
 
+---
+
+## 📣 [AN OPEN LETTER FROM THE HALL OF THE SUN](OPEN-LETTER.md) — *Thawmoon 413*
+
+> **To the free houses, Wardens, boatmen, smiths, lamp-keepers and watchers of Alderich — and to Erathor, across the western sea.** *No cipher. Sent west aboard the Grey Gull to be pinned beside your board at the Gull & Anchor.*
+
+*"It was not an army that came across the western sea. It was a sentence."* Erathor knew our ink-hand watched its Lantern Road, and answered with intrusive wording — *"a name is spent, not borrowed,"* the Price Law, the Oath of the Lantern — planted in our counting-house and our posted charges. **Alderich follows the true gods; Erathor does not.** Under Aldur's Rune **no name is spent; every name entered stands bound until the debt is paid.** Justiciar Ysolde Mark and Tola Renwick struck the phrase from the Crown's tally, sealed [The Ward of the True Word](chronicles/the-ward-of-the-true-word.md), shut the Gullhaven moth-ledger channel as a conduit, and amended the Westward Lamps charge to bring back figures only. **Read the full open letter →** [OPEN-LETTER.md](OPEN-LETTER.md).
+
+---
+
 **Alderich is not a setting described in this repository. This repository _is_ Alderich.**
 
 Its files are the **Royal Codex**. Its history is the **Year 412 Record**. Its

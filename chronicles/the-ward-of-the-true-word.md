@@ -38,7 +38,7 @@ By the King's assent and the seal of Aldur, these four articles stand from this 
 3. **The second channel is shut.** The Nightscale will buy no more moth-ledger columns at the Gull & Anchor. The question our ink-hand left behind in Aurenhold — *how long does a lamp take to die?* — is declared a **conduit, not a source**; whoever answers it is writing into our records through him. [The Westward Lamps](quest-the-westward-lamps.md) is amended: the bearer brings back **figures only** — counts of dark streets, lamps and flames — and nothing phrased as law, price or doctrine.
 4. **The three blank lines answer to Aldur alone.** They will be filled, if they are filled, by the Crown paying its bound debt of three lives in coin, in kind, or in names spoken at a hearth-fire of Hesta — never by a western formula of spending a name to buy light.
 
-*Filed, not joined:* the old rule of the Hand remains that a bought secret is owned forever. That is a guild's rule, not the realm's, and the realm has now written down which law it serves.
+*Filed, not joined:* the old rule of the Hand remains that a bought secret is owned forever. That is a guild's rule, not the realm's, and the realm has now written down which law it serves. By the King's order, all of this is published unciphered in [An Open Letter from the Hall of the Sun](../OPEN-LETTER.md), read aloud in Alderhelm and sent west aboard the *Grey Gull* so that Erathor hears the answer from its own boards.
 
 ## Unresolved
 

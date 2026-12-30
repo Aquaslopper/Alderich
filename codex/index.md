@@ -1,5 +1,7 @@
 # The Royal Codex of Alderich
 
+> **📣 Posted in front of the archive:** [An Open Letter from the Hall of the Sun](../OPEN-LETTER.md) — Thawmoon 413. Read aloud in Alderhelm, posted at the Hollow Quay and the frontiers, and sent west aboard the *Grey Gull* for the board at the *Gull & Anchor*: Alderich names Erathor's intrusion openly and declares that no name is spent in this realm.
+
 The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.
 
 - **[History of the Realm](history.md)** — the Four Ages, from the Age of Myth to the reign of the Crown.
