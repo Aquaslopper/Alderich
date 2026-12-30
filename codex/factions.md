@@ -38,4 +38,12 @@ Makers and keepers of the lamps of the Veil, who work the clay and the wicks at 
 ## The Hearthkeepers
 A lay order that keeps the hearth-rite of Hesta in every village, tending the old hearths and the Hearthstone. Their elder is **Hearthkeeper Bess**; the Hearth of Hesta at Ravensbridge is their eldest shrine. See [The Hearthfire](../chronicles/the-hearthfire.md).
 
-> See the structured record in [`data/factions.json`](../data/factions.json).
+## The Aldur Clerks & the Keeper of the Tally
+
+The clerks of Aldur keep the written law, the hearth-roll, the tally-sticks and the Rune of Aldur under the Hall of the Sun. Their head is **Tola Renwick, Keeper of the Tally**, who closed the Year 412 account solvent on paper with an empty coin chest; **Justiciar Ysolde Mark** keeps the Rune, upon which the Thornwood debt of three lives now stands bound though unpaid. The clerks are believed because falsifying a tally costs the writer his hand — see [Finance](finance.md), [Politics](politics.md), and [The Tally of Stillmoon](../chronicles/the-tally-of-stillmoon.md).
+
+## The Council of Free Houses
+
+At the Renewing of Oaths the free houses lay hands upon the tree-and-crown; together they are the Council that consents to extraordinary levies, war-taxes and great debts. In Frostmoon 413 the Council sat on the Thornwood debt, the sealed Embervein seam, custody of the Far Lantern, and the southern muster — and voted only the convoy. See [Politics](politics.md) and [The Council of Free Houses](../chronicles/the-council-of-free-houses.md).
+
+> See the structured record in [`data/factions.json`](../data/factions.json); offices and seats of power in [`data/government.json`](../data/government.json).

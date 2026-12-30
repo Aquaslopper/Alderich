@@ -73,6 +73,8 @@ lanterns are dying one by one — and a far lantern that burns without oil.
 
 No one agrees on what it means. That disagreement is the story.
 
+And in Frostmoon 413 the kingdom inside the legend was finally written down: a Treasury solvent in grain with an empty coin chest, an army of charters and hired names, and a Council of Free Houses that voted the southern convoy and deferred everything else. The rumours above now have something underneath them that must pay for them, man them, and answer for them. See [Economy](codex/economy.md), [Finance](codex/finance.md), [Military](codex/military.md), and [Politics](codex/politics.md) — and try the **Royal Ledger** on the live Codex, which keeps the Year 412 tally and lets you test the choices the Council deferred.
+
 ---
 
 ## 🏛️ How this repo _lives_ as a world
