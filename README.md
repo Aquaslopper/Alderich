@@ -1,22 +1,27 @@
 # ⚜ The Archive of Alderich
 
-> *"Know the realm before you claim it."* — inscription above the gates of Alderhelm
+> *"Know the realm before you claim it."*
+> — inscription above the gates of Alderhelm
 
-Welcome, traveler, to the living archive of the kingdom of **Alderich**, a realm of steel, sorcery, and older shadows on the continent of Valmoran. This repository is not a manual — it is the **royal codex**, the gathered memory of a world: its gods, its monsters, its heroes, and the long dread of its fallen south.
+**Alderich is not a setting described in this repository. This repository _is_ Alderich.**
 
-This is a work of worldbuilding in the spirit of classic fantasy role-playing — candle-lit taverns, nine spheres of magic, dragons in the high peaks, and the slow creep of an undead south. Everything here is fiction, and everything here is *yours to expand*.
+Its files are the **Royal Codex**. Its history is the **Year 412 Record**. Its
+issues are charges posted at the Hall of the Sun. Its pull requests are scrolls
+carried to the Circle of the Spheres by travelling keepers. Every commit,
+codex page, map, and chronicle adds a stone to the realm.
 
-The Year 412 is now set down in full, and the archive has grown: word has come from beyond the western sea of the kingdom of **Erathor**, whose lanterns are dying, and whose envoy waits at the Hollow Quay.
+Welcome, traveler. Mind the grey wind, and never trust a lantern that has
+gone out.
 
-## The shelves of the archive
+---
 
-We keep the written memory in `codex/` — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, and the relics. The realm as game-data — spells, monsters, artifacts, heroes, factions, and towns — lies in `data/`. The maps and portraiture hang in `assets/`; the scrolls, from the Decree of Founding to the word from the far shore, lie in `chronicles/`; and the small gate that opens the archive in your browser stands in `site/`.
+## 🌐 The archive is live
 
-## Enter the archive
-
-The archive stands open to all travelers at the Page of the Spheres:
-
-**<https://aquaslopper.github.io/Alderich/>**
+Open the **Codex of Alderich** in your browser at
+**[aquaslopper.github.io/Alderich](https://aquaslopper.github.io/Alderich/)** —
+served from this repo by GitHub Pages. Browse the nine spheres, the bestiary,
+the relics, the heroes, the factions, and the towns, drawn live from the
+realm's structured records.
 
 To walk it from within the repository, serve the root and enter at `/site/`:
 
@@ -24,4 +29,102 @@ To walk it from within the repository, serve the root and enter at `/site/`:
 python3 -m http.server 8000
 ```
 
-*Long may the Crown hold. — Scribed by the Circle of the Spheres, Year 412 of the Fourth Age.*
+---
+
+## 🗺️ The shelves of the archive
+
+| Door | What you will find |
+| --- | --- |
+| 📖 [`codex/`](codex) | The **Royal Codex** — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, the artifacts, and the calendar |
+| 📜 [`chronicles/`](chronicles) | The scrolls — decrees, legends, records, and open **quest charges**, from the Decree of Founding to the word from the far shore |
+| 🗃️ [`data/`](data) | The realm as game-data — spells, monsters, artifacts, heroes, factions, and towns, kept as structured JSON |
+| 🖼️ [`assets/`](assets) | The maps and portraiture — the kingdom map, the far-shore chart, and the faces of the realm |
+| 🌐 [`site/`](site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The small gate that opens the archive in your browser |
+| ⚔️ [`AGENTS.md`](AGENTS.md) | The **Axeon Core** — the sealed law of the world, and the keeper's charge |
+
+**New here? Take this path:**
+
+1. Read [`chronicles/decree-of-founding.md`](chronicles/decree-of-founding.md) — the charter of the Crown, Year 1.
+2. Read [`chronicles/the-mourning.md`](chronicles/the-mourning.md) — the fall of Velmora, sung at the Veil.
+3. Read [`chronicles/the-three-of-the-grey-wind.md`](chronicles/the-three-of-the-grey-wind.md) — the three Wardens the grey wind took, and the debt Alderhelm has not answered.
+4. Read [`chronicles/the-far-shore.md`](chronicles/the-far-shore.md) — the ship out of the west, and the kingdom whose lanterns are dying.
+5. Open the [Codex](https://aquaslopper.github.io/Alderich/) and browse the Bestiary.
+6. Glance at the [quest scrolls](chronicles/quest-the-iron-crown.md) and pick a charge of your own.
+
+---
+
+## 🔥 The present dread
+
+The Year 412 of the Fourth Age is set down in full, and the realm is not at peace.
+
+On the Veil, a grey wind out of the Mournlands crossed Thornwood's eastern
+treeline and took three Wardens. One of forty-three lamps at Mirrormere burned
+grey and drifted south against the current. The third Dark licence drawer in
+the Spire of the Circle was found broken, and a leaf of the Tome of the First
+Circle bears nine names — seven struck through, the last two those of Archmage
+Vell and High Matron Elira.
+
+In the south, the dead are mustering at Velmora beneath a grey crown of bone.
+And on the last night of the year, a cog out of the western sea came into the
+Hollow Quay bearing word of **Erathor**, a kingdom across the water whose
+lanterns are dying one by one — and a far lantern that burns without oil.
+
+No one agrees on what it means. That disagreement is the story.
+
+---
+
+## 🏛️ How this repo _lives_ as a world
+
+| GitHub thing | In Alderich |
+| --- | --- |
+| **Commits** | Entries in the [Year 412 Record](codex/history.md) — dated, signed, permanent |
+| **Issues** | Charges posted at the [Hall of the Sun](chronicles/quest-the-iron-crown.md) |
+| **Pull requests** | Scrolls delivered to the Circle (see [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`.github/pull_request_template.md`](.github/pull_request_template.md)) |
+| **Releases / tags** | A new **Age** begins: `v1.0` _The Founding of the Archive_, and so on |
+| **Contributors** | Scribes of the Circle — every hand that adds a scroll, and the record keeps its name |
+| **Branches** | Roads not yet taken — _what if_ the Crown marched south? |
+| **The file tree** | The kingdom itself: every province, guild, relic, and tale in its place |
+
+A file is not finished when it is written. A town gains a new keeper when a
+chronicle needs one. A relic is only *cataloged* once someone has paid its
+price. The world grows the way a real chronicle grows: unevenly, by many
+hands, with rumours that contradict each other.
+
+---
+
+## ✍️ Add to the archive
+
+You do not need the Crown's permission. Read [`AGENTS.md`](AGENTS.md) — the
+**Axeon Core**, the sealed law of the world — and
+[`CONTRIBUTING.md`](CONTRIBUTING.md) for the short version: put the right
+scroll in the right drawer, bind it to canon, leave a door ajar, and sign the
+record.
+
+Beginners: the [quest scrolls](chronicles/quest-the-iron-crown.md) are gentle
+first charges — *invent a tavern rumour*, *name a sandbar on the Silverflow* —
+that take five minutes and last forever.
+
+---
+
+## 🗺️ The future of Alderich _(roads not yet built)_
+
+Ideas waiting for a scribe, a cartographer, or a builder:
+
+- **A full Atlas** — the [Codex](https://aquaslopper.github.io/Alderich/) grows
+  into a browsable realm with every chronicle, quest, and road
+- **Interactive fiction** — a playable text adventure set in Alderhelm in the
+  Year 412, built from these files
+- **A classic-style RPG ruleset** — classes, spheres, and dungeon-crawling in
+  the spirit of the old west-coast computer epics
+- **Generators** — a tavern-rumour generator, a lantern-name generator, a
+  dead-crown generator for game-masters
+- **An anthology** — many voices, one realm: every contributor a traveller with
+  a tale to tell by lamplight
+- **The far shore** — the road between Alderich and Erathor, and the answer the
+  *Grey Gull* is still waiting for
+
+The Crown is not yet Iron. The map is unfinished. The lanterns are going out.
+
+_Come and help us keep them lit._
+
+— _The Circle of the Spheres, Alderhelm, 412th Year of the Fourth Age_

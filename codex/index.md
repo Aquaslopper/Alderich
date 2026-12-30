@@ -22,9 +22,11 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md)** — Maren's record of the forty-three lamps at Mirrormere, and the one that burned grey.
 - **[The Seal of Nine](../chronicles/the-seal-of-nine.md)** — Archmage Vell on the tithe of the spheres, and a broken drawer in the Spire.
 - **[The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md)** — Dorn's ledger of Ironhold's Bone-moon watch and the grey crown below the gate.
+- **[The Barrow-Watch](../chronicles/the-barrow-watch.md)** — Ansel's watch-roll of the Last Gate, and the muster of the dead at Velmora.
 - **[The Black Scale Pact](../chronicles/the-black-scale-pact.md)** — a crewless ship at Stormhaven and a warning concerning Mirrormere.
 - **[The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md)** — the Hall of the Sun's roll, with three blank lines for Thornwood.
 - **[The Far Shore](../chronicles/the-far-shore.md)** — a ship out of the western sea brings word of the kingdom of Erathor, and a lantern that will not die.
+- **[The Counting-House](../chronicles/the-counting-house.md)** — Kerrin's second record of the far lantern, and the price the Nightscale has named for it.
 - **[The Sunken Bell](../chronicles/the-sunken-bell.md)** — Marda Toll's record of the bell beneath the Silverflow, and the river's own roll.
 - **[The Embervein Price](../chronicles/the-embervein-price.md)** — Thane Borin Stonehand's account of the deep seam and its singing.
 - **[The Hearthfire](../chronicles/the-hearthfire.md)** — Bess's record of the winter hearth-rite of Hesta, and the memory the stone took.
