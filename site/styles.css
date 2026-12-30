@@ -195,6 +195,10 @@ a { color: var(--accent); }
 .b-Greater { background: #2a2417; color: #d9b35e; }
 .b-Legendary { background: #331d1a; color: #e08a8a; border: 1px solid #6d3a33; }
 
+/* A single record is rendered inside the card grid (#results), so it must
+   span every track — otherwise it is squeezed into the first 262px column
+   and its definition list wraps a word at a time. */
+.results > .detail, .results > .hint, .results > .err { grid-column: 1 / -1; }
 .detail { background: linear-gradient(180deg, var(--panel-2), var(--panel)); border: 1px solid var(--gold-soft); border-radius: 4px; padding: 26px 30px; max-width: 700px; box-shadow: var(--shadow); }
 .detail h3 { color: var(--gold-bright); font-size: 26px; margin: 0 0 14px; font-variant: small-caps; }
 .detail dl { display: grid; grid-template-columns: 135px 1fr; gap: 9px 16px; margin: 0; font-size: 14.5px; line-height: 1.55; }
