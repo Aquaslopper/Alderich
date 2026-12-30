@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   # Every branch assembles the codex, so a pull request can be checked.
@@ -25,17 +25,17 @@ jobs:
 
       - name: Assemble the Pages artifact
         run: |
-          mkdir -p .pages
-          cp -R site .pages/site
-          cp -R data .pages/data
-          cp -R assets .pages/assets
-          printf '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url=site/">\n<title>The Archive of Alderich</title>\n</head>\n<body>\n<p>Opening the <a href="site/">Archive of Alderich</a>&hellip;</p>\n</body>\n</html>\n' > .pages/index.html
+          mkdir -p pages-dist
+          cp -R site pages-dist/site
+          cp -R data pages-dist/data
+          cp -R assets pages-dist/assets
+          printf '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url=site/">\n<title>The Archive of Alderich</title>\n</head>\n<body>\n<p>Opening the <a href="site/">Archive of Alderich</a>&hellip;</p>\n</body>\n</html>\n' > pages-dist/index.html
 
       - name: Keep the assembled codex
         uses: actions/upload-artifact@v4
         with:
           name: codex-pages
-          path: .pages
+          path: pages-dist
           retention-days: 1
 
   # The Pages sanctum admits only protected branches, so only main deploys.
@@ -51,7 +51,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: codex-pages
-          path: .pages
+          path: pages-dist
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v4
@@ -59,7 +59,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .pages
+          path: pages-dist
 
       - name: Deploy to GitHub Pages
         id: deploy
