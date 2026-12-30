@@ -1,0 +1,90 @@
+# Politics of Alderich
+
+Alderich is not ruled from Alderhelm alone. It is held together by a charter of Year 1, an oath renewed every Stillmoon, a council of free houses that can say no to the King, and a ring of chartered powers — Wardens, clans, boatmen, sea-duchies, a mage-guild and a church — each of which can say no in a different way. This page sets down who governs, by what right, and where the seams are splitting in Year 412–413. A kingdom described only by its legends will be governed by them; this is the attempt to describe it by its institutions instead.
+
+> Office-holders and their seats are kept as structured record in [`data/government.json`](../data/government.json). The money behind every office here is in [Finance](finance.md); the swords are in [Military](military.md).
+
+## The Charter and the Oath
+
+The **Decree of Founding** (Frostmoon, Year 1) is the kingdom's constitution in a page: Aldric the Unifier gathered the broken houses under one banner, granted the **Circle of the Spheres** the keeping of the nine spheres, granted the **Sanctum of Light** the care of the soul, and bound his own House to the oath *that a king serves the realm before himself*. The Iron Crown he was crowned with is lost in the Mournlands; King Aldric IV wears a plain circlet made in Year 1 so that all may see what the realm is waiting for. See [The Decree of Founding](../chronicles/decree-of-founding.md) and [The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md).
+
+The line of the House, as the tally-books keep it:
+
+| Sovereign | Reign | Remembered for |
+| --- | --- | --- |
+| **Aldric I, the Unifier** | Year 1–68 | The Decree of Founding; the Iron Crown lost in the last of the Lich Wars |
+| **Aldric II** | 69–131 | Chartered the Cartographers' Guild in Year 96, when the roads had so far gone to ruin a traveller could lose the King's Road in a season of rain |
+| *Three quiet reigns* | 132–338 | Marriages, tolls, and tally-books; recorded in the Hall archive, skipped in the songs |
+| **Aldric III** | 339–396 | The Coining — pennies, shillings and the Crown of account struck at Alderhelm |
+| **Aldric IV** | 397–present | The plain circlet; the Stillmoon oath renewed with three Thornwood lines blank |
+
+## The Seats of Power
+
+| Seat | Holder (412) | Right to govern | Can refuse the King by |
+| --- | --- | --- | --- |
+| **The King in the Hall of the Sun** | Aldric IV | Decree of Founding; Stillmoon oath | — (bound by his own oath) |
+| **Council of Free Houses** | Meets at Stillmoon; houses, reeves, chartered orders | Consent of the free houses, hands on the tree-and-crown | Withholding consent to levies, war-taxes, great debts |
+| **Keeper of the Tally** (Aldur clerks) | Tola Renwick | Aldur law; keeper of tally-sticks and hearth-roll | Declining to seal an account it cannot balance |
+| **Justiciar of the Rune** | Ysolde Mark | The Rune of Aldur; oath-bonds written until kept | Binding the Crown's own debts in the rune |
+| **Marshal of the Hall** | Osric Brant | Muster-law; King's household | Reporting a muster the levy will not answer |
+| **Archmage of the Circle** | Vell | Year 1 charter over the nine spheres; three-drawer Dark seal | Refusing a licence; sealing a working |
+| **High Matron of the Sanctum** | Elira | Care of the soul; templars & witch-hunters | Refusing shrine surrender — or demanding it |
+| **Warden of Thornwood** | Cassa | "The land is the law"; cut-and-burn licences | Simply not sending a rider (as at Stillmoon 412) |
+| **Thane of the Embervein** | Borin Stonehand | Clan seal over the deep seam; Highcrag weighing | Sealing the seam the Crown's forges need |
+| **Reeve of the Silverflow** | Marda Toll | River guild charter; tolls and sandbar-names | Closing the river (the Bell's night — or a toll dispute) |
+| **Harbour Reeve, Stormhaven** | Joss Marrow | Customs; wreck & salvage in the King's name | Holding far-shore cargo disputed at zero customs |
+| **Lampwright of Mirrormere** | Maren | Lake custom older than the Crown's writ at the shore | Refusing to surrender the grey lamp |
+| **Master Surveyor** | Idris Vale | Guild charter of Year 96 | Leaving a door where the road ends — unmapped, on purpose |
+| **The Faceless Hand** (Nightscale) | The Hand, by Kerrin's books | No right in law; a tolerated bargain of nine years | Naming a price the Crown must pay in presence, not coin |
+
+## The Laws That Bite
+
+- **Aldur written law.** What is written holds (so swear the Runescribes). Contracts, tallies and bonds exist when they are entered; a spoken promise is a rumour until the clerks notch it.
+- **The Rune of Aldur.** An oath written on the law-rune binds until kept, and the oath-taker's name stands in the rune until the debt is paid. The Crown can be bound by its own rune — in 412 the Thornwood debt was so entered, which is why the Wardens speak of it as owed and the Hall speaks of it as entered. Both are correct, and that is the crisis. See [Artifacts](artifacts.md).
+- **The Dark licence law.** Dark workings are lawful only under the Circle's seal (three drawers, bound by Mind, Spirit and Light together). Unlicensed, it is necromancy, and the Sanctum's witch-hunters are charged with ending it. In Fademoon 412 the third drawer's seal was found broken, every licence in place, and a leaf of the Tome of the First Circle beneath them bearing nine names — seven struck through, the last two Vell's and Elira's. *Unresolved.* See [The Seal of Nine](../chronicles/the-seal-of-nine.md).
+- **Thornwood law.** The land is the law. The Wardens license every cut, burn and hunt; the first kill of the First Hunt is left in the wood for Lethra. A traveller who reads the wood wrong is corrected by Wardens, not courts.
+- **The road law of the Veil.** None travel the southern roads on the Veil. The Last Gate is barred at dusk and opened only for the Crown's own riders — and fewer riders come every year. See [The Barrow-Watch](../chronicles/the-barrow-watch.md).
+- **The oath-limit on the Crown.** By the Stillmoon oath, extraordinary levies, war-taxes and great debts need the Council of Free Houses. A king who serves the realm before himself may not mortgage it in a winter night. This clause is why Alderich's silences — the unanswered petition, the unanswered envoy — are political acts and not merely delays.
+
+## The Free Houses and the Regional Powers
+
+Alderich's map (see [Geography](geography.md)) is a map of *compromises*:
+
+- **The Crownlands** are the King's own: Alderhelm, Ravensbridge, the hearth-roll, the grain rent. The model province — and the only one that pays its tally in full and on time.
+- **Stormreach**, the western coastal duchies, keeps Sea-Lord custom under towers older than the Crown. Its customs fill the Treasury's coin chest, its Grey Market at Saltmere fills the Nightscale's, and its harbour-reeve now holds a far-shore cargo nobody has ruled on.
+- **The Ashen Marches** are held by Ironhold and the Embervein Clans under hold-charter. The clans weigh iron exactly and once, hold the deep seals, and in 412 sealed the seam the whole kingdom's war-making needs. Whether that is prudence or a bargain is *Unresolved*.
+- **Thornwood** is governed by the Wardens under their own law, honoured by the Crown and commanded by it never. Its three blank lines in the royal roll are the hole in the constitution through which this year's crisis is leaking.
+- **Lake Mirrormere** keeps a shrine-custom older than the writ: Maren's lamps, Mira's mercy, and a grey lamp the Sanctum demands and the Lamp Shore refuses to surrender.
+- **The Silverflow** is a chartered corporation in all but name: Marda Toll's boatmen toll the realm's artery and close it on the Sunken Bell's night by right older than tolls.
+
+## The Present Crisis (Frostmoon 413)
+
+Six open questions are now the kingdom's politics, and a keeper will notice that each is also a debt:
+
+1. **The debt of three lives.** Cassa's petition for Elowen, Bram and Serrick stands unanswered; the tally values it at 1,800 Crowns, the Rune binds it, and the royal roll's three lines stand blank. Grief, prudence, or fear of what walks the King's Road in a dead knight's ring — the Hall has given two accounts and confirmed neither. See [The Oath of Stillmoon](../chronicles/the-oath-of-stillmoon.md).
+2. **Custody of the Far Lantern.** Spire, Sanctum and Hand have each asked for it; Avran waits at the Hollow Quay for the King's answer; the Hand's price is presence at the first question. A relic that leans south at dusk is now a question of sovereignty. See [The Counting-House](../chronicles/the-counting-house.md).
+3. **The sealed seam.** The Embervein Clans will not open the lower workings until spring. The Crown needs iron for the Anvil Gate and interest paid on the clans' own bond, and cannot have both negotiations at once.
+4. **Who pays the hobgoblins?** Warbands under a grey crown of bone mustered below the Anvil Gate in Bone-moon. Iron and bone were spent by someone. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md).
+5. **The broken drawer.** Vell's and Elira's names beneath a broken Dark seal. The two greatest offices of the realm are named, together, in a disappearance. *Unresolved.*
+6. **The grey lamp.** Maren refuses Elira; the Sanctum refuses Maren's refusal; the lamp drifts south against the current toward a mustering enemy. A parish dispute is becoming a frontier incident.
+
+## Wants and Leverages of the Great
+
+| Name | Wants | Holds over others |
+| --- | --- | --- |
+| **King Aldric IV** | A realm that survives winter with the oath intact | The plain circlet; the power to ask the first question — once |
+| **Tola Renwick**, Keeper of the Tally | A sealed account that is true | The tally-sticks; the right to refuse a seal |
+| **Ysolde Mark**, Justiciar | Debts entered before they are denied | The Rune of Aldur, which binds the Crown itself |
+| **Osric Brant**, Marshal | A muster that answers when called | The hearth-rolls; knowledge of exactly how few spears answer |
+| **Vell**, Archmage | The seal kept and the tithe taught | The three drawers; the broken one's mystery |
+| **Elira**, High Matron | The grey lamp surrendered; the dead uncommanded | Templars, witch-hunters, and a name on the broken leaf |
+| **Cassa**, Warden | Three names in the royal roll; the treeline held | The east itself: charcoal, timber, bowstaves, and silence |
+| **Borin Stonehand**, Thane | The deep seal respected; iron paid for twice-weighed | The seam, the bond, and the singing nobody will price |
+| **Marda Toll**, Reeve | Tolls honoured; the Bell's night kept | The river: grain down, salt up, or nothing moves |
+| **Joss Marrow**, Harbour Reeve | Customs ruled and collected | The quay where the far shore literally came ashore |
+| **Maren the Lampwright** | Tobin's lamp kept at the lake | Refusal, exercised politely and immovably |
+| **Kerrin of the Quays** / the Hand | Presence at the first question; the first debt paid | 5,300 Crowns of the Crown's own silver, and nine years of secrets |
+| **Dreya**, Captain of Iron Brothers | The contract renewed; fallen names spoken | Forty swords at the Anvil Gate, and a ledger the dead keep filing into |
+| **Avran of Aurenhold** | An answer from the east before his lantern dies | A far kingdom's question, and a ship the west believes overdue |
+
+> *No answer has gone out from Alderhelm.* — the sentence under which this kingdom is currently governed

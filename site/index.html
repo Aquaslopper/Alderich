@@ -22,10 +22,35 @@
         <p class="lede">
           Welcome, traveler, to the living codex of the kingdom of Alderich — a realm of steel,
           sorcery, and older shadows. Browse the spells, monsters, relics, and factions of the realm,
-          drawn live from the realm's structured records.
+          drawn live from the realm's structured records — and now its inside as well: what the realm
+          makes, what the Crown spends, who holds its gates, and who can say no to its King.
         </p>
         <img class="map" src="../assets/map-kingdom.png" alt="Map of the kingdom of Alderich" />
         <p class="hint">Choose a volume from the left to begin. Use the search to find any name.</p>
+
+        <section id="ledger" class="ledger" aria-label="The Royal Ledger of Year 412">
+          <h3>&#9876; The Royal Ledger — Year 412 Tally</h3>
+          <p class="ledger-note">
+            The kingdom inside the legend: coin, kind, and the name-price. The figures below are the
+            sealed Stillmoon tally (<a href="../codex/finance.md">Finance of the Crown</a>); the switches
+            are a keeper's “what if” for Frostmoon 413, not canon. The chest closed 412 at zero — test
+            whether your choices do better.
+          </p>
+          <div class="ledger-controls">
+            <label><input type="checkbox" id="lg-seam"> Open the Embervein seam in spring <span>(+5,500 Cr coin royalty — and the singing)</span></label>
+            <label><input type="checkbox" id="lg-tolls"> Raise river tolls, road gates &amp; stallage a fifth <span>(needs the Council)</span></label>
+            <label><input type="checkbox" id="lg-farshore"> Rule the far-shore cargo &amp; levy the western cog <span>(custody settled)</span></label>
+            <label><input type="checkbox" id="lg-grain"> Sell the grain surplus at the Frostmoon fair <span>(prices halve)</span></label>
+            <label><input type="checkbox" id="lg-thornwood"> Pay the Thornwood debt of three lives <span>(1,800 Cr, arrears cleared)</span></label>
+            <label><input type="checkbox" id="lg-south"> Full southern muster: renew the Iron Brothers all year <span>(+4,800 Cr coin)</span></label>
+          </div>
+          <div class="ledger-bars">
+            <div class="bar-row"><span>Coin in</span><div class="bar"><i id="bar-in"></i></div><b id="val-in">—</b></div>
+            <div class="bar-row"><span>Coin out</span><div class="bar"><i id="bar-out"></i></div><b id="val-out">—</b></div>
+          </div>
+          <p id="ledger-verdict" class="ledger-verdict">Summoning the tally&hellip;</p>
+          <p class="hint">Full account: <a href="../codex/finance.md">Finance</a> &middot; <a href="../codex/economy.md">Economy</a> &middot; <a href="../codex/military.md">Military</a> &middot; <a href="../codex/politics.md">Politics</a> &middot; <a href="../chronicles/the-tally-of-stillmoon.md">The Tally of Stillmoon</a></p>
+        </section>
       </div>
 
       <div id="browse" class="view hidden">
