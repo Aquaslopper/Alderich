@@ -5,6 +5,16 @@
 > 
 > Rival Kingdom: https://github.com/Aquaslopper/Erathor
 
+---
+
+## 📣 [AN OPEN LETTER FROM THE HALL OF THE SUN](OPEN-LETTER.md) — *Thawmoon 413*
+
+> **To the free houses, Wardens, boatmen, smiths, lamp-keepers and watchers of Alderich — and to Erathor, across the western sea.** *No cipher. Sent west aboard the Grey Gull to be pinned beside your board at the Gull & Anchor.*
+
+*"It was not an army that came across the western sea. It was a sentence."* Erathor knew our ink-hand watched its Lantern Road, and answered with intrusive wording — *"a name is spent, not borrowed,"* the Price Law, the Oath of the Lantern — planted in our counting-house and our posted charges. **Alderich follows the true gods; Erathor does not.** Under Aldur's Rune **no name is spent; every name entered stands bound until the debt is paid.** Justiciar Ysolde Mark and Tola Renwick struck the phrase from the Crown's tally, sealed [The Ward of the True Word](chronicles/the-ward-of-the-true-word.md), shut the Gullhaven moth-ledger channel as a conduit, and amended the Westward Lamps charge to bring back figures only. **Read the full open letter →** [OPEN-LETTER.md](OPEN-LETTER.md).
+
+---
+
 **Alderich is not a setting described in this repository. This repository _is_ Alderich.**
 
 Its files are the **Royal Codex**. Its history is the **Year 412 Record**. Its
@@ -80,6 +90,8 @@ lanterns are dying one by one — and a far lantern that burns without oil.
 No one agrees on what it means. That disagreement is the story.
 
 And in Frostmoon 413 the kingdom inside the legend was finally written down: a Treasury solvent in grain with an empty coin chest, an army of charters and hired names, and a Council of Free Houses that voted the southern convoy and deferred everything else. The rumours above now have something underneath them that must pay for them, man them, and answer for them. See [Economy](codex/economy.md), [Finance](codex/finance.md), [Military](codex/military.md), and [Politics](codex/politics.md) — and try the **Royal Ledger** on the live Codex, which keeps the Year 412 tally and lets you test the choices the Council deferred.
+
+In **Thawmoon 413** the King went to the Hollow Quay and put the deferred first question to the Far Lantern. The flame leant south, then west, then went white; the Hand's boy answered *"A name"* into his cipher, and Tola Renwick entered *a name called in, not given* for the Crown. That night the Sea-Lords' Towers lit west-facing, the ash-fires at Velmora turned west, and an answer went out from Alderhelm — a count, not an army ([The First Question](chronicles/the-first-question.md), [The Western Watch](chronicles/the-western-watch.md)). Across the sea, [The Third Dossier](Rival/the-third-dossier.md) keeps watch on Erathor's Spring High Assize: Duke Cassian's vacancy petition stands adjourned, Therion's spoken name is expiring, the sixty-first lamp has fallen an hour behind its lighter, and the sixty-second lamp on the stair going down and west remains unbuilt while Gullhaven opens its own tally of our grey flames. **Erathor knows our ink-hand watched it, and follows false gods:** [The Ward of the True Word](chronicles/the-ward-of-the-true-word.md) seals the border of the kingdom's language against their doctrine — no name is spent in Alderich; every name entered stands bound until the debt is paid.
 
 ---
 

@@ -1,5 +1,7 @@
 # The Erathor Dossier — Spy's Report from the Far Shore
 
+> **SEALED — FALSE-GOD INTELLIGENCE.** Everything in this folder is the speech of a rival kingdom that does not follow the true gods of Alderich. It is kept as attributed intelligence under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md): **no wording from these pages may be entered in the Rune of Aldur, the royal roll, a decree, a quest charge, or the Codex of the true gods as authority.** Their Oath of the Lantern is not the Stillmoon oath; their Price Law is not the Tithe of the Spheres; their *"a name is spent, not borrowed"* is not Aldur's law, under which a name is entered, bound, and kept until the debt is paid. Erathor knows our ink-hand was watching. Read their words as a foreign power's, never as our own. The Hall's answer is published unciphered in [An Open Letter from the Hall of the Sun](../OPEN-LETTER.md) and sent west to Gullhaven.
+
 *Compiled from ciphered field-ledgers delivered to Kerrin of the Quays at the Hollow Quay, Stormhaven, at the close of Stillmoon, Year 412 of the Fourth Age, by an agent of the Nightscale dispatched across the western sea after the Duskmoon ship.*
 
 > *"They are of Erathor, a kingdom beyond the western sea, where the sun goes down."* — [The Far Shore](../chronicles/the-far-shore.md)
@@ -35,11 +37,12 @@ When the crewless ship bearing a black scale drifted into the Hollow Quay at the
 | [`magic-faith-and-relics.md`](magic-faith-and-relics.md) | Gods, Elemental Courts, seven peoples, the Price Law, the Seven Schools, six Great Artifacts, and the Bestiary |
 | [`the-dimming-and-parallels.md`](the-dimming-and-parallels.md) | Chronicle timeline, intelligence from Tales I–III, all ten tavern rumours, quest-board notices, and Alderich–Erathor parallels |
 | [`the-second-dossier.md`](the-second-dossier.md) | Frostmoon 413 additions: Tales IV–V (the sixty-one lamps, Brenna Marlow keeping the road, the stair down-and-west), their Ledger Council (lantern tax refused, Ironkin Toll Loan, Emberwatch pay advanced by Duke Cassian), a lamp entered as *owed* — and Alderich's answers: the lamp tally at Mirrormere and the Royal Ledger — see also [The Lamp Ledgers](../chronicles/the-lamp-ledgers.md) |
+| [`the-third-dossier.md`](the-third-dossier.md) | Thawmoon 413: the Spring High Assize on Duke Cassian's vacancy petition (adjourned), the expiring royal name, the unbuilt sixty-second lamp below the stair down-and-west, the Gullhaven tally of Alderich's grey flames, and Alderich's first question answered with a name — see also [The First Question](../chronicles/the-first-question.md) |
 
 ---
 
 ## Unresolved
 
 - Whether the crewless ship that reached Stormhaven in Duskmoon was a precursor of Avran's voyage or an independent crossing from Gullhaven's harbour—where a salvaged Vael door-handle grows heavier the further inland it is kept. *Unresolved.*
-- Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. *Unresolved.*
-- Whether the lamp Erathor's temple book entered as *owed* — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. *Unresolved.* See [The Second Dossier](the-second-dossier.md).
+- Whether the Nightscale spy returned untouched, or left a memory behind in Aurenhold under Erathor's Price Law. *Partly answered:* he did not return to Erathor, and his question *how long does a lamp take to die?* is now answered by an unnamed moth-counter whose columns are bought at Gullhaven. See [The Third Dossier](the-third-dossier.md).
+- Whether the lamp Erathor's temple book entered as *owed* — and the lamps Maren now tallies weekly at Mirrormere — are entries in one account, kept in two kingdoms by two hands. *Unresolved.* See [The Second Dossier](the-second-dossier.md) and [The First Question](../chronicles/the-first-question.md).

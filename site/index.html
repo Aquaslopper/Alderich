@@ -24,6 +24,7 @@
       <button data-view="crown">Crown &amp; Council</button>
       <button data-view="chronicle">Chronicle</button>
       <button data-view="quests">Quest Board</button>
+      <a id="open-letter-link" class="btn btn-small" href="../OPEN-LETTER.md">📣 Open Letter</a>
     </nav>
     <form id="global-search-form" role="search">
       <input id="global-search" type="search" placeholder="Search the whole realm…" autocomplete="off" aria-label="Search every volume of the codex" />
@@ -53,6 +54,18 @@
     <main id="main">
       <!-- ================= THE GATE (HOME) ================= -->
       <div id="view-home" class="view">
+        <section class="proclamation" aria-label="Open Letter from the Hall of the Sun">
+          <p class="eyebrow">Thawmoon 413 &middot; Read aloud at the Hall of the Sun &middot; Sent west aboard the Grey Gull</p>
+          <h2>📣 An Open Letter from the Hall of the Sun</h2>
+          <p class="proclamation-to">To the free houses, Wardens, boatmen, smiths, lamp-keepers and watchers of Alderich — <b>and to Erathor, across the western sea</b>.</p>
+          <blockquote>“A thing has happened this moon that must not be left in the sealed drawers. <b>It was not an army that came across the western sea. It was a sentence.</b> Alderich follows the true gods; Erathor does not. Under Aldur's Rune, <b>no name is spent; every name entered stands bound until the debt is paid.</b> We have exposed the intrusion, and we say it to your face.”</blockquote>
+          <p>They knew our ink-hand walked their Lantern Road, and answered with their wording — <em>“a name is spent, not borrowed,”</em> their Price Law, their Oath of the Lantern — planted in our counting-house and our charges. Justiciar Ysolde Mark and Tola Renwick struck it from the Crown's tally, sealed <a href="../chronicles/the-ward-of-the-true-word.md">The Ward of the True Word</a>, shut the Gullhaven moth-ledger channel as a conduit, and ordered the Westward Lamps to bring back <b>figures only</b>. No cipher. Both shores read the same words.</p>
+          <div class="proclamation-actions">
+            <a class="btn btn-gold btn-small" href="../OPEN-LETTER.md">Read the full Open Letter →</a>
+            <a class="btn btn-ghost btn-small" href="../chronicles/the-ward-of-the-true-word.md">The Ward of the True Word</a>
+            <span class="posted">Posted at Alderhelm, the Hollow Quay, Barrowgate, the Anvil Gate — and the Gull &amp; Anchor, Gullhaven</span>
+          </div>
+        </section>
         <section class="hero">
           <img src="../assets/web/alderhelm-gate.jpg" alt="Alderhelm, the white-stone capital beneath the Hill of Crowns, with the Spire of the Circle" />
           <div class="hero-veil"></div>
@@ -123,7 +136,7 @@
           <p class="hint">A finished world is a dead world. These are Alderich’s open questions — take one up.</p>
           <div class="door-grid">
             <a class="door" href="../chronicles/the-three-of-the-grey-wind.md"><b>The Debt of Three Lives</b><span>1,800 Crowns bound in the Rune, three blank lines, no answer from Alderhelm.</span></a>
-            <a class="door" href="../chronicles/the-counting-house.md"><b>The First Question</b><span>The Nightscale will be present when the Crown asks the Far Lantern what it wants. It has named its price.</span></a>
+            <a class="door" href="../chronicles/the-ward-of-the-true-word.md"><b>The Ward of the True Word</b><span>Erathor follows false gods and knows we watched. Their wording is struck from our law: no name is spent in Alderich.</span></a>
             <a class="door" href="../chronicles/the-seal-of-nine.md"><b>The Broken Drawer</b><span>Seven names struck through. The last two: Vell. Elira. Unresolved.</span></a>
             <a class="door" href="../codex/military.md"><b>Who Pays the Hobgoblins?</b><span>Grey cloth, a crown of bone, iron spent by someone. A paid enemy is a mustered one.</span></a>
           </div>
@@ -218,10 +231,10 @@
 
       <!-- ================= CHRONICLE ================= -->
       <div id="view-chronicle" class="view hidden">
-        <p class="eyebrow">Year 412 Record &middot; Clerks of Aldur</p>
+        <p class="eyebrow">Year 412–413 Record &middot; Clerks of Aldur</p>
         <h2>The Chronicle</h2>
-        <p class="blurb">The turnings of the present year, as the clerks set them down so that no name is lost —
-           from the grey wind at the Veil to the tally-sticks cut at Frostmoon 413.</p>
+        <p class="blurb">The turnings of the present years, as the clerks set them down so that no name is lost —
+           from the grey wind at the Veil to the first question at the Hollow Quay in Thawmoon 413.</p>
         <div id="timeline" class="timeline"></div>
         <h3 class="section-title">The Roll of Keepers</h3>
         <p class="hint">Every hand that adds a true scroll is entered in the roll — see <a href="../codex/roll-of-keepers.md">The Roll of Keepers</a>. A name entered is a debt acknowledged, from the realm to the keeper.</p>
@@ -230,9 +243,10 @@
             <div class="door"><b>The Tally-Keeper — Steward</b><span>Built the kingdom inside: coin, kind and name-price; sealed the 412 tally.</span></div>
             <div class="door"><b>The Painter-Cartographer — Cartographer</b><span>Repainted the Codex in six wings; pinned fifteen settlements; hung three paintings.</span></div>
             <div class="door"><b>The Ink-Hand’s Keeper — Chronicler</b><span>Brought the Second Dossier; set down Peoples and Ruins; forged the Keeper’s tools.</span></div>
+            <div class="door"><b>The Keeper of the First Question — Chronicler</b><span>Set down the first question, the western watch and the Ward of the True Word; brought back the Third Dossier.</span></div>
         </div>
         <h3 class="section-title">Scrolls of the Archive</h3>
-        <p class="hint">Every chronicle in <code>chronicles/</code>, newest first. The full record lives in the repository.</p>
+        <p class="hint">Every chronicle in <code>chronicles/</code>, newest first. The full record lives in the repository. The public broadside <a href="../OPEN-LETTER.md">An Open Letter from the Hall of the Sun</a> stands at the front door of the archive and was sent west to Gullhaven.</p>
         <div id="scrolls" class="scroll-grid"></div>
       </div>
 
@@ -245,10 +259,12 @@
         <div id="quest-board" class="quest-grid"></div>
         <section class="quest-note">
           <img src="../assets/web/far-lantern.jpg" alt="The Far Lantern leaning south at dusk" loading="lazy" />
-          <div><h3>The Standing Question</h3><p>Avran of Aurenhold waits at the Hollow Quay for the King’s answer, and the Nightscale
-             has named its price: presence when the first question is asked. Until the Council rules custody of the
-             Far Lantern, every charge below the Last Gate is undertaken in a kingdom arguing with itself.</p>
-             <a class="btn btn-small" href="../chronicles/the-counting-house.md">Read Kerrin’s Record</a></div>
+          <div><h3>The Standing Question</h3><p>The King has asked the Far Lantern what it wants, and the answer was spoken twice:
+             <em>a name</em> to the Hand — struck from the Crown's tally under Aldur's Rune, for no name is spent
+             in Alderich. Avran has sent three lines west, the western watch is counting, the Gullhaven
+             moth-ledger channel is shut as a false-god conduit, and no second question may be asked. Every
+             charge below the Last Gate is undertaken against an open account on both shores, guarded by the Ward.</p>
+             <a class="btn btn-small" href="../chronicles/the-ward-of-the-true-word.md">Read the Ward of the True Word</a></div>
         </section>
       </div>
     </main>
