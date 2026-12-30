@@ -19,3 +19,9 @@ The realm reckons time from the founding of the Crown. The current year is **412
 ## Days of Note
 - The **Day of Crowning** (Frostmoon 1) commemorates Aldric the Unifier.
 - **The Veil** is both festival and dread: families leave lamps for lost kin, and none travel the southern roads.
+
+## The Year 412 in the Rites
+- **Fademoon (The Veil)** — a grey wind out of the Mournlands crossed Thornwood's eastern treeline and took three Wardens; at Mirrormere, one of forty-three lamps burned grey and drifted against the current toward the southern shore; the third Dark licence drawer in the Spire was found broken. See [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md), [The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md), and [The Seal of Nine](../chronicles/the-seal-of-nine.md).
+- **Duskmoon** — a crewless ship came into the Hollow Quay at Stormhaven with a black scale and a warning concerning Mirrormere; Archmage Vell spoke to the apprentices of the Spire on the tithe of the nine spheres. See [The Black Scale Pact](../chronicles/the-black-scale-pact.md).
+- **Bone-moon (Night of Nox)** — Captain Dreya's Iron Brothers kept the Anvil Gate while hobgoblins mustered below it under a grey crown of bone. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md).
+- **Stillmoon** — oaths were renewed at Alderhelm with three blank lines left in the royal roll for Thornwood. See [The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md).

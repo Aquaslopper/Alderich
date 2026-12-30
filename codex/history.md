@@ -12,6 +12,14 @@ Mortal kingdoms rose: the **Sun-Kings of Alderich**, the **Sea-Lords of Stormrea
 Velmora's necromancers cracked the veil between worlds. The **Mourning** followed: a blight spread from the south, the dead walked, and Velmora was swallowed by its own sorcery. The **Lich Wars** that ended the age left the south a grey wasteland — the **Mournlands** — and broke the old empires. From the ruin, the warlord **Aldric the Unifier** gathered the free houses beneath his banner.
 
 ## The Fourth Age — The Age of the Crown
-Aldric founded the royal **House Alderich** and crowned himself in Alderhelm four hundred and twelve years ago. The Circle of the Spheres was chartered to govern the study of magic; the Sanctum of Light became the realm's faith. Peace has held, but the Mournlands stir again, and travelers speak of a crowned lich gathering the banners of the dead.
+Aldric founded the royal **House Alderich** and crowned himself in Alderhelm four hundred and twelve years ago. The Circle of the Spheres was chartered to govern the study of magic; the Sanctum of Light became the realm's faith. Peace has held, but the Mournlands stir again, and travelers speak of a crowned lich gathering the banners of the dead. In Year 412 a grey wind out of the south crossed Thornwood's eastern treeline on the Veil, and three Wardens were lost; their names and the Crown's unanswered debt are cut into the Holt's bark. See [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md).
+
+## The Year 412 Record
+The clerks of Aldur set down the turnings of the present year as they fall, so that no name is lost:
+
+- **Fademoon** — The grey wind crosses Thornwood's eastern treeline; Elowen, Bram, and Serrick are lost, and Cassa cuts their names into the Holt's bark and petitions Alderhelm for a debt of three lives ([The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md)). At Mirrormere, forty-three lamps are set adrift for the Veil; one burns grey and drifts against the current toward the southern shore ([The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md)). The third Dark licence drawer in the Spire of the Circle is found broken ([The Seal of Nine](../chronicles/the-seal-of-nine.md)).
+- **Duskmoon** — A crewless ship reaches the Hollow Quay at Stormhaven with a black scale and a warning concerning Mirrormere ([The Black Scale Pact](../chronicles/the-black-scale-pact.md)). Archmage Vell teaches the apprentices the tithe of the nine spheres.
+- **Bone-moon** — Captain Dreya's Iron Brothers hold the Anvil Gate while hobgoblins muster beneath it under the grey crown of the Mournland Cults ([The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md)). A lantern blessed by Mira is found still burning with spent oil north of Thornwood ([Quest Scroll: The Lantern of Mira](../chronicles/quest-the-lantern-of-mira.md)).
+- **Stillmoon** — King Aldric IV renews the oath of House Alderich at the Hall of the Sun; three lines for Thornwood stand blank in the royal roll ([The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md)).
 
 > *Year 412 of the Fourth Age. The chronicles are being written even now.*

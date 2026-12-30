@@ -82,6 +82,33 @@
       "mana": 13,
       "description": "Shadow wraps the caster like a thief's cowl.",
       "effect": "Grants invisibility to sight for 2 rounds."
+    },
+    {
+      "id": "miras-last-light",
+      "name": "Mira's Last Light",
+      "sphere": "Light",
+      "tier": 2,
+      "mana": 8,
+      "description": "A small flame shows the dead as they were in life, once; the caster forgets one memory of that dead soul.",
+      "effect": "Reveals the true face of one dead spirit for 1 round; the caster loses one memory of that spirit."
+    },
+    {
+      "id": "salt-of-the-still-lake",
+      "name": "Salt of the Still Lake",
+      "sphere": "Water",
+      "tier": 3,
+      "mana": 10,
+      "description": "A draught steadies the mind against the Still Lake's visions; the caster forgets all visions seen in that hour.",
+      "effect": "Grants immunity to fate-scrying for 1 hour; the caster loses recall of all visions seen in that hour."
+    },
+    {
+      "id": "word-of-the-bound-seal",
+      "name": "Word of the Bound Seal",
+      "sphere": "Dark",
+      "tier": 5,
+      "mana": 20,
+      "description": "A sealed working of the Circle; the caster's hair turns grey and the dead learn the sound of their voice.",
+      "effect": "Holds one undead in the spot where it stands for 3 rounds; the caster's hair turns grey and nearby dead learn the caster's voice."
     }
   ]
 }

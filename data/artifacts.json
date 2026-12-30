@@ -8,6 +8,8 @@
     { "id": "amulet-solvar", "name": "Amulet of Solvar", "tier": "Greater", "type": "ward", "power": "Turns aside shadow; grants the saint's mercy.", "curse": null, "description": "A sun-disc of beaten gold." },
     { "id": "mournstone", "name": "The Mournstone", "tier": "Legendary", "type": "relic", "power": "Drinks the life of the land to empower its bearer.", "curse": "Blights all soil within a league.", "description": "Heart of the Mourning, hidden in the south." },
     { "id": "wardens-horn", "name": "The Warden's Horn", "tier": "Lesser", "type": "signal", "power": "Summons the beasts of Thornwood.", "curse": null, "description": "Carved of elder wood." },
-    { "id": "boots-traveler", "name": "Boots of the Traveler", "tier": "Lesser", "type": "footwear", "power": "Always knows the nearest road home.", "curse": null, "description": "Worn smooth by a thousand roads." }
+    { "id": "boots-traveler", "name": "Boots of the Traveler", "tier": "Lesser", "type": "footwear", "power": "Always knows the nearest road home.", "curse": null, "description": "Worn smooth by a thousand roads." },
+    { "id": "brams-lantern", "name": "Bram's Lantern", "tier": "Lesser", "type": "ward", "power": "Its flame shows the dead as they were in life.", "curse": "Its oil is spent and its flame never goes out until set down at Mira's shrine; the bearer is accompanied by one of the dead.", "description": "Blessed at the shrine of Mira; found still burning in the grass north of Thornwood." },
+    { "id": "grey-lamp", "name": "The Grey Lamp", "tier": "Lesser", "type": "ward", "power": "A lamp of the Veil marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore.", "curse": "Whether it carries a soul or something wearing a name is Unresolved.", "description": "One of forty-three lamps set adrift at Mirrormere in Year 412; Maren the Lampwright refuses to surrender it to Alderhelm." }
   ]
 }

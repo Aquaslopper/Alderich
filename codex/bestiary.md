@@ -18,6 +18,7 @@ The roads and crypts of the realm teem with things that would eat a careless tra
 - **Skeleton** — bone knights of the Mournlands.
 - **Zombie** — the slow husk of the blight.
 - **Wight** — a dead lord who keeps its malice.
+- **Grey Wight** — a Velmoran dead who still wears the grey band of the Mourning; its voice is said to be that of the last living soul it took. See [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md).
 - **Vampire** — the blooded noble of the old south.
 - **Lich** — a sorcerer who refused death; see [`assets/lich.png`](../assets/lich.png).
 

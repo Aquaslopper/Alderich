@@ -9,5 +9,7 @@ Relics of the old ages still surface in ruin and crypt. The Circle catalogs them
 - **The Mournstone** *(Legendary, Cursed)* — a grey gem that drinks the life of the land; heart of the Mourning, hidden somewhere in the south.
 - **The Warden's Horn** *(Lesser)* — blown once, it summons the beasts of Thornwood to the caller's aid.
 - **Boots of the Traveler** *(Lesser)* — they always know the nearest road home.
+- **Bram's Lantern** *(Lesser, Cursed)* — a lantern blessed at the shrine of Mira; its oil is spent and its flame shows the dead as they were in life, and does not go out until it is set down at Mira's shrine at Mirrormere. Whoever bears it is accompanied by one of the dead. See [`chronicles/quest-the-lantern-of-mira.md`](../chronicles/quest-the-lantern-of-mira.md).
+- **The Grey Lamp** *(Lesser, Unresolved)* — one of the forty-three lamps of the Veil, marked with the name Tobin; it burned grey without heat and drifted against the current toward the southern shore. Maren the Lampwright has refused High Matron Elira's order to surrender it. See [`chronicles/the-lamps-of-the-veil.md`](../chronicles/the-lamps-of-the-veil.md).
 
 > Full records live in [`data/artifacts.json`](../data/artifacts.json).

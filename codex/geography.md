@@ -18,3 +18,11 @@ Alderhelm is a city of white stone and ringing bells, crowned by the **Spire of 
 
 ## Roads and Rivers
 The **King's Road** runs from Stormreach through Alderhelm to the edge of the Mournlands. The **Silverflow** river joins Lake Mirrormere to the sea, and is the realm's great artery of trade.
+
+## Places of Note
+- **The Eastern Ford** — a gap in Thornwood's eastern treeline where the border road crosses a shallow stream. Serrick the Ford-Keeper held it alone against the grey wind in Year 412; his knife still stands in a grey stone there. See [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md).
+- **The Lamp Shore** — the northern bank of Lake Mirrormere, where the village sets the lamps of the Veil adrift. Maren the Lampwright works beside the reeds. See [The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md).
+- **The Embervein** — the deep iron-and-coal seam beneath Ironhold that feeds the Anvil Gate's forge, sealed by the dwarf-clans in Year 412. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md).
+- **The Hollow Quay** — the southern berth of Stormhaven, where a crewless ship came in at the turn of Duskmoon. See [The Black Scale Pact](../chronicles/the-black-scale-pact.md).
+
+> The structured roll of settlements lives in [`data/towns.json`](../data/towns.json).
