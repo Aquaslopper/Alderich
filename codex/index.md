@@ -12,4 +12,19 @@ The Codex is the written memory of the realm. Each volume below may be read on i
 - **[Artifacts of Power](artifacts.md)** — the relics that bend fate.
 - **[The Alderic Calendar](calendar.md)** — the turning of the year in the Fourth Age.
 
+## Chronicles and Quest Scrolls
+The scrolls kept in `chronicles/` record the realm's decrees, legends, and open charges:
+
+- **[The Decree of Founding](../chronicles/decree-of-founding.md)** — Aldric the Unifier's charter, Year 1.
+- **[The Mourning](../chronicles/the-mourning.md)** — the legend of Velmora's fall, sung at the Veil.
+- **[The Thornwood Vow](../chronicles/the-thornwood-vow.md)** — Cassa's account of the eastern border.
+- **[The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md)** — the Warden's roll of the three lost last Fademoon, and an unanswered debt.
+- **[The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md)** — Maren's record of the forty-three lamps at Mirrormere, and the one that burned grey.
+- **[The Seal of Nine](../chronicles/the-seal-of-nine.md)** — Archmage Vell on the tithe of the spheres, and a broken drawer in the Spire.
+- **[The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md)** — Dorn's ledger of Ironhold's Bone-moon watch and the grey crown below the gate.
+- **[The Black Scale Pact](../chronicles/the-black-scale-pact.md)** — a crewless ship at Stormhaven and a warning concerning Mirrormere.
+- **[The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md)** — the Hall of the Sun's roll, with three blank lines for Thornwood.
+- **[Quest Scroll: The Iron Crown](../chronicles/quest-the-iron-crown.md)** — the charge posted at the Hall of the Sun, Year 412.
+- **[Quest Scroll: The Lantern of Mira](../chronicles/quest-the-lantern-of-mira.md)** — the charge posted at the Warden's Holt, Year 412.
+
 > *The Codex is never finished. Scribe what you find.*

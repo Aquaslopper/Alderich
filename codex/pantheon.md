@@ -17,3 +17,9 @@ Before the gods, the world was shaped by the four primal spirits of **Air, Earth
 
 ## Worship in the Realm
 The Sanctum of Light holds the official rites to Solvar, but nearly every village keeps a small shrine to Mira, and travelers leave offerings to the Old Ones at crossroads and fords.
+
+## Rites and Their Prices
+- **The Veil Lamps (Mira)** — on Fademoon, families set clay lamps adrift on the Still Lake with a name spoken over each wick. The mercy is a light for the lost; the price is the name, for once spoken the dead know the door you live behind. See [The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md).
+- **The Renewing of Oaths (Solvar)** — at Stillmoon in Alderhelm, the free houses lay hands upon the tree-and-crown and the King swears to serve the realm before himself. The price is the kingdom's patience with a Crown that does not yet hold its true Iron Crown. See [The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md).
+- **Crossroads Offerings (the Old Ones)** — a loaf, a cup of water, and a stone left where roads part. The price is a delay: the traveler must stop, and the road is never quite the same afterward.
+- **The Night of Nox (Nox)** — the Sanctum bars its doors in Bone-moon and no bell is rung. To keep the long dark out, the faithful must keep no lamp burning after dusk.

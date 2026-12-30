@@ -20,4 +20,17 @@ The study of Dark is lawful but despised. The Circle permits it only under seal,
 ## On Mastery
 A spellcaster is ranked by the spheres they have opened: *Apprentice* (one), *Adept* (three), *Master* (six), and the near-legendary *Archon* (nine). The Archons of old vanished in the Lich Wars.
 
+## The Tithe of the Spheres
+The Circle teaches that mana is only the counter set down in ledgers; every spell takes a price in flesh or memory. Air takes the breath from the lungs for a heartbeat; Fire, the warmth of the hands for a day; Earth, the ache of stone in the bones; Water, the memory of one kind day; Spirit, a name from the roll of the living; Mind, a year of recollection; Body, the pain of every wound ever borne; Light, a debt of gratitude to Solvar; and Dark, a lock of the caster's hair, which must be burned before dawn or the dead learn the sound of his voice. The price is not optional, and an Archon is one who has paid it nine times over and lived. See [The Seal of Nine](../chronicles/the-seal-of-nine.md).
+
+## The Sealed Register
+The Dark is licensed in three drawers beneath the Spire, each bound by the seals of Mind, Spirit, and Light together. On the morning after Fademoon in Year 412, the seal of the third drawer was found broken, though no licence was missing. A leaf of the [Tome of the First Circle](artifacts.md) lay beneath them bearing nine names, seven struck through, the last two those of Archmage Vell and High Matron Elira. The meaning of the page is *Unresolved*.
+
+## Other Rites of the Nine
+Beyond the nine signature spells, these working-rites are recorded in the Circle's ledgers:
+
+- *Mira's Last Light* (Light, tier 2) — shows the dead as they were in life, once; the caster loses one memory of that dead soul.
+- *Salt of the Still Lake* (Water, tier 3) — steadies the mind against fate-scrying for an hour; the caster forgets all visions seen in that hour.
+- *Word of the Bound Seal* (Dark, tier 5, sealed) — holds one undead in the spot where it stands for three rounds; the caster's hair turns grey and the dead learn their voice.
+
 > Spell data lives in [`data/spells.json`](../data/spells.json); the viewer renders it in the **Spells** tab.
