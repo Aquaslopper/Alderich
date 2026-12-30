@@ -1,5 +1,5 @@
 // The Codex of Alderich — a build-free viewer that reads /data/*.json
-const SOURCE = "/data";
+const SOURCE = "../data";
 
 const DATASETS = {
   spells:    { label: "Spells",    file: "spells.json",    title: "Spells of the Nine Spheres" },

@@ -9,6 +9,10 @@
     { "id": "ranger", "class": "Ranger", "sphere": "Air", "oath": "The wild has no master but the Warden.", "startingSpells": ["flight-of-the-zephyr"], "description": "Eye of Thornwood upon the march." },
     { "id": "battle-mage", "class": "Battle Mage", "sphere": "Spirit", "oath": "Break the foe's will and body.", "startingSpells": ["call-of-the-ancestors", "veil-of-forgetfulness"], "description": "Scholar who walks the war." },
     { "id": "necromancer", "class": "Necromancer", "sphere": "Dark", "oath": "Forbidden — the study of the unallowed.", "startingSpells": ["call-of-the-ancestors"], "description": "Outlawed by the Circle and hunted by the Sanctum." },
-    { "id": "traveler", "class": "Traveler", "sphere": "Mind", "oath": "See all roads, keep all secrets.", "startingSpells": ["veil-of-forgetfulness", "flight-of-the-zephyr"], "description": "No door, no tale, unknown." }
+    { "id": "traveler", "class": "Traveler", "sphere": "Mind", "oath": "See all roads, keep all secrets.", "startingSpells": ["veil-of-forgetfulness", "flight-of-the-zephyr"], "description": "No door, no tale, unknown." },
+    { "id": "alchemist", "class": "Alchemist", "sphere": "Mind", "oath": "Weigh the world, and pay its price.", "startingSpells": ["veil-of-forgetfulness", "salt-of-the-still-lake"], "description": "A scholar of the counter and the crucible." },
+    { "id": "witch-hunter", "class": "Witch-hunter", "sphere": "Light", "oath": "No dead thing walks by my leave.", "startingSpells": ["sunlance"], "description": "The Sanctum's hound of the unquiet." },
+    { "id": "mariner", "class": "Mariner", "sphere": "Water", "oath": "The sea gives; the sea takes.", "startingSpells": ["veil-of-the-still-lake"], "description": "A sailor of the western deeps." },
+    { "id": "runescribe", "class": "Runescribe", "sphere": "Earth", "oath": "What is written holds.", "startingSpells": ["shield-of-the-mountain"], "description": "A keeper of the old law-rites." }
   ]
 }

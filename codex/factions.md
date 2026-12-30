@@ -15,12 +15,27 @@ The established faith of Alderich, worshipping **Solvar** the Sun and the gods o
 An order of rangers and druids who keep the eastern forests. They answer to no duke but the land itself, and are the realm's eyes in the wild. Three of their number were lost to the grey wind last Fademoon; their names and an unanswered petition to the Crown are set down in [The Three of the Grey Wind](../chronicles/the-three-of-the-grey-wind.md).
 
 ## The Nightscale
-The thieves' and spies' guild of the cities, named for the black scale they brand upon their chosen. They trade in secrets and are tolerated only so long as they do not threaten the Crown. A crewless ship delivered a black scale and a warning about Mirrormere to the Hollow Quay in Duskmoon. See [The Black Scale Pact](../chronicles/the-black-scale-pact.md).
+The thieves' and spies' guild of the cities, named for the black scale they brand upon their chosen. They trade in secrets and are tolerated only so long as they do not threaten the Crown. A crewless ship delivered a black scale and a warning about Mirrormere to the Hollow Quay in Duskmoon. On the last night of Stillmoon the Hand was asked for by a ship out of the western sea, and a far lantern now rests in the Hollow Quay's counting-house. See [The Black Scale Pact](../chronicles/the-black-scale-pact.md) and [The Far Shore](../chronicles/the-far-shore.md).
 
 ## The Iron Brotherhood
 A loose company of mercenaries who sell sword and shield to the highest bidder, led by Captain Dreya. Many a border hold owes its survival to hired Iron Brothers; their contracts are paid in iron and in the names of the fallen. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md).
 
 ## The Mournland Cults
 In the blighted south, broken sects still whisper the names of Velmora's dead gods and serve the crowned lich said to be gathering the banners of the fallen.
+
+## The Embervein Clans
+The dwarf-clans of the Ashen Peaks, allied to Ironhold and Highcrag. They weigh iron exactly and once, keep the deep seals of the Embervein, and hold their grudges in written order. Their thane is **Borin Stonehand**; the seal of the deep seam remains *Unresolved*. See [The Embervein Price](../chronicles/the-embervein-price.md).
+
+## The Silverflow Boatmen
+The boatmen and toll-keepers of the Silverflow, from Ravensbridge to Silverford. They know every sandbar by name and keep the river's tolls; their reeve is **Marda Toll**. They are sworn to carry no dead thing after dusk, and to let the Sunken Bell's night pass unmarked. See [The Sunken Bell](../chronicles/the-sunken-bell.md).
+
+## The Cartographers' Guild
+Chartered to map the realm and keep the roads true. Their masters keep the survey-books in Alderhelm, and their compasses are prized by travellers. Their master surveyor is **Idris Vale**; the guild's charter for the far shores is awaited. See [The Cartographer's Oath](../chronicles/the-cartographers-oath.md).
+
+## The Lampwrights of Mirrormere
+Makers and keepers of the lamps of the Veil, who work the clay and the wicks at the Lamp Shore. Their lampwright is **Maren**, who refuses to surrender the grey lamp of Tobin. See [The Lamps of the Veil](../chronicles/the-lamps-of-the-veil.md).
+
+## The Hearthkeepers
+A lay order that keeps the hearth-rite of Hesta in every village, tending the old hearths and the Hearthstone. Their elder is **Hearthkeeper Bess**; the Hearth of Hesta at Ravensbridge is their eldest shrine. See [The Hearthfire](../chronicles/the-hearthfire.md).
 
 > See the structured record in [`data/factions.json`](../data/factions.json).
