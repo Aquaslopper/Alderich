@@ -1,0 +1,11 @@
+{
+  "realm": "Alderich",
+  "towns": [
+    { "id": "alderhelm", "name": "Alderhelm", "region": "Crownlands", "type": "capital", "population": 48000, "notable": ["Hall of the Sun", "Spire of the Circle"], "description": "The white-stone capital beneath the Hill of Crowns." },
+    { "id": "stormhaven", "name": "Stormhaven", "region": "Stormreach", "type": "port", "population": 21000, "notable": ["Sea-Lords' Tower"], "description": "Chief port of the western duchies and gateway to trade." },
+    { "id": "ironhold", "name": "Ironhold", "region": "Ashen Marches", "type": "stronghold", "population": 9000, "notable": ["The Anvil Gate"], "description": "A mountain hold allied with the dwarf-clans of the Peaks." },
+    { "id": "thornwatch", "name": "Thornwatch", "region": "Thornwood", "type": "forest settlement", "population": 6000, "notable": ["The Warden's Holt"], "description": "The Wardens' seat amid the old trees." },
+    { "id": "mirrormere", "name": "Mirrormere", "region": "Lake Mirrormere", "type": "village", "population": 1200, "notable": ["The Still Lake"], "description": "A fishing village whose lake shows not faces but fates." },
+    { "id": "velmora-ruin", "name": "Velmora (the Ruin)", "region": "Mournlands", "type": "ruin", "population": 0, "notable": ["The Mournstone Vault"], "description": "Fallen capital of the necromancer-emperors, now bone and ash." }
+  ]
+}
