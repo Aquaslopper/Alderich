@@ -12,6 +12,8 @@ The Codex is the written memory of the realm. Each volume below may be read on i
 - **[Artifacts of Power](artifacts.md)** — the relics that bend fate.
 - **[The Alderic Calendar](calendar.md)** — the turning of the year in the Fourth Age.
 - **[Economy](economy.md)** — coinage, commodities, markets and tolls, wages, and the name-price: Alderich's three ledgers.
+- **[Peoples of Alderich](peoples.md)** — eight peoples by hearth, charter and custom: free houses, embervein clans, wardens, boatmen, lamp-shore folk — and the dead of the Mournlands.
+- **[Ruins & Endangered Places](ruins.md)** — seven places rated in crowns of bone, with defences, lawful entry, and the true price of going in.
 - **[Finance of the Crown](finance.md)** — the Treasury tally of Year 412: income, expenditure, bonds, and an empty coin chest.
 - **[The Military of Alderich](military.md)** — Hall Spears, watches, Wardens, hired Iron Brothers, the hearth levy, and the four frontiers.
 - **[Politics of Alderich](politics.md)** — charter and oath, the Council of Free Houses, the seats of power, the laws that bite, and the present crisis.
@@ -43,10 +45,11 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Council of Free Houses](../chronicles/the-council-of-free-houses.md)** — the houses answer four questions in Frostmoon 413: the Thornwood debt, the sealed seam, the far lantern, and the south.
 - **[The Southern Muster](../chronicles/the-southern-muster.md)** — Dorn's convoy record: grain, salt and iron to Barrowgate and the Anvil Gate, paid for out of the barns.
 - **[Quest Scroll: The Southern Convoy](../chronicles/quest-the-southern-convoy.md)** — escort the Frostmoon 413 convoy to the southern watches and witness a winterfire name.
+- **[The Lamp Ledgers](../chronicles/the-lamp-ledgers.md)** — Kerrin and Maren's record from the far shore: Erathor's kept road and bought frontier, a lamp entered as *owed*, and the lamp tally begun at Mirrormere.
 
 ## Intelligence Dossiers
 Records gathered beyond the borders of Alderich and kept under guild seal:
 
-- **[The Erathor Dossier](../Rival/README.md)** — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: [Crown & Factions](../Rival/crown-and-factions.md), [Geography & Defenses](../Rival/geography-and-defenses.md), [Magic, Faith & Relics](../Rival/magic-faith-and-relics.md), and [The Dimming & Parallels](../Rival/the-dimming-and-parallels.md).
+- **[The Erathor Dossier](../Rival/README.md)** — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: [Crown & Factions](../Rival/crown-and-factions.md), [Geography & Defenses](../Rival/geography-and-defenses.md), [Magic, Faith & Relics](../Rival/magic-faith-and-relics.md), [The Dimming & Parallels](../Rival/the-dimming-and-parallels.md), and [The Second Dossier](../Rival/the-second-dossier.md) (Frostmoon 413: Tales IV–V, the council's lantern-tax refusal and toll loan, a lamp entered as owed).
 
 > *The Codex is never finished. Scribe what you find.*

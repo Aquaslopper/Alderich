@@ -251,6 +251,8 @@ a { color: var(--accent); }
 .ledger h3 { margin: 0 0 9px; color: var(--gold-bright); font-size: 23px; }
 .ledger-note { font-size: 14.5px; line-height: 1.65; color: var(--ink-dim); margin: 0 0 15px; }
 .ledger-note code { color: var(--gold-bright); }
+.season-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+.season-label { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-soft); margin-right: 4px; }
 .ledger-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 22px; margin-bottom: 18px; }
 .ledger-controls label { font-size: 14px; line-height: 1.5; cursor: pointer; border: 1px solid var(--border); background: rgba(16,12,6,.5); padding: 10px 13px; border-radius: 3px; }
 .ledger-controls label:hover { border-color: var(--gold-soft); }
