@@ -2,7 +2,8 @@
 
 > *"Know the realm before you claim it."*
 > — inscription above the gates of Alderhelm
-> Rival Kingdome: https://github.com/Aquaslopper/Erathor
+> 
+> Rival Kingdom: https://github.com/Aquaslopper/Erathor
 
 **Alderich is not a setting described in this repository. This repository _is_ Alderich.**
 
