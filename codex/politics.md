@@ -57,22 +57,22 @@ Alderich's map (see [Geography](geography.md)) is a map of *compromises*:
 - **Lake Mirrormere** keeps a shrine-custom older than the writ: Maren's lamps, Mira's mercy, and a grey lamp the Sanctum demands and the Lamp Shore refuses to surrender.
 - **The Silverflow** is a chartered corporation in all but name: Marda Toll's boatmen toll the realm's artery and close it on the Sunken Bell's night by right older than tolls.
 
-## The Present Crisis (Frostmoon 413)
+## The Present Crisis (Thawmoon 413)
 
 Six open questions are now the kingdom's politics, and a keeper will notice that each is also a debt:
 
 1. **The debt of three lives.** Cassa's petition for Elowen, Bram and Serrick stands unanswered; the tally values it at 1,800 Crowns, the Rune binds it, and the royal roll's three lines stand blank. Grief, prudence, or fear of what walks the King's Road in a dead knight's ring — the Hall has given two accounts and confirmed neither. See [The Oath of Stillmoon](../chronicles/the-oath-of-stillmoon.md).
-2. **Custody of the Far Lantern.** Spire, Sanctum and Hand have each asked for it; Avran waits at the Hollow Quay for the King's answer; the Hand's price is presence at the first question. A relic that leans south at dusk is now a question of sovereignty. See [The Counting-House](../chronicles/the-counting-house.md).
-3. **The sealed seam.** The Embervein Clans will not open the lower workings until spring. The Crown needs iron for the Anvil Gate and interest paid on the clans' own bond, and cannot have both negotiations at once.
-4. **Who pays the hobgoblins?** Warbands under a grey crown of bone mustered below the Anvil Gate in Bone-moon. Iron and bone were spent by someone. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md).
+2. **The first question, asked and answered.** Spire, Sanctum and Hand asked for the Far Lantern; the King went to the Hollow Quay and put the first question himself, with the boy with the black scale standing inside the circle as the Hand's price. The Hand spoke *"A name"* into its cipher; Tola Renwick entered *a name called in, not given* for the Crown. Custody remains joint, no second question may be asked, and the 5,300 Crowns have not been called. A relic that leans south and west is now an open account with Erathor. See [The First Question](../chronicles/the-first-question.md).
+3. **The sealed seam.** The Embervein Clans said the lower workings would stay sealed until spring; spring has come, and twice-weighed Embervein spearheads were found among the grey-crown hobgoblins below the Anvil Gate. The Crown needs iron, the clans hold both the seam and the second weighing, and no house has yet said whose iron was paid. See [The Western Watch](../chronicles/the-western-watch.md).
+4. **Who pays the hobgoblins?** Warbands under a grey crown of bone mustered below the Anvil Gate in Bone-moon and returned in Thawmoon with twice-marked iron. Iron and bone were spent by someone. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md) and [The Western Watch](../chronicles/the-western-watch.md).
 5. **The broken drawer.** Vell's and Elira's names beneath a broken Dark seal. The two greatest offices of the realm are named, together, in a disappearance. *Unresolved.*
-6. **The grey lamp.** Maren refuses Elira; the Sanctum refuses Maren's refusal; the lamp drifts south against the current toward a mustering enemy. A parish dispute is becoming a frontier incident.
+6. **The grey lamp.** Maren refuses Elira; the Sanctum refuses Maren's refusal; the lamp's flame turned west in Thawmoon and the weekly tally goes on beside the new coastal count. A parish dispute is now part of a two-way census kept on both shores. See [The Lamp Ledgers](../chronicles/the-lamp-ledgers.md) and [The Western Watch](../chronicles/the-western-watch.md).
 
 ## Wants and Leverages of the Great
 
 | Name | Wants | Holds over others |
 | --- | --- | --- |
-| **King Aldric IV** | A realm that survives winter with the oath intact | The plain circlet; the power to ask the first question — once |
+| **King Aldric IV** | A realm that survives the thaw with the oath intact | The plain circlet; having asked the first question — once, and answered it west |
 | **Tola Renwick**, Keeper of the Tally | A sealed account that is true | The tally-sticks; the right to refuse a seal |
 | **Ysolde Mark**, Justiciar | Debts entered before they are denied | The Rune of Aldur, which binds the Crown itself |
 | **Osric Brant**, Marshal | A muster that answers when called | The hearth-rolls; knowledge of exactly how few spears answer |
@@ -83,8 +83,8 @@ Six open questions are now the kingdom's politics, and a keeper will notice that
 | **Marda Toll**, Reeve | Tolls honoured; the Bell's night kept | The river: grain down, salt up, or nothing moves |
 | **Joss Marrow**, Harbour Reeve | Customs ruled and collected | The quay where the far shore literally came ashore |
 | **Maren the Lampwright** | Tobin's lamp kept at the lake | Refusal, exercised politely and immovably |
-| **Kerrin of the Quays** / the Hand | Presence at the first question; the first debt paid | 5,300 Crowns of the Crown's own silver, and nine years of secrets |
+| **Kerrin of the Quays** / the Hand | The answer spoken twice; the first debt paid in kind | The cipher of the first answer, 5,300 Crowns of the Crown's own silver, and nine years of secrets |
 | **Dreya**, Captain of Iron Brothers | The contract renewed; fallen names spoken | Forty swords at the Anvil Gate, and a ledger the dead keep filing into |
 | **Avran of Aurenhold** | An answer from the east before his lantern dies | A far kingdom's question, and a ship the west believes overdue |
 
-> *No answer has gone out from Alderhelm.* — the sentence under which this kingdom is currently governed
+> *An answer has gone out from Alderhelm: a count, not an army.* — the sentence under which this kingdom is now governed. See [The Western Watch](../chronicles/the-western-watch.md).

@@ -30,6 +30,13 @@ record.
    and keep the indexes true. Maintenance keeps the world as alive as invention
    does.
 
+## The sealed Core
+
+`AGENTS.md` holds the **Axeon Core**, the sealed scripture of the world. Keepers
+do not edit it. Time moves by the chronicle, not by amending the seal: set every
+new turn in `chronicles/`, `codex/`, `Rival/`, `data/`, `site/` and the record
+above, and leave the Core as it was given.
+
 ## What to add
 
 The [quest scrolls](chronicles/quest-the-iron-crown.md) are open charges. The

@@ -46,10 +46,13 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Southern Muster](../chronicles/the-southern-muster.md)** — Dorn's convoy record: grain, salt and iron to Barrowgate and the Anvil Gate, paid for out of the barns.
 - **[Quest Scroll: The Southern Convoy](../chronicles/quest-the-southern-convoy.md)** — escort the Frostmoon 413 convoy to the southern watches and witness a winterfire name.
 - **[The Lamp Ledgers](../chronicles/the-lamp-ledgers.md)** — Kerrin and Maren's record from the far shore: Erathor's kept road and bought frontier, a lamp entered as *owed*, and the lamp tally begun at Mirrormere.
+- **[The First Question](../chronicles/the-first-question.md)** — Thawmoon 413: the King asks the Far Lantern what it wants; the answer is spoken twice, and a shadow falls down and west.
+- **[The Western Watch](../chronicles/the-western-watch.md)** — Ansel's roll, Dorn's letter and Marrow's coast: ash-fires turn west, twice-weighed iron under a grey crown, and the beacons of the Second Age.
+- **[Quest Scroll: The Westward Lamps](../chronicles/quest-the-westward-lamps.md)** — carry the Crown's count across the Grey Weed Meridian and read what the far shore has written of our grey flames.
 
 ## Intelligence Dossiers
 Records gathered beyond the borders of Alderich and kept under guild seal:
 
-- **[The Erathor Dossier](../Rival/README.md)** — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: [Crown & Factions](../Rival/crown-and-factions.md), [Geography & Defenses](../Rival/geography-and-defenses.md), [Magic, Faith & Relics](../Rival/magic-faith-and-relics.md), [The Dimming & Parallels](../Rival/the-dimming-and-parallels.md), and [The Second Dossier](../Rival/the-second-dossier.md) (Frostmoon 413: Tales IV–V, the council's lantern-tax refusal and toll loan, a lamp entered as owed).
+- **[The Erathor Dossier](../Rival/README.md)** — Nightscale field-intelligence from the far kingdom of Erathor across the western sea: [Crown & Factions](../Rival/crown-and-factions.md), [Geography & Defenses](../Rival/geography-and-defenses.md), [Magic, Faith & Relics](../Rival/magic-faith-and-relics.md), [The Dimming & Parallels](../Rival/the-dimming-and-parallels.md), [The Second Dossier](../Rival/the-second-dossier.md) (Frostmoon 413: Tales IV–V, the council's lantern-tax refusal and toll loan, a lamp entered as owed), and [The Third Dossier](../Rival/the-third-dossier.md) (Thawmoon 413: the Spring High Assize, the expiring royal name, the unbuilt sixty-second lamp below the stair down and west, and the two-way census).
 
 > *The Codex is never finished. Scribe what you find.*

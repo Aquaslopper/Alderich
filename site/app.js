@@ -65,9 +65,22 @@ const TIMELINE = [
   { moon: "Frostmoon 413 · Day of Crowning", title: "The Council sits; the convoy rolls south", dread: false,
     text: "The Council of Free Houses answers four questions by voting one: a grain, salt and iron convoy to Barrowgate and Ironhold, paid from the barns. The debt, the seam and the lantern are deferred. New tally-sticks are cut.",
     href: "../chronicles/the-council-of-free-houses.md", link: "The Council of Free Houses" },
+  { moon: "Frostmoon 413", title: "Sixty-one lamps; a lamp entered as owed", dread: true,
+    text: "Word returns from Erathor: Brenna Marlow keeps sixty-one lamps on a spoken royal name, and the temple book enters a lamp as owed. At Mirrormere, Maren begins the weekly lamp tally of grey flames.",
+    href: "../chronicles/the-lamp-ledgers.md", link: "The Lamp Ledgers" },
+  { moon: "Thawmoon 413", title: "The first question is asked at the Hollow Quay", dread: false,
+    text: "The King asks the Far Lantern what it wants. The flame leans south, then west, then goes white; the Hand speaks “A name” into its cipher and Tola Renwick enters a name called in, not given, for the Crown. No second question is asked.",
+    href: "../chronicles/the-first-question.md", link: "The First Question" },
+  { moon: "Thawmoon 413", title: "An answer goes out from Alderhelm: a count, not an army", dread: true,
+    text: "The Sea-Lords' Towers light west-facing; the ash-fires at Velmora turn west as the dead pass without approaching the Last Gate; grey-crown hobgoblins return with twice-weighed Embervein iron. A weekly western watch and a charge across the sea are posted.",
+    href: "../chronicles/the-western-watch.md", link: "The Western Watch" },
 ];
 
 const SCROLLS = [
+  ["the-first-question.md", "The First Question", "Thawmoon 413", "The King asks the Far Lantern what it wants; the answer is spoken twice."],
+  ["the-western-watch.md", "The Western Watch", "Thawmoon 413", "Ash-fires turn west; twice-weighed iron below the Anvil Gate; the beacons light."],
+  ["quest-the-westward-lamps.md", "Quest Scroll: The Westward Lamps", "Thawmoon 413", "Carry the Crown’s count across the Grey Weed Meridian. Do not speak a royal name."],
+  ["the-lamp-ledgers.md", "The Lamp Ledgers", "Frostmoon 413", "Sixty-one lamps up their mountain road; a lamp entered as owed; Maren’s tally begins."],
   ["the-tally-of-stillmoon.md", "The Tally of Stillmoon", "Stillmoon 412", "Tola Renwick seals the year’s account: solvent in grain, empty in coin."],
   ["the-council-of-free-houses.md", "The Council of Free Houses", "Frostmoon 413", "Four questions, one vote — the southern convoy."],
   ["the-southern-muster.md", "The Southern Muster", "Frostmoon 413", "Dorn’s convoy record to Barrowgate and the Anvil Gate."],
@@ -111,6 +124,10 @@ const QUESTS = [
     charge: "Escort grain, salt, oil and Embervein iron from Ravensbridge to Barrowgate and Ironhold, and see it entered wagon by wagon in Ansel’s watch-roll and Dorn’s forge ledger before the roads close.",
     price: "The chest stands at zero, so you will be paid in kind — and, if the road asks it, a name. The tally records everything. That is its mercy and its threat.",
     href: "../chronicles/quest-the-southern-convoy.md" },
+  { posted: "Hall of the Sun · Thawmoon 413", title: "The Westward Lamps",
+    charge: "Carry the tally of the first question and Maren’s grey-flame count west across the Grey Weed Meridian to Gullhaven. Read the moth-ledgers’ dark-street count and the board of our grey flames, and learn whether a sixty-second lamp has been built below the stair down and west.",
+    price: "Paid in kind from the Ravensbridge barns, plus 400 Crowns of Nightscale silver in escrow — take the silver and the Hand will ask for your answer spoken twice. Do not speak a name of Erathor’s blood royal on that shore, and do not gaze into Mirrormere on your return.",
+    href: "../chronicles/quest-the-westward-lamps.md" },
 ];
 
 let cache = {};          // dataset -> array
