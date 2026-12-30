@@ -25,7 +25,13 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Black Scale Pact](../chronicles/the-black-scale-pact.md)** — a crewless ship at Stormhaven and a warning concerning Mirrormere.
 - **[The Renewing of Oaths](../chronicles/the-oath-of-stillmoon.md)** — the Hall of the Sun's roll, with three blank lines for Thornwood.
 - **[The Far Shore](../chronicles/the-far-shore.md)** — a ship out of the western sea brings word of the kingdom of Erathor, and a lantern that will not die.
+- **[The Sunken Bell](../chronicles/the-sunken-bell.md)** — Marda Toll's record of the bell beneath the Silverflow, and the river's own roll.
+- **[The Embervein Price](../chronicles/the-embervein-price.md)** — Thane Borin Stonehand's account of the deep seam and its singing.
+- **[The Hearthfire](../chronicles/the-hearthfire.md)** — Bess's record of the winter hearth-rite of Hesta, and the memory the stone took.
+- **[The Cartographer's Oath](../chronicles/the-cartographers-oath.md)** — the Guild's founding oath, and the far shore it wishes to chart.
+- **[The Account of Avran](../chronicles/the-account-of-avran.md)** — the Erathorian envoy's own account of his kingdom, its gods, and its Dimming.
 - **[Quest Scroll: The Iron Crown](../chronicles/quest-the-iron-crown.md)** — the charge posted at the Hall of the Sun, Year 412.
 - **[Quest Scroll: The Lantern of Mira](../chronicles/quest-the-lantern-of-mira.md)** — the charge posted at the Warden's Holt, Year 412.
+- **[Quest Scroll: The Snapped Bow](../chronicles/quest-the-snapped-bow.md)** — the charge posted at the Warden's Holt, Year 412.
 
 > *The Codex is never finished. Scribe what you find.*

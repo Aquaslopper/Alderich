@@ -32,5 +32,11 @@ Beyond the nine signature spells, these working-rites are recorded in the Circle
 - *Mira's Last Light* (Light, tier 2) — shows the dead as they were in life, once; the caster loses one memory of that dead soul.
 - *Salt of the Still Lake* (Water, tier 3) — steadies the mind against fate-scrying for an hour; the caster forgets all visions seen in that hour.
 - *Word of the Bound Seal* (Dark, tier 5, sealed) — holds one undead in the spot where it stands for three rounds; the caster's hair turns grey and the dead learn their voice.
+- *Chant of the Tide* (Water, tier 1) — stills water in a boat's length for ten minutes; the caster loses their reflection for a day.
+- *Ember of the Hearth* (Fire, tier 1) — lights a fire or lantern without tinder; the caster's hands lose their warmth until dawn.
+- *Gale's Whisper* (Air, tier 2) — carries one spoken sentence to a named listener within a mile; the caster loses their voice for an hour.
+- *Rootwalk* (Earth, tier 3) — steps the caster from root to root within a living wood; the caster loses the memory of one tree.
+- *Ward of the Veil* (Light, tier 3) — wards one door or gate against the dead until dawn; a name must be spoken at the threshold, and the speaker forgets it.
+- *The Unnamed Name* (Dark, tier 5, sealed) — strips one name from one thing for a day; the caster's own name is unspoken for a day, and the dead learn the sound of their silence.
 
 > Spell data lives in [`data/spells.json`](../data/spells.json); the viewer renders it in the **Spells** tab.
