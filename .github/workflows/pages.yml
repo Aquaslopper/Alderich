@@ -14,10 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+  # Every branch assembles the codex, so a pull request can be checked.
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -32,6 +30,28 @@ jobs:
           cp -R data .pages/data
           cp -R assets .pages/assets
           printf '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url=site/">\n<title>The Archive of Alderich</title>\n</head>\n<body>\n<p>Opening the <a href="site/">Archive of Alderich</a>&hellip;</p>\n</body>\n</html>\n' > .pages/index.html
+
+      - name: Keep the assembled codex
+        uses: actions/upload-artifact@v4
+        with:
+          name: codex-pages
+          path: .pages
+          retention-days: 1
+
+  # The Pages sanctum admits only protected branches, so only main deploys.
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Take the assembled codex
+        uses: actions/download-artifact@v4
+        with:
+          name: codex-pages
+          path: .pages
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v4
