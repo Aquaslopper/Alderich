@@ -1,0 +1,49 @@
+name: The Ward on the Door
+
+# Two wards stand on this archive. One keeps the doors: no link in the living
+# Codex or the scrolls may open on a room that is not there. One keeps the
+# border of the kingdom's language: no sentence of Erathor's may stand in
+# binding record unattributed. Both walk on every push, because a broken door
+# and an unclaimed sentence travel the same way — quietly, in a copy nobody
+# read again.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ward:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Settle the Python the instruments need
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prove the keeper's tools compile
+        run: python3 -m py_compile tools/*.py
+
+      - name: Ward the doors as the scrolls keep them
+        run: python3 tools/ward_of_links.py --check
+
+      - name: Assemble the shelves a traveller opens
+        run: |
+          mkdir -p pages-dist
+          cp -R site data assets chronicles codex Rival tools pages-dist/
+          cp README.md CHANGELOG.md CONTRIBUTING.md OPEN-LETTER.md AGENTS.md 404.html pages-dist/
+          printf '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url=site/">\n<title>The Archive of Alderich</title>\n</head>\n<body>\n<p>Opening the <a href="site/">Archive of Alderich</a>&hellip;</p>\n</body>\n</html>\n' > pages-dist/index.html
+
+      - name: Ward the doors as they stand on the water
+        run: python3 tools/ward_of_links.py --artifact pages-dist --check
+
+      - name: Walk the Ward of the True Word
+        run: python3 tools/far_shore_register.py --ward --strict

@@ -47,6 +47,33 @@ authority. In Alderich a name is **entered, bound, and kept until the debt is
 paid**; the Tithe of the Spheres and the Rune of Aldur stand, not their
 counterfeits. See [The Ward of the True Word](chronicles/the-ward-of-the-true-word.md).
 
+Since Seedmoon 413 the Ward has a working edge, and a keeper uses it the way a
+forge uses a beam. Foreign **figures** may be entered — count them twice, once
+against their shore and once against an instrument of ours (Maren's clay tally,
+Marrow's coast count, Ansel's roll, Dorn's forge ledger, the bark at the Holt,
+the sealed Year 412 tally), and mark the entry ***agreed***, ***unweighed*** or
+***refused***, and no other way. Foreign **sentences** stay attributed in the
+same line that carries them, and never arrive as a decent paraphrase. See
+[The Assay of the Two Tables](chronicles/the-assay-of-the-two-tables.md).
+
+## Before you send a turn
+
+Three commands, plain Python, no dependencies:
+
+```bash
+python3 tools/ward_of_links.py --check             # every door opens on a room that exists
+python3 tools/far_shore_register.py --ward --strict # no false-god sentence unsigned
+python3 tools/far_shore_register.py --check        # is an answer owed to the far shore?
+```
+
+If the register says Erathor has turned, read the turn and answer it in a scroll
+in the same moon, then enter the head with `--update --answered <scroll>`. If the
+Ward lists a line of yours, attribute it in the line or strike it. If the link
+ward finds a door that opens on nothing — most often because the site was given a
+new wing and [`.github/workflows/pages.yml`](https://github.com/Aquaslopper/Alderich/blob/main/.github/workflows/pages.yml)
+was never told to ship its folder — mend it in the same scroll. All three run in
+CI on every push, and a broken door is refused at the gate.
+
 ## What to add
 
 The [quest scrolls](chronicles/quest-the-iron-crown.md) are open charges. The

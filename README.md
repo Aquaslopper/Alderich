@@ -13,6 +13,8 @@
 
 *"It was not an army that came across the western sea. It was a sentence."* Erathor knew our ink-hand watched its Lantern Road, and answered with intrusive wording — *"a name is spent, not borrowed,"* the Price Law, the Oath of the Lantern — planted in our counting-house and our posted charges. **Alderich follows the true gods; Erathor does not.** Under Aldur's Rune **no name is spent; every name entered stands bound until the debt is paid.** Justiciar Ysolde Mark and Tola Renwick struck the phrase from the Crown's tally, sealed [The Ward of the True Word](chronicles/the-ward-of-the-true-word.md), shut the Gullhaven moth-ledger channel as a conduit, and amended the Westward Lamps charge to bring back figures only. **Read the full open letter →** [OPEN-LETTER.md](OPEN-LETTER.md).
 
+> **⚖ Seedmoon 413 — the answer came back, and it came inside our own rules.** The *Grey Gull* returned to the Hollow Quay with two packets: **figures for the tally, sentences for the seal**, and nothing dressed as law. The Ward was worked as a procedure for the first time, and [The Assay of the Two Tables](chronicles/the-assay-of-the-two-tables.md) is its working edge — foreign counts weighed twice and entered once, marked *agreed*, *unweighed* or *refused*; walking copies sealed and witnessed. Three copies have come home glossed in a hand no clerk will claim, writing **Aldur's** grammar, not theirs. Erathor keeps a weekly watch on this kingdom's chronicle; the Hall now keeps a register back — [`tools/far_shore_register.py`](tools/far_shore_register.py) — because a creditor's ledger is answered with a creditor's ledger. Received: [The Figures from Aurenhold](chronicles/the-figures-from-aurenhold.md). Filed: [The Fourth Dossier](Rival/the-fourth-dossier.md). Posted: [Quest Scroll: The Foot of the Stair](chronicles/quest-the-foot-of-the-stair.md).
+
 ---
 
 **Alderich is not a setting described in this repository. This repository _is_ Alderich.**
@@ -46,18 +48,20 @@ To walk it from within the repository, serve the root and enter at `/site/`:
 python3 -m http.server 8000
 ```
 
+The Codex links outward into the scrolls it displays, so the archive is served **whole**: the chronicles, the codex volumes, the sealed dossiers and the open letter stand on the water beside it. The ward that keeps those doors true is [`tools/ward_of_links.py`](tools/ward_of_links.py) — run it with `--check` before a turn, and `--artifact pages-dist` against a built one, because a link that opens on nothing is the one lie a kingdom of written law cannot tell.
+
 ---
 
 ## 🗺️ The shelves of the archive
 
 | Door | What you will find |
 | --- | --- |
-| 📖 [`codex/`](codex) | The **Royal Codex** — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, the artifacts, the calendar, the **peoples**, the **ruins**, and the kingdom inside: economy, finance, military, politics |
-| 📜 [`chronicles/`](chronicles) | The scrolls — decrees, legends, records, and open **quest charges**, from the Decree of Founding to the word from the far shore |
-| 🗃️ [`data/`](data) | The realm as game-data — spells, monsters, artifacts, heroes, factions, towns (with five doors apiece), peoples, ruins, economy, military and government, kept as structured JSON |
-| 🧮 [`tools/`](tools) | The keeper's instruments — the **Keeper's Tally** (three-ledger engine) and **Winterfire** rumours; read the realm's records live. See [`tools/README.md`](tools/README.md) |
-| 🖼️ [`assets/`](assets) | The maps and portraiture — the kingdom map, the far-shore chart, the faces of the realm, and three new paintings: Alderhelm at dawn, the Council’s hands on the tree-and-crown table, and the Last Gate convoy. [`assets/web/`](assets/web) holds light copies for the browser; the full paintings stay here |
-| 🌐 [`site/`](site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The Royal Archive in your browser — Gate, Codex, Atlas, Crown & Council, Chronicle, and Quest Board, drawn live from the realm's records |
+| 📖 [`codex/`](https://github.com/Aquaslopper/Alderich/tree/main/codex) | The **Royal Codex** — history, geography, factions, the nine spheres, the pantheon, the bestiary, the heroes, the artifacts, the calendar, the **peoples**, the **ruins**, and the kingdom inside: economy, finance, military, politics |
+| 📜 [`chronicles/`](https://github.com/Aquaslopper/Alderich/tree/main/chronicles) | The scrolls — decrees, legends, records, and open **quest charges**, from the Decree of Founding to the word from the far shore |
+| 🗃️ [`data/`](https://github.com/Aquaslopper/Alderich/tree/main/data) | The realm as game-data — spells, monsters, artifacts, heroes, factions, towns (with five doors apiece), peoples, ruins, economy, military and government, kept as structured JSON |
+| 🧮 [`tools/`](https://github.com/Aquaslopper/Alderich/tree/main/tools) | The keeper's instruments — the **Keeper's Tally** (three-ledger engine) and **Winterfire** rumours; read the realm's records live. See [`tools/README.md`](tools/README.md) |
+| 🖼️ [`assets/`](https://github.com/Aquaslopper/Alderich/tree/main/assets) | The maps and portraiture — the kingdom map, the far-shore chart, the faces of the realm, and three new paintings: Alderhelm at dawn, the Council’s hands on the tree-and-crown table, and the Last Gate convoy. [`assets/web/`](https://github.com/Aquaslopper/Alderich/tree/main/assets/web) holds light copies for the browser; the full paintings stay here |
+| 🌐 [`site/`](https://github.com/Aquaslopper/Alderich/tree/main/site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The Royal Archive in your browser — Gate, Codex, Atlas, Crown & Council, Chronicle, and Quest Board, drawn live from the realm's records |
 | ⚔️ [`AGENTS.md`](AGENTS.md) | The **Axeon Core** — the sealed law of the world, and the keeper's charge |
 
 **New here? Take this path:**
@@ -101,7 +105,7 @@ In **Thawmoon 413** the King went to the Hollow Quay and put the deferred first 
 | --- | --- |
 | **Commits** | Entries in the [Year 412 Record](codex/history.md) — dated, signed, permanent |
 | **Issues** | Charges posted at the [Hall of the Sun](chronicles/quest-the-iron-crown.md) |
-| **Pull requests** | Scrolls delivered to the Circle (see [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`.github/pull_request_template.md`](.github/pull_request_template.md)) |
+| **Pull requests** | Scrolls delivered to the Circle (see [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`.github/pull_request_template.md`](https://github.com/Aquaslopper/Alderich/blob/main/.github/pull_request_template.md)) |
 | **Releases / tags** | A new **Age** begins: `v1.0` _The Founding of the Archive_, and so on |
 | **Contributors** | Scribes of the Circle — every hand that adds a scroll, and the record keeps its name |
 | **Branches** | Roads not yet taken — _what if_ the Crown marched south? |
