@@ -1,6 +1,8 @@
 # The Royal Codex of Alderich
 
 > **📣 Posted in front of the archive:** [An Open Letter from the Hall of the Sun](../OPEN-LETTER.md) — Thawmoon 413. Read aloud in Alderhelm, posted at the Hollow Quay and the frontiers, and sent west aboard the *Grey Gull* for the board at the *Gull & Anchor*: Alderich names Erathor's intrusion openly and declares that no name is spent in this realm.
+>
+> **⚖ Seedmoon 413 — the answer came back, and it came in two packets.** The far shore wrote figures for our tally and sentences for our seal, and nothing at all as law. The Hall received it under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md), weighed it by [The Assay of the Two Tables](../chronicles/the-assay-of-the-two-tables.md), and opened a charge to walk the stair going down and west: [Quest Scroll: The Foot of the Stair](../chronicles/quest-the-foot-of-the-stair.md).
 
 The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.
 
@@ -52,6 +54,9 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Western Watch](../chronicles/the-western-watch.md)** — Ansel's roll, Dorn's letter and Marrow's coast: ash-fires turn west, twice-weighed iron under a grey crown, and the beacons of the Second Age.
 - **[Quest Scroll: The Westward Lamps](../chronicles/quest-the-westward-lamps.md)** — carry the Crown's count across the Grey Weed Meridian and read what the far shore has written of our grey flames. Figures only, and nothing phrased as law.
 - **[The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md)** — Ysolde Mark's ruling against false-god wording: no name is spent in Alderich; every name entered stands bound until paid.
+- **[The Figures from Aurenhold](../chronicles/the-figures-from-aurenhold.md)** — Seedmoon 413: Erathor's answer arrives at the Hollow Quay in two packets, is read aloud under the Ward, and moves the mirror, the corroboration and the lamp owed west.
+- **[The Assay of the Two Tables](../chronicles/the-assay-of-the-two-tables.md)** — Seedmoon 413: foreign figures weighed twice and entered once; walking copies sealed and witnessed; three copies come home glossed in a hand no clerk will claim.
+- **[Quest Scroll: The Foot of the Stair](../chronicles/quest-the-foot-of-the-stair.md)** — Seedmoon 413: the first charge to leave the realm under the Ward as its own clause — walk the far shore's Lantern Road, count the stair going down and west, and set an Alderic lamp at its head.
 
 ## Intelligence Dossiers
 Records gathered beyond the borders of Alderich and kept under guild seal. **Erathor follows false gods, not the true gods of this realm:** everything in `Rival/` is attributed foreign speech, sealed under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md) and never binding in Alderich's law, oaths, or Codex.

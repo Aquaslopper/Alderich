@@ -23,13 +23,28 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Ward the archive's doors
+        run: python3 tools/ward_of_links.py --check
+
       - name: Assemble the Pages artifact
         run: |
           mkdir -p pages-dist
           cp -R site pages-dist/site
           cp -R data pages-dist/data
           cp -R assets pages-dist/assets
+          # The Codex links outward into the scrolls it displays: a chronicle
+          # named on the Gate must be readable on the water, not only in the
+          # repository. Ship the shelves the site opens doors to.
+          cp -R chronicles pages-dist/chronicles
+          cp -R codex pages-dist/codex
+          cp -R Rival pages-dist/Rival
+          cp -R tools pages-dist/tools
+          cp README.md CHANGELOG.md CONTRIBUTING.md OPEN-LETTER.md AGENTS.md pages-dist/
+          cp 404.html pages-dist/404.html
           printf '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url=site/">\n<title>The Archive of Alderich</title>\n</head>\n<body>\n<p>Opening the <a href="site/">Archive of Alderich</a>&hellip;</p>\n</body>\n</html>\n' > pages-dist/index.html
+
+      - name: Ward the doors as they stand on the water
+        run: python3 tools/ward_of_links.py --artifact pages-dist --check
 
       - name: Keep the assembled codex
         uses: actions/upload-artifact@v4

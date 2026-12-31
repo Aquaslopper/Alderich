@@ -1,0 +1,31 @@
+name: The Hollow Quay Register
+
+# A ledger, not a glass. Once a week (and on demand) the register compares
+# the head of Erathor's record with the turn Alderich last answered in
+# tools/far_shore_register.json. A green run means the far shore stands
+# answered here; a RED run means Erathor has turned and an answer is owed —
+# read the turn, answer it in a scroll, then stand the register down with
+# `--update` and commit the entered head. The same run walks the Ward of the
+# True Word over binding record, so a western sentence cannot enter Alduric
+# law unsigned. The register reads only what the rival kingdom publishes.
+
+on:
+  schedule:
+    - cron: "43 8 * * 1" # Mondays, before the far shore rings its own bell
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Alderich
+        uses: actions/checkout@v4
+
+      - name: Read who is owed
+        run: python3 tools/far_shore_register.py --check
+
+      - name: Walk the border of the kingdom's language
+        run: python3 tools/far_shore_register.py --ward --strict

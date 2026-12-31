@@ -80,9 +80,21 @@ const TIMELINE = [
   { moon: "Thawmoon 413", title: "An Open Letter to both shores", dread: false,
     text: "The Hall of the Sun publishes what Erathor planted and what Alderich did to counter it, nailing the letter to the gates and sending a copy west aboard the Grey Gull for the board at the Gull & Anchor. No cipher — let both shores read the same words.",
     href: "../OPEN-LETTER.md", link: "An Open Letter from the Hall of the Sun" },
+  { moon: "Seedmoon 413", title: "The answer comes back in two packets", dread: false,
+    text: "The Grey Gull returns on the first spring tide with figures for the tally and sentences for the seal — Erathor answering inside the Ward. Read aloud before the Justiciar and the Keeper of the Tally, struck once, and entered with this shore's weighing attached. The bearer who refused the Hand's silver is named in the royal roll; the lamp owed west is entered here also.",
+    href: "../chronicles/the-figures-from-aurenhold.md", link: "The Figures from Aurenhold" },
+  { moon: "Seedmoon 413", title: "The assay: weighed twice, entered once", dread: true,
+    text: "On Dorn’s iron-weight the Hall rules how a foreign figure may be believed, and every walking copy is numbered, sealed and witnessed. Three copies have come home glossed in a hand no clerk will claim — behind unbroken seals, in Alderic script, saying entered, not spent.",
+    href: "../chronicles/the-assay-of-the-two-tables.md", link: "The Assay of the Two Tables" },
+  { moon: "Seedmoon 413", title: "A charge to the foot of the stair", dread: false,
+    text: "The first charge to leave the realm carrying the Ward as its own clause: walk the far shore’s Lantern Road to the Barrow’s mouth, set a lamp of Alderich at the head of the stair going down and west, and count what stands there already.",
+    href: "../chronicles/quest-the-foot-of-the-stair.md", link: "Quest Scroll: The Foot of the Stair" },
 ];
 
 const SCROLLS = [
+  ["the-figures-from-aurenhold.md", "The Figures from Aurenhold", "Seedmoon 413", "Erathor's answer comes east in two packets: figures for the tally, sentences for the seal."],
+  ["the-assay-of-the-two-tables.md", "The Assay of the Two Tables", "Seedmoon 413", "Foreign counts weighed twice and entered once — and three sealed copies come home glossed."],
+  ["quest-the-foot-of-the-stair.md", "Quest Scroll: The Foot of the Stair", "Seedmoon 413", "Carry a lamp of Alderich to the head of the stair going down and west. Count; bind no name to a wick."],
   ["the-ward-of-the-true-word.md", "The Ward of the True Word", "Thawmoon 413", "False-god wording is struck from the tally; no name is spent in Alderich."],
   ["the-first-question.md", "The First Question", "Thawmoon 413", "The King asks the Far Lantern what it wants; the answer is spoken twice."],
   ["the-western-watch.md", "The Western Watch", "Thawmoon 413", "Ash-fires turn west; twice-weighed iron below the Anvil Gate; the beacons light."],
@@ -135,6 +147,10 @@ const QUESTS = [
     charge: "Carry the tally of the first question and Maren’s grey-flame count west across the Grey Weed Meridian to Gullhaven. Read the moth-ledgers’ dark-street count and the board of our grey flames, and learn whether a sixty-second lamp has been built below the stair down and west.",
     price: "Paid in kind from the Ravensbridge barns, plus 400 Crowns of Nightscale silver in escrow — take the silver and the Hand will ask for your answer spoken twice. By the Ward of the True Word, bring back figures only: no western doctrine in your oath or ledger. Do not speak a name of Erathor’s blood royal on that shore, and do not gaze into Mirrormere on your return.",
     href: "../chronicles/quest-the-westward-lamps.md" },
+  { posted: "Hall of the Sun · Seedmoon 413", title: "The Foot of the Stair",
+    charge: "Go west on the first cog out of the Hollow Quay, walk the far shore’s Lantern Road to the Barrow’s mouth, and count the stair that goes down and west: its steps, its air, its water, and whose lamps already stand on it. Set a lamp of Alderich at the head of it. Bring back a Fenling clay tree-and-crown whole, if you can carry it honestly.",
+    price: "Paid in kind out of the Ravensbridge barns, a line entered in the Rune of Aldur, and — for one who comes back — a name spoken at the hearth-fire. The 400 Crowns of Nightscale silver still stands in escrow, unclaimed by the last bearer: take it and the Hand will ask your answer twice. Speak no royal name, spend nothing, and bring back figures: the Ward travels with you.",
+    href: "../chronicles/quest-the-foot-of-the-stair.md" },
 ];
 
 let cache = {};          // dataset -> array

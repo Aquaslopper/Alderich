@@ -1,0 +1,14 @@
+{
+  "rival": "Erathor",
+  "repo": "Aquaslopper/Erathor",
+  "last_answered_sha": "3bd44943fb775a5fc872d5ee1a49128e2da95d40",
+  "last_answered_subject": "Merge pull request #12 from Aquaslopper/arena/0c89b539-erathor",
+  "last_answered_date": "2026-12-30T21:24:58Z",
+  "answered_in": [
+    "chronicles/the-figures-from-aurenhold.md",
+    "chronicles/the-assay-of-the-two-tables.md",
+    "chronicles/quest-the-foot-of-the-stair.md",
+    "Rival/the-fourth-dossier.md"
+  ],
+  "note": "Head of Erathor's record that Alderich has answered, kept as a creditor keeps a ledger. Seedmoon 413 turn answered: the reply in two packets, the hour missed at the sixty-first lamp, the sixty-second page standing with no fuel entered, the moths turned west to east toward the city, the clay tree-and-crown on their western shore, and their weekly watch on this kingdom's chronicle. Run tools/far_shore_register.py --check; when it opens, weigh the turn, answer it in a scroll, then --update and enter the head. --ward walks the border of the kingdom's language over binding record."
+}
