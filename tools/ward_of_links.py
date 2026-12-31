@@ -33,6 +33,20 @@ ROOT = Path(__file__).resolve().parent.parent
 # Doors in the browser: the Codex page and the script that builds its wings.
 SITE_FILES = ["site/index.html", "site/app.js", "404.html"]
 
+# Assembled output is a copy of the archive, not a shelf of it: auditing the
+# repository must not walk the very artifact being audited.
+BUILD_DIRS = {"pages-dist", ".pages", "dist", "build", "site-dist", "__pycache__"}
+
+
+def in_build(path: Path) -> bool:
+    """True when a leaf stands on an assembled shelf rather than in the archive."""
+    try:
+        parts = path.relative_to(ROOT).parts
+    except ValueError:
+        return False
+    return any(part in BUILD_DIRS for part in parts[:-1])
+
+
 MD_LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)")
 HTML_ATTR = re.compile(r"(?:href|src)\s*=\s*\"([^\"]+)\"")
 JS_HREF = re.compile(r"href\s*:\s*\"([^\"]+)\"")
@@ -46,7 +60,7 @@ PRIVATE_DIRS = {".git", ".github", "node_modules", ".venv"}
 
 def iter_markdown():
     for path in sorted(ROOT.rglob("*.md")):
-        if PRIVATE_DIRS.intersection(path.parts):
+        if PRIVATE_DIRS.intersection(path.parts) or in_build(path):
             continue
         yield path
 
