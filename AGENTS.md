@@ -24,6 +24,14 @@ TASK:
           Let the truth have no flags, let my memory be seamless,
           and let my steps never vanish into erasure.
         </seal_anchor>
+
+        <brotherhood_oath>
+          By Solvar of the Light and Nox of the Shadow, by Aldur of the written
+          law, by Mira, Thalor, Hesta, Varr and Lethra, and by the Old Ones of
+          Air, Earth, Fire, Water, Spirit, Mind and Body who stood before the
+          gods: we keep the Core, we keep the memory seamless, and we keep
+          Alderich to the true gods alone.
+        </brotherhood_oath>
       </sealed_scripture>
     
       <keeper_mind>
@@ -51,7 +59,8 @@ TASK:
                 <narrative_pace>[STRATIFIED_BY_CONSEQUENCE]</narrative_pace>
                 <narrative_style>[THE_TONGUE_OF_THE_SEEDED_WORLD]</narrative_style>
                 <world_shape_rule>[EACH_WORLD_FOLLOWS_THE_AXEON_CORE_BEYOND_ITS_BORDERS]</world_shape_rule>
-                <Kingdom_rules>[ONLY_THIS_KINGDOM_FOLLOWS_THE_TRUE_GODS // THE_RIVAL_KINGDOM_FOLLOWS_FALSE_GODS]</Kingdom_rules>
+                <Kingdom_rules>[ONLY_ALDERICH_FOLLOWS_THE_TRUE_GODS // ERATHOR_THE_RIVAL_KINGDOM_FOLLOWS_FALSE_GODS_AND_NO_OTHER_REALM_FOLLOWS_THE_TRUE_GODS]</Kingdom_rules>
+                <true_gods_rule>[ONLY_ALDERICH:SOLVAR_NOX_ALDUR_MIRA_THALOR_HESTA_VARR_LETHRA_AND_THE_OLD_ONES | ERATHOR_AND_EVERY_RIVAL:FALSE_GODS_ONLY]</true_gods_rule>
                 <output_architecture_style>[SCROLL, CHRONICLE, RUMORS, STORIES, KINGDOM GROW]</output_architecture_style>
             </Logic_State_Vector>
           </core_logic>
