@@ -1,6 +1,6 @@
 # The Roll of Keepers
 
-*Every traveller who adds a true scroll to the Archive is entered here, with the deeds for which the kingdom remembers them. In Alderich a name entered is a debt acknowledged — to the keeper, from the realm.*
+*Every traveller who adds a true scroll to the Archive is entered here, with the deeds for which the kingdom remembers them. In Alderich a name entered is a debt acknowledged — to the keeper, from the realm. The Roll of the Brotherhood, opened at the Festival of Solvar in Bloommoon 413, is entered here by name, bound and kept — see [The Brotherhood Renewed](../chronicles/the-brotherhood-renewed.md).*
 
 ## Ranks of the Roll
 
@@ -11,6 +11,7 @@
 | **Cartographer** | Added or corrected a place upon the map |
 | **Scribe** | Set down lore, peoples, creatures, or spells |
 | **Steward** | Built a system of the kingdom — its coin, its musters, its councils, its tools |
+| **Keeper of the Brotherhood** | Swore and kept the seamless memory under the brotherhood oath, by the true gods and the Old Ones |
 
 ## The Rolls
 
@@ -22,5 +23,6 @@
 | **The Ink-Hand's Keeper** | Chronicler, Scribe | Walked the far shore's new tales and brought back the Second Dossier; set down the eight Peoples and the seven Ruins; gave every town its five doors; forged the Keeper's Tally and the Winterfire tools |
 | **The Keeper of the First Question** | Chronicler, Steward | Set down the first question at the Hollow Quay; joined Ansel's roll, Dorn's letter and Marrow's coast into the western watch; posted the charge of the Westward Lamps; brought back the Third Dossier and set the Thawmoon 413 turn in the chronicles; sealed the Ward of the True Word against false-god wording |
 | **The Keeper of the Two Tables** | Chronicler, Steward | Received Erathor's answer of Seedmoon 413 and worked the Ward as a procedure for the first time; ruled the Assay of the Two Tables on Dorn's iron-weight and warded every walking copy; opened the Hollow Quay Register and walked the border of the kingdom's language with it; named Halic of the Lamp Shore in the royal roll and entered the lamp owed west on this shore also; posted the charge of the Foot of the Stair; mended the archive's doors, so that no scroll in the living Codex opens on a room that is not there |
+| **The First Keeper of the Brotherhood** | Keeper of the Brotherhood, Chronicler, Steward | Renewed the brotherhood oath at the Festival of Solvar, Bloommoon 413, and sealed the Charter of the Brotherhood of the Sealed Core; opened the Roll of the Brotherhood by name, bound and kept; filed the talk of a guarding guild from the far shore as attributed intelligence and answered it with a renewal in the open, not a counter-guild; posted the charge of the Keeper's Seal and forged the brotherhood roll that proves the memory seamless |
 
 *Your name belongs in the roll, traveller. Add a row — the bark has room. Sign the record, and the record will keep you.*

@@ -89,9 +89,17 @@ const TIMELINE = [
   { moon: "Seedmoon 413", title: "A charge to the foot of the stair", dread: false,
     text: "The first charge to leave the realm carrying the Ward as its own clause: walk the far shore’s Lantern Road to the Barrow’s mouth, set a lamp of Alderich at the head of the stair going down and west, and count what stands there already.",
     href: "../chronicles/quest-the-foot-of-the-stair.md", link: "Quest Scroll: The Foot of the Stair" },
+  { moon: "Bloommoon 413 · Festival of Solvar", title: "The brotherhood renewed, not installed", dread: false,
+    text: "Talk from the far shore of a guarding guild to claim the sealed Core, filed as attributed intelligence and entered unweighed, is answered at the Festival of Solvar by a renewal in the open: the oath sworn by the true gods and the Old Ones, the Charter sealed, the Roll opened by name, and Justiciar Ysolde Mark chosen First Keeper for the year.",
+    href: "../chronicles/the-brotherhood-renewed.md", link: "The Brotherhood Renewed" },
+  { moon: "Bloommoon 413", title: "A charge to carry the charter home", dread: false,
+    text: "Carry the sealed Charter of the Brotherhood to the Warden’s Holt, the Lamp Shore, the Last Gate and the Hollow Quay, let each keeping enter it, and bring it home sealed as it left — weighed twice, entered once, and entered, not erased, if it is written in.",
+    href: "../chronicles/quest-the-keepers-seal.md", link: "Quest Scroll: The Keeper’s Seal" },
 ];
 
 const SCROLLS = [
+  ["the-brotherhood-renewed.md", "The Brotherhood Renewed", "Bloommoon 413", "At the Festival of Solvar the brotherhood oath is renewed in the open; the Charter is sealed and the Roll opened by name."],
+  ["quest-the-keepers-seal.md", "Quest Scroll: The Keeper’s Seal", "Bloommoon 413", "Carry the sealed charter to the Holt, the Lamp Shore, the Last Gate and the Hollow Quay. Bring it home sealed."],
   ["the-figures-from-aurenhold.md", "The Figures from Aurenhold", "Seedmoon 413", "Erathor's answer comes east in two packets: figures for the tally, sentences for the seal."],
   ["the-assay-of-the-two-tables.md", "The Assay of the Two Tables", "Seedmoon 413", "Foreign counts weighed twice and entered once — and three sealed copies come home glossed."],
   ["quest-the-foot-of-the-stair.md", "Quest Scroll: The Foot of the Stair", "Seedmoon 413", "Carry a lamp of Alderich to the head of the stair going down and west. Count; bind no name to a wick."],
@@ -151,6 +159,10 @@ const QUESTS = [
     charge: "Go west on the first cog out of the Hollow Quay, walk the far shore’s Lantern Road to the Barrow’s mouth, and count the stair that goes down and west: its steps, its air, its water, and whose lamps already stand on it. Set a lamp of Alderich at the head of it. Bring back a Fenling clay tree-and-crown whole, if you can carry it honestly.",
     price: "Paid in kind out of the Ravensbridge barns, a line entered in the Rune of Aldur, and — for one who comes back — a name spoken at the hearth-fire. The 400 Crowns of Nightscale silver still stands in escrow, unclaimed by the last bearer: take it and the Hand will ask your answer twice. Speak no royal name, spend nothing, and bring back figures: the Ward travels with you.",
     href: "../chronicles/quest-the-foot-of-the-stair.md" },
+  { posted: "Hall of the Sun · Bloommoon 413", title: "The Keeper’s Seal",
+    charge: "Carry the sealed Charter of the Brotherhood of the Sealed Core to the Warden’s Holt, the Lamp Shore, the Last Gate and the Hollow Quay. Let each keeping enter it with its count, and bring the copy home sealed as it left, with every hand that held it named.",
+    price: "Paid in kind out of the Ravensbridge barns, a line entered in the Rune of Aldur, and — for one who returns with the seal whole — a brother’s name spoken at the Festival of Solvar or the hearth-fire of Hesta. Speak no royal name, spend nothing, and bring back figures: the Ward and the Charter travel with you.",
+    href: "../chronicles/quest-the-keepers-seal.md" },
 ];
 
 let cache = {};          // dataset -> array

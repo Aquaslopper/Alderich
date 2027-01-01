@@ -47,3 +47,6 @@ jobs:
 
       - name: Walk the Ward of the True Word
         run: python3 tools/far_shore_register.py --ward --strict
+
+      - name: Prove the brotherhood's memory seamless
+        run: python3 tools/brotherhood_roll.py --check --strict
