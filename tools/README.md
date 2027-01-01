@@ -58,4 +58,15 @@ python3 tools/ward_of_links.py --artifact pages-dist  # audit the deployed tree
 
 A folder counts as a door only when a leaf stands in it, because Pages lists no shelves. When the ward finds a broken door, mend the link or ship the folder — and remember that a new wing in the site needs its folder in [`.github/workflows/pages.yml`](https://github.com/Aquaslopper/Alderich/blob/main/.github/workflows/pages.yml) as well as its links.
 
+## The Brotherhood Roll — [`brotherhood_roll.py`](brotherhood_roll.py)
+
+The brotherhood oath binds the keepers of this realm to keep the Core, keep the memory seamless, and keep Alderich to the true gods alone. Talk from the far shore of a guarding guild to claim the sealed Core, filed as attributed intelligence in [The Fifth Dossier](../Rival/the-fifth-dossier.md), must answer to that record: who keeps it, by what oath, and since when. This roll walks the record and says whether the answer stands.
+
+```bash
+python3 tools/brotherhood_roll.py                 # report the standing
+python3 tools/brotherhood_roll.py --check         # exit 1 on a gap in the seamless memory
+```
+
+It checks that the sealed scroll's oath names the true gods and the Old Ones, that the Codex and the structured record both carry the Brotherhood of the Sealed Core with the same sigil, that every chronicle stands in the Codex index, that the renewal, the charge and the fifth dossier stand on the shelves that must carry them, and that no binding shelf claims a guarding guild unattributed. The roll reports; a keeper mends the drawer or signs the record.
+
 *— The Circle of the Spheres (keeper's instruments division)*
