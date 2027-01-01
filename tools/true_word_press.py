@@ -116,6 +116,20 @@ def main() -> int:
     if not any(f.startswith("codex/index.md") or f.startswith("missing scroll") for f in findings):
         say("  chronicles: the founding, the charter, the first sheet and the charge are indexed")
 
+    # Name discipline (Charter, Article VII): the rival shore will read
+    # every opening we publish and quote it back. The brokers' nickname for
+    # the Press is filed once, attributed, in the founding record — it must
+    # never stand in a masthead, a site banner, the front-door record, or
+    # the westbound sheet itself, where it would do the rival's headline
+    # work for him.
+    openings = ["site/index.html", "site/app.js", "README.md",
+                "chronicles/the-first-broadsheet.md"]
+    labelled = [rel for rel in openings if "smear press" in read(rel).lower()]
+    if labelled:
+        findings.append("openings: the rival's nickname for the Press stands in " + ", ".join(labelled))
+    else:
+        say("  openings: no rival nickname in the masthead, banners or westbound sheet")
+
     app = read("site/app.js")
     if "press.json" not in app or "the-first-broadsheet.md" not in app:
         findings.append("site/app.js: the Press volume or the first broadsheet is not entered")

@@ -19,17 +19,17 @@ Read that again at your own hearth. Their road of light ends at sixty-one. The s
 
 Alderich's lamps are entered by name and counted weekly, and Maren's tally goes on below. We publish their count because they published it, and we do not add a lamp to their road to make the telling kinder.
 
-## A lantern god cannot hold a crown — *refused as authority*
+## Their crown rests on lights going out — *refused as authority*
 
 Erathor swears its crown by **their Oath of the Lantern**, in their words as filed in [The Ward of the True Word](the-ward-of-the-true-word.md): *so long as the lights of Aurenhold burn, the Crown holds* — their attributed formula, refused here as law. Their gods are named as theirs and never as ours: Aurel their lantern-bearer, Mora their tide-mother, Kharr their ironfather, Syl their thorn-lady, and the power their own carvers will not name, with their four elemental courts standing older than their gods in their telling.
 
 Under Solvar the Crown of Alderich does not hold by a flame that can be pinched out between finger and thumb. It holds by the Stillmoon oath — *a king serves the realm before himself* — sworn under Solvar of the Light and Nox of the Shadow, with Aldur of the written law beneath them and the Old Ones before them all. Their mandate is a wick. Ours is an oath. Their own third winter of dimming, in their own telling, is the proof entered against them.
 
-## A guild with no charter — *unweighed*
+## Their reported guild: no charter shown — *unweighed*
 
 Their harbour talk, as their brokers carried it to the Hollow Quay and as [The Fifth Dossier](../Rival/the-fifth-dossier.md) filed it, speaks of a guild to be set up on the far shore that would guard the sealed Core. In their reported telling it is a guild with a door, and a door, their collectors say, is a place where a name may be asked for.
 
-Here is what no Alderic eye has seen: no charter. No seal. No seat. No oath. No figure weighed on this shore's beam for their guild's number, master or price. The talk is therefore entered ***unweighed***, and the Press prints it as talk.
+Here is what no Alderic eye has seen, as of this Haymoon issue: no charter shown. No seal. No seat. No oath. No figure weighed on this shore's beam for their guild's number, master or price. The talk is therefore entered ***unweighed***, and the Press prints it as talk. If a charter is shown, the Press will weigh it and print the mark — the headline above claims nothing beyond this moon's beam, and can be quoted whole without making it say more.
 
 And the Hall's finding stands beside it, printed in the same ink: a guard is not a keeping, and an oath is sworn to a god. A guild sworn to Erathor's attributed gods cannot keep a Core sworn to the true gods of Alderich and the Old Ones who stood before them. The brotherhood keeps the memory seamless — it does not stand at a door asking for your name. If their guild ever shows a charter, the Press will weigh it, mark it, and print the mark. Until then their promised guard is a door drawn on air, and the realm is invited to knock and listen to the echo.
 
@@ -53,7 +53,7 @@ Maren the Lampwright counts the grey flames at Mirrormere weekly, as she has sin
 
 ## Eighteen hundred Crowns stand unpaid for Thornwood — *standing, by the Hall's own entry*
 
-This sheet will not smear a neighbour with ink it will not use at home. The **1,800 Crowns bound in the Rune of Aldur for Elowen, Bram and Serrick remain unpaid and standing**, the three lines in the royal roll remain blank, and remembrance at the Hearth of Hesta is not entered as payment. The Press prints the figure every issue until the Council pays it in coin, in kind, or in names spoken at a hearth-fire of Hesta — as Aldur's law requires, and not by burning a name for light.
+This sheet will not print a line against a neighbour that it will not print, in the same ink, of Alderich herself. The **1,800 Crowns bound in the Rune of Aldur for Elowen, Bram and Serrick remain unpaid and standing**, the three lines in the royal roll remain blank, and remembrance at the Hearth of Hesta is not entered as payment. The Press prints the figure every issue until the Council pays it in coin, in kind, or in names spoken at a hearth-fire of Hesta — as Aldur's law requires, and not by burning a name for light.
 
 ## The third drawer stays sealed — *found, not explained*
 
@@ -61,6 +61,16 @@ The Drawer Watch counts the Spire's three licence drawers with two keepers at ev
 
 ---
 
-*— Set by the Runescribes of Aldur at the Press-House, Alderhelm; weighed by Tola Renwick, Keeper of the Tally; Hollow Quay desk, Kerrin of the Quays, Keeper of the Press; under the Ward of the True Word and the seal of Justiciar Ysolde Mark. Corrections to the next issue, in the same ink. What is found written in a travelling copy is entered, not erased.*
+## To the reader across the sea: the reply box
+
+*This sheet will be read at Gullhaven. It is written for that reading.*
+
+If your shore disputes a figure above, send the figure: it will be weighed twice on this shore's beam and entered with its mark. If a charter, seal or oath for the guild named above exists, show it: it will be weighed and entered the same way. Answers arriving as attributed sentences are printed as yours, under your tellers' names, figures for the tally and sentences for the seal — as every answer between our shores has travelled since Seedmoon.
+
+An error found in this sheet is corrected in the next issue, in the same size of ink, on the same boards. The wrong line is entered as wrong in the Press roll; it is not scraped out, and neither is your reply.
+
+---
+
+*— Set by the Runescribes of Aldur at the Press-House, Alderhelm; weighed by Tola Renwick, Keeper of the Tally; Hollow Quay desk, Kerrin of the Quays, Keeper of the Press; under the Ward of the True Word and the seal of Justiciar Ysolde Mark. Corrections to the next issue, in the same ink. What is found written in a travelling copy is entered, not erased. The packet that sails west carries the filed foreign items and this reply box only: no bearer or crier names, no board counts, and no witness-roll aboard.*
 
 *Unresolved:* whether the far shore pins this sheet beside its board at Gullhaven or strikes it; whether their promised guild ever shows a charter to weigh; and whether their sixty-second page stays blank. The next issue will say what the tally says. — *The True Word Press, Haymoon 413*

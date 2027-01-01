@@ -10,7 +10,7 @@ This volume is the human-readable keeping of [`data/press.json`](../data/press.j
 
 **The True Word Press** is a civic keeping chartered by the Council of Free Houses, sigil **a bell above a sealed sheet, bound in Aldur's rune**. The Press-House stands by the Hall of the Sun in Alderhelm, where the Runescribes set the sheets; the Hollow Quay desk stands in Kerrin's counting-house at Stormhaven, where the far shore's packets land. The Keeper of the Press is **Kerrin of the Quays, with Tola Renwick, Keeper of the Tally**, under **Justiciar Ysolde Mark**. See [Factions & Houses](factions.md) and [Politics of Alderich](politics.md).
 
-The far shore's brokers call it the smear press, in their telling; the Hall entered the nickname as attributed foreign speech and kept its own name. The Press smears by plain telling only: it prints the filed record, attributed and marked, and adds no charge it cannot file.
+The brokers' nickname for the Press is filed once, attributed, in the founding record as their speech about us; it stands in no masthead, banner or westbound copy, because a sheet branded with its rival's insult has written the rival's headline for him. The Press tells plain: it prints the filed record, attributed and marked, and adds no charge it cannot file.
 
 The full charter is [The Press Charter](../chronicles/the-press-charter.md), and the founding record is [The True Word Press](../chronicles/the-true-word-press.md).
 
@@ -21,15 +21,15 @@ Issue the First went out at the Lighting of the Forge, Haymoon 413. Its items, w
 | Item | Mark | Source on this shore |
 | --- | --- | --- |
 | Their Sixty-First Lamp Is an Hour Behind | *Agreed* (figures) | Erathor's figures in [The Figures from Aurenhold](../chronicles/the-figures-from-aurenhold.md), weighed against Maren's clay tally |
-| A Lantern God Cannot Hold a Crown | *Refused as authority* | Their attributed formula, struck in [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md); the Stillmoon oath under Solvar stands |
-| A Guild with No Charter | *Unweighed* | Their reported talk in [The Fifth Dossier](../Rival/the-fifth-dossier.md); no charter, seal, seat or oath seen |
+| Their Crown Rests on Lights Going Out | *Refused as authority* | Their attributed formula, struck in [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md); the Stillmoon oath under Solvar stands |
+| Their Reported Guild: No Charter Shown | *Unweighed* | Their reported talk in [The Fifth Dossier](../Rival/the-fifth-dossier.md); as of Haymoon 413, no charter, seal, seat or oath shown |
 | No Name Is Spent in Alderich | *Refused* | Their spent-name doctrine, attributed and refused under Aldur's Rune |
 | Their Price Forgets; Aldur's Tithe Is Kept | *Refused as authority* | Their attributed price-doctrine against the Tithe of the Spheres |
 | Maren's Tally at the Lamp Shore Goes On | *Agreed on this shore* | Maren the Lampwright's weekly clay tally |
 | Eighteen Hundred Crowns Stand Unpaid for Thornwood | *Standing* | The Rune of Aldur entry for Elowen, Bram and Serrick — unpaid |
 | The Third Drawer Stays Sealed | *Found, not explained* | The Drawer Watch count, with Vell and Elira |
 
-The six articles of the charter bind every issue: news is entered, not rumoured; the true gods alone stand in the masthead; smear is by plain telling only; no name is spent; copies are warded and read aloud; and the Press prints Alderich's own debts in the same ink as its neighbour's.
+The seven articles of the charter bind every issue: news is entered, not rumoured; the true gods alone stand in the masthead; charges are told plain and filed; no name is spent; copies are warded and read aloud; the Press prints Alderich's own debts in the same ink as its neighbour's; and every item is written for a hostile reader, with a standing reply box for the shore it tells against.
 
 ## The Boards and the Crier's Road
 
@@ -43,6 +43,7 @@ The first copies travel under [Quest Scroll: The Crier's Road](../chronicles/que
 2. **Attributed in the item.** Their sentences stand under their tellers' names in the same item; no paraphrase carries their doctrine into our law.
 3. **Read whole.** The sheet's items against Erathor and its items against Alderich's own unpaid debts are pinned together, or not at all.
 4. **Corrected in the open.** An error is printed wrong in the next issue, in the same size of ink; the wrong sheet is entered, not erased.
+5. **Written to be quoted back.** The far shore will pin the sheet at Gullhaven and quote it for an overclaim, so headlines claim no more than their marks carry, foreign items rest on filed figures first, and the reply box invites a disputed figure or a shown charter to be weighed in the next issue. Bearer names, circulation counts and witness-rolls never sail west.
 
 ## Unresolved
 

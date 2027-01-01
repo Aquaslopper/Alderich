@@ -23,7 +23,7 @@ At each board, answer with figures and mark each one ***agreed***, ***unweighed*
 3. At each board, was any sentence of the sheet repeated back to you as Alderich's law that belongs to the far shore's telling? Enter who said it — attributed, theirs — and do not correct the hearer by repeating the doctrine unsigned.
 4. Does the board's own count agree with the sheet's count — Maren's tally, Ansel's roll, Dorn's ledger, the bark at the Holt?
 
-Bring the roll of your witnesses home to Alderhelm sealed as it left, numbered at both ends in Aldur's rune, with every hand that held a copy entered by name or by berth where a name was not given.
+Bring the roll of your witnesses home to Alderhelm sealed as it left, numbered at both ends in Aldur's rune, with every hand that held a copy entered by name or by berth where a name was not given. That roll — names, households-heard counts and board figures — stays at the Alderhelm desk. It does not sail west, is not pinned beside the sheet, and is not read aloud at a board: the far shore will read the sheet itself, and must not be handed the names of the hands that carried it.
 
 ## The Rules of the Road
 
@@ -31,6 +31,7 @@ This charge travels with [The Press Charter](the-press-charter.md) as its method
 
 - **Figures travel; sentences are attributed.** Bring back counts, dates and quotations under their tellers' names. If a hearer asks you what a name, a price or an oath *is* in Erathor's law, answer with the attributed telling and the Alderic refusal in the same breath.
 - **Read whole, or not at all.** No crier may read only the items against the far shore and leave the Thornwood debt, the broken drawer and Maren's tally unpinned. The sheet is one sheet.
+- **Expect a hostile reading.** The rival shore will read this sheet, pin it, and quote it looking for an overclaim. Read no headline beyond its mark; if a hearer throws a line of the sheet back at you as a callout, bring the exact line and the figure disputed home sealed with your roll — an answer owed is entered to the reply box in the next issue, in the same size of ink, not argued on the road.
 - **Do not buy the telling, and do not sell it.** Refuse Nightscale silver for a copy, a reading or a silence. The shut harbour channel stays shut; you carry figures and this sheet, nothing phrased as law.
 - **Spend nothing.** Speak no name of any blood royal as price, fuel or guarantee on this road. A name you enter is bound until the debt is paid.
 

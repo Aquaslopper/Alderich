@@ -56,7 +56,7 @@ Since Haymoon 413 the Ward also has a public edge: **the True Word Press**
 press item enters it in [`data/press.json`](data/press.json) and in
 [The True Word Press](codex/the-true-word-press.md) together, with its mark —
 ***agreed***, ***unweighed*** or ***refused*** — and its attribution in the
-same item. The Press smears by plain telling only: it prints the filed record
+same item. The Press tells plain, written for a hostile reader: it prints the filed record
 and adds no charge the record cannot file, and it prints Alderich's own unpaid
 debts in the same ink. An item for the Press that cannot say whose telling it
 carries does not go to press.

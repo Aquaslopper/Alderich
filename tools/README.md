@@ -59,7 +59,7 @@ The state in [`hearth_roll.json`](hearth_roll.json) names what must be present. 
 
 ## The True Word Press — [`true_word_press.py`](true_word_press.py)
 
-Alderich's own news, chartered in Haymoon 413: broadsheets weighed twice and entered once, read aloud at seven news boards. This instrument proves that the Press stands in both the human-readable Codex and the structured record — the charter, the Keeper of the Press, the faction, the eight marked items of the First Broadsheet, and the four founding scrolls — and that every broadsheet item from beyond the sea carries its Assay mark and its attribution. It does not decide what the news should say; it proves the item was attributed and marked before it was pinned.
+Alderich's own news, chartered in Haymoon 413: broadsheets weighed twice and entered once, read aloud at seven news boards, written for a hostile reader across the sea. This instrument proves that the Press stands in both the human-readable Codex and the structured record — the charter, the Keeper of the Press, the faction, the eight marked items of the First Broadsheet, and the four founding scrolls — and that every broadsheet item from beyond the sea carries its Assay mark and its attribution. It also holds the name discipline of Article VII: the rival's nickname for the Press, filed once attributed in the founding record, must never stand in a masthead, a site banner, the front-door record, or the westbound sheet itself. It does not decide what the news should say; it proves the item was attributed and marked before it was pinned.
 
 ```bash
 python3 tools/true_word_press.py                 # report the keeping

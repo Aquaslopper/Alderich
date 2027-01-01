@@ -115,7 +115,7 @@ const TIMELINE = [
     text: "A new hearth-town on the King's Road receives five doors, the Compact Stone and a first Greenmoon Fair. The realm's structured record now holds sixteen settlements and 108,020 souls.",
     href: "../chronicles/the-hearthcross-charter.md", link: "The Hearthcross Charter" },
   { moon: "Haymoon 413 · Lighting of the Forge", title: "Alderich has its own news", dread: false,
-    text: "Sealed papers informed the Hall but not the realm, so the Council charters the True Word Press: broadsheets weighed twice and entered once, read aloud at seven boards. The far shore calls it the smear press in their telling; Alderich answers by plain attributed telling.",
+    text: "Sealed papers informed the Hall but not the realm, so the Council charters the True Word Press: broadsheets weighed twice and entered once, read aloud at seven boards, written for a hostile reader across the sea who will quote them back.",
     href: "../chronicles/the-true-word-press.md", link: "The True Word Press" },
   { moon: "Haymoon 413", title: "The First Broadsheet is pinned", dread: true,
     text: "Issue the First tells the gates Erathor's attributed record — their hour-behind lamp agreed, their charterless guarding-guild talk unweighed, their false gods refused — beside Maren's tally, the sealed third drawer and the Thornwood debt still unpaid.",
@@ -127,7 +127,7 @@ const TIMELINE = [
 
 const SCROLLS = [
   ["the-true-word-press.md", "The True Word Press", "Haymoon 413", "Alderich founds its own news, because sealed papers do not inform a realm; Kerrin of the Quays is Keeper of the Press."],
-  ["the-press-charter.md", "The Press Charter", "Haymoon 413", "Six articles: news entered not rumoured, true gods in the masthead, smear by plain telling, no name spent, copies read aloud, our own debts in the same ink."],
+  ["the-press-charter.md", "The Press Charter", "Haymoon 413", "Seven articles: news entered not rumoured, true gods in the masthead, charges told plain and filed, no name spent, copies read aloud, our own debts in the same ink, every item written for a hostile reader."],
   ["the-first-broadsheet.md", "The First Broadsheet", "Haymoon 413", "Issue the First — Erathor's record told plain and marked, beside Maren's tally, the sealed drawer and the unpaid Thornwood debt."],
   ["quest-the-criers-road.md", "Quest Scroll: The Crier’s Road", "Haymoon 413", "Carry the First Broadsheet whole to the Holt, the Lamp Shore, the Last Gate, the Anvil Gate and Hearthcross."],
   ["the-greenmoon-compact.md", "The Greenmoon Compact", "Greenmoon 413", "Five articles join the Hearth Roll, the Drawer Watch, the Keepers, Hearthcross and the Roll of Nine Hearths."],
