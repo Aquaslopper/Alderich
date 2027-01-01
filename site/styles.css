@@ -323,6 +323,14 @@ a { color: var(--accent); }
 .scroll-card span { color: var(--ink-dim); font-size: 13px; line-height: 1.5; }
 .scroll-card .when { color: var(--gold-soft); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
 
+/* ---------- The News (True Word Press broadsheets) ---------- */
+.news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(272px, 1fr)); gap: 14px; margin-top: 14px; }
+.news-card { border: 1px solid var(--border); border-top: 4px solid var(--gold-soft); background: linear-gradient(170deg, var(--parchment), #e2d0a4); color: var(--parchment-ink); padding: 18px 20px 15px; border-radius: 3px; box-shadow: var(--shadow); }
+.news-card .posted { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #7a5c22; }
+.news-card h3 { margin: 6px 0 8px; font-size: 19px; color: #3a2a0e; }
+.news-card p { font-size: 14px; line-height: 1.6; margin: 0 0 9px; }
+.news-card .mark { font-style: italic; border-top: 1px dashed #a5813d; padding-top: 8px; font-size: 13px; }
+
 /* ---------- Quest Board ---------- */
 .quest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 14px; }
 .quest-card { border-radius: 3px; padding: 22px 22px 19px; background: linear-gradient(170deg, var(--parchment), #d9c69c); color: var(--parchment-ink); border: 1px solid #8c6f33; box-shadow: var(--shadow); position: relative; }

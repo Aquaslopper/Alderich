@@ -51,14 +51,25 @@ the sealed Year 412 tally), and mark the entry ***agreed***, ***unweighed*** or
 same line that carries them, and never arrive as a decent paraphrase. See
 [The Assay of the Two Tables](chronicles/the-assay-of-the-two-tables.md).
 
+Since Haymoon 413 the Ward also has a public edge: **the True Word Press**
+([The Press Charter](chronicles/the-press-charter.md)). A keeper who adds a
+press item enters it in [`data/press.json`](data/press.json) and in
+[The True Word Press](codex/the-true-word-press.md) together, with its mark —
+***agreed***, ***unweighed*** or ***refused*** — and its attribution in the
+same item. The Press smears by plain telling only: it prints the filed record
+and adds no charge the record cannot file, and it prints Alderich's own unpaid
+debts in the same ink. An item for the Press that cannot say whose telling it
+carries does not go to press.
+
 ## Before you send a turn
 
-Three commands, plain Python, no dependencies:
+Four commands, plain Python, no dependencies:
 
 ```bash
 python3 tools/ward_of_links.py --check             # every door opens on a room that exists
 python3 tools/far_shore_register.py --ward --strict # no false-god sentence unsigned
 python3 tools/far_shore_register.py --check        # is an answer owed to the far shore?
+python3 tools/true_word_press.py --check           # the Press keeping: marked, attributed, pinned
 ```
 
 If the register says Erathor has turned, read the turn and answer it in a scroll
@@ -66,7 +77,7 @@ in the same moon, then enter the head with `--update --answered <scroll>`. If th
 Ward lists a line of yours, attribute it in the line or strike it. If the link
 ward finds a door that opens on nothing — most often because the site was given a
 new wing and [`.github/workflows/pages.yml`](https://github.com/Aquaslopper/Alderich/blob/main/.github/workflows/pages.yml)
-was never told to ship its folder — mend it in the same scroll. All three run in
+was never told to ship its folder — mend it in the same scroll. All four run in
 CI on every push, and a broken door is refused at the gate.
 
 ## What to add

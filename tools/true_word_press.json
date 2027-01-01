@@ -1,0 +1,30 @@
+{
+  "roll": "The True Word Press and its First Broadsheet",
+  "keeper": "Kerrin of the Quays, with Tola Renwick",
+  "turn": "Haymoon 413",
+  "required_names": [
+    "The True Word Press",
+    "The Press Charter",
+    "Keeper of the Press",
+    "The First Broadsheet",
+    "Their Sixty-First Lamp Is an Hour Behind",
+    "A Lantern God Cannot Hold a Crown",
+    "A Guild with No Charter",
+    "No Name Is Spent in Alderich",
+    "Their Price Forgets; Aldur's Tithe Is Kept",
+    "Maren's Tally at the Lamp Shore Goes On",
+    "Eighteen Hundred Crowns Stand Unpaid for Thornwood",
+    "The Third Drawer Stays Sealed"
+  ],
+  "required_offices": [
+    "keeper-of-the-press"
+  ],
+  "required_faction": "true-word-press",
+  "required_chronicles": [
+    "chronicles/the-true-word-press.md",
+    "chronicles/the-press-charter.md",
+    "chronicles/the-first-broadsheet.md",
+    "chronicles/quest-the-criers-road.md"
+  ],
+  "note": "A keeper runs --check before a turn. A missing name, office, faction or chronicle, an unmarked item, or an unattributed far-shore sentence in the Press keeping is a gap; the instrument reports, and a keeper mends the drawer or signs the record."
+}

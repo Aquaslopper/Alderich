@@ -21,6 +21,8 @@
 
 > **🌿 The Greenmoon Compact — a hearth-town and a keeper's roll.** Alderich seals [The Greenmoon Compact](chronicles/the-greenmoon-compact.md): the Hearth Roll of the Lost, the Drawer Watch, the Keepers of the Hearth Roll, **Hearthcross** and the **Roll of Nine Hearths**. The new [Hearth Roll volume](codex/hearth-roll.md) and [`data/hearth.json`](data/hearth.json) keep the names and counts; [The Hearthcross Charter](chronicles/the-hearthcross-charter.md) gives the sixteenth settlement five doors. Charges stand for [The Drawer Watch](chronicles/quest-the-drawer-watch.md) and [The Hearthcross Fair](chronicles/quest-the-hearthcross-fair.md), and [`tools/hearth_roll.py`](tools/hearth_roll.py) checks the keeping.
 
+> **📰 Haymoon 413 — Alderich has its own news.** Sealed dossiers informed the Hall, but Erathor's tellings counted our grey lamps at Gullhaven while our own households heard only rumour — so the Council charters [The True Word Press](chronicles/the-true-word-press.md): broadsheets weighed twice and entered once, read aloud at seven news boards, copies sent west aboard the *Grey Gull*. The far shore calls it the smear press in their telling; Alderich answers by plain attributed telling. [The First Broadsheet](chronicles/the-first-broadsheet.md) prints their hour-behind lamp *agreed*, their charterless guarding-guild talk *unweighed*, and their false gods *refused* — beside Maren's tally, the sealed third drawer, and the Thornwood debt still unpaid. [Quest Scroll: The Crier's Road](chronicles/quest-the-criers-road.md) carries it whole to the watches, and [`tools/true_word_press.py`](tools/true_word_press.py) proves every item attributed and marked.
+
 ---
 
 **Alderich is not a setting described in this repository. This repository _is_ Alderich.**
@@ -39,10 +41,11 @@ gone out.
 
 Open the **Codex of Alderich** in your browser at
 **[aquaslopper.github.io/Alderich](https://aquaslopper.github.io/Alderich/)** —
-served from this repo by GitHub Pages. The archive now stands as a small kingdom in itself, in six wings:
+served from this repo by GitHub Pages. The archive now stands as a small kingdom in itself, in seven wings:
 
 - **The Gate** — Alderhelm at dawn, the realm's figures, and doors left ajar
-- **The Codex** — twelve searchable volumes (spells to ruins), filtered and read in full
+- **The Codex** — thirteen searchable volumes (spells to ruins, press to hearth), filtered and read in full
+- **The News** — the True Word Press's living broadsheet: every item attributed and marked *agreed*, *unweighed* or *refused*
 - **The Atlas** — sixteen settlements pinned upon the painted map, by region
 - **Crown & Council** — the seats of power, the laws that bite, and the interactive **Royal Ledger** on the sealed 412 tally
 - **The Chronicle** — the Year 412 Record as a timeline, with every scroll of the archive linked
@@ -67,7 +70,7 @@ The Codex links outward into the scrolls it displays, so the archive is served *
 | 🗃️ [`data/`](https://github.com/Aquaslopper/Alderich/tree/main/data) | The realm as game-data — spells, monsters, artifacts, heroes, factions, towns (with five doors apiece), peoples, ruins, economy, military and government, kept as structured JSON |
 | 🧮 [`tools/`](https://github.com/Aquaslopper/Alderich/tree/main/tools) | The keeper's instruments — the **Keeper's Tally** (three-ledger engine) and **Winterfire** rumours; read the realm's records live. See [`tools/README.md`](tools/README.md) |
 | 🖼️ [`assets/`](https://github.com/Aquaslopper/Alderich/tree/main/assets) | The maps and portraiture — the kingdom map, the far-shore chart, the faces of the realm, and three new paintings: Alderhelm at dawn, the Council’s hands on the tree-and-crown table, and the Last Gate convoy. [`assets/web/`](https://github.com/Aquaslopper/Alderich/tree/main/assets/web) holds light copies for the browser; the full paintings stay here |
-| 🌐 [`site/`](https://github.com/Aquaslopper/Alderich/tree/main/site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The Royal Archive in your browser — Gate, Codex, Atlas, Crown & Council, Chronicle, and Quest Board, drawn live from the realm's records |
+| 🌐 [`site/`](https://github.com/Aquaslopper/Alderich/tree/main/site) · [Live Codex](https://aquaslopper.github.io/Alderich/) | The Royal Archive in your browser — Gate, Codex, Atlas, Crown & Council, Chronicle, Quest Board, and the News, drawn live from the realm's records |
 | ⚔️ [`AGENTS.md`](AGENTS.md) | The **Axeon Core** — the sealed law of the world, and the keeper's charge |
 
 **New here? Take this path:**

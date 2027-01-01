@@ -53,3 +53,6 @@ jobs:
 
       - name: Prove the Greenmoon keeping
         run: python3 tools/hearth_roll.py --check
+
+      - name: Prove the True Word Press keeping
+        run: python3 tools/true_word_press.py --check

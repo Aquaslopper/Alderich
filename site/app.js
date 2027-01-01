@@ -1,5 +1,5 @@
 // The Codex of Alderich — a build-free royal archive that reads /data/*.json
-// Wings: Gate (home) · Codex · Atlas · Crown & Council · Chronicle · Quest Board
+// Wings: Gate (home) · Codex · Atlas · Crown & Council · Chronicle · Quest Board · News (True Word Press)
 const SOURCE = "../data";
 
 const DATASETS = {
@@ -11,6 +11,8 @@ const DATASETS = {
                blurb: "Relics catalogued by tier — Lesser, Greater, Legendary. Every one of them wants something; the curse column is where the truth lives." },
   hearth:    { label: "Hearth Roll", file: "hearth.json", title: "The Hearth Roll of the Lost",   icon: "🕯", filter: "type",
                blurb: "The Greenmoon keeping — the three names, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths." },
+  press:     { label: "True Word Press", file: "press.json", title: "The True Word Press — Alderich's Own News", icon: "📰", filter: "type",
+               blurb: "The Haymoon keeping — the Press Charter, the First Broadsheet's eight marked items, the seven news boards and the Keeper of the Press. Every far-shore item attributed and marked agreed, unweighed or refused." },
   heroes:    { label: "Heroes",    file: "heroes.json",    title: "Heroes of the Realm",          icon: "⚔", filter: "sphere",
                blurb: "The old vocations and the later callings — knights, paladins, witch-hunters, mariners, runescribes. Each class is bound to a sphere and an oath." },
   factions:  { label: "Factions",  file: "factions.json",  title: "Factions & Houses",            icon: "⚑", filter: "type",
@@ -20,7 +22,7 @@ const DATASETS = {
   military:  { label: "Military",  file: "military.json",  title: "The Military of Alderich",     icon: "♜", filter: "region",
                blurb: "Eleven forces held together by charter and contract: who holds each gate, what they are paid, and who they actually answer to." },
   government:{ label: "Offices",   file: "government.json",title: "Offices & Seats of Power",     icon: "♛", filter: null,
-               blurb: "Sixteen seats of power — who can say yes, and who can say no. Includes the Keeper of the Tally, the Justiciar of the Rune, and the Hand that holds no office at all." },
+               blurb: "Seventeen seats of power — who can say yes, and who can say no. Includes the Keeper of the Tally, the Justiciar of the Rune, the Keeper of the Press, and the Hand that holds no office at all." },
   towns:     { label: "Towns",     file: "towns.json",     title: "Settlements of Alderich",      icon: "⌂", filter: "region",
                blurb: "Sixteen settlements of the named realm — 108,020 souls in the towns of record, every town with its five doors: inn, market, faith, defence. Open the Atlas to see them pinned upon the painted map." },
   peoples:   { label: "Peoples",   file: "peoples.json",   title: "The Peoples of Alderich",      icon: "♟", filter: "region",
@@ -30,13 +32,13 @@ const DATASETS = {
 };
 
 const LIST_KEY = {
-  spells: "spells", monsters: "monsters", artifacts: "artifacts", hearth: "entries",
+  spells: "spells", monsters: "monsters", artifacts: "artifacts", hearth: "entries", press: "entries",
   heroes: "classes", factions: "factions", towns: "towns",
   economy: "commodities", military: "units", government: "offices",
   peoples: "peoples", ruins: "ruins",
 };
 const NAME_KEY = {
-  spells: "name", monsters: "name", artifacts: "name", hearth: "name",
+  spells: "name", monsters: "name", artifacts: "name", hearth: "name", press: "name",
   heroes: "class", factions: "name", towns: "name",
   economy: "name", military: "name", government: "name",
   peoples: "name", ruins: "name",
@@ -112,9 +114,22 @@ const TIMELINE = [
   { moon: "Greenmoon 413", title: "Hearthcross is chartered", dread: false,
     text: "A new hearth-town on the King's Road receives five doors, the Compact Stone and a first Greenmoon Fair. The realm's structured record now holds sixteen settlements and 108,020 souls.",
     href: "../chronicles/the-hearthcross-charter.md", link: "The Hearthcross Charter" },
+  { moon: "Haymoon 413 · Lighting of the Forge", title: "Alderich has its own news", dread: false,
+    text: "Sealed papers informed the Hall but not the realm, so the Council charters the True Word Press: broadsheets weighed twice and entered once, read aloud at seven boards. The far shore calls it the smear press in their telling; Alderich answers by plain attributed telling.",
+    href: "../chronicles/the-true-word-press.md", link: "The True Word Press" },
+  { moon: "Haymoon 413", title: "The First Broadsheet is pinned", dread: true,
+    text: "Issue the First tells the gates Erathor's attributed record — their hour-behind lamp agreed, their charterless guarding-guild talk unweighed, their false gods refused — beside Maren's tally, the sealed third drawer and the Thornwood debt still unpaid.",
+    href: "../chronicles/the-first-broadsheet.md", link: "The First Broadsheet" },
+  { moon: "Haymoon 413", title: "A charge to carry the news whole", dread: false,
+    text: "Carry the First Broadsheet to the Holt, the Lamp Shore, the Last Gate, the Anvil Gate and Hearthcross, read it whole at each board, and bring the witness-roll home sealed as it left.",
+    href: "../chronicles/quest-the-criers-road.md", link: "Quest Scroll: The Crier’s Road" },
 ];
 
 const SCROLLS = [
+  ["the-true-word-press.md", "The True Word Press", "Haymoon 413", "Alderich founds its own news, because sealed papers do not inform a realm; Kerrin of the Quays is Keeper of the Press."],
+  ["the-press-charter.md", "The Press Charter", "Haymoon 413", "Six articles: news entered not rumoured, true gods in the masthead, smear by plain telling, no name spent, copies read aloud, our own debts in the same ink."],
+  ["the-first-broadsheet.md", "The First Broadsheet", "Haymoon 413", "Issue the First — Erathor's record told plain and marked, beside Maren's tally, the sealed drawer and the unpaid Thornwood debt."],
+  ["quest-the-criers-road.md", "Quest Scroll: The Crier’s Road", "Haymoon 413", "Carry the First Broadsheet whole to the Holt, the Lamp Shore, the Last Gate, the Anvil Gate and Hearthcross."],
   ["the-greenmoon-compact.md", "The Greenmoon Compact", "Greenmoon 413", "Five articles join the Hearth Roll, the Drawer Watch, the Keepers, Hearthcross and the Roll of Nine Hearths."],
   ["the-drawer-watch.md", "The Drawer Watch", "Greenmoon 413", "Two keepers at every opening; the third drawer stays sealed and the nine-name leaf is entered as found."],
   ["the-hearthcross-charter.md", "The Hearthcross Charter", "Greenmoon 413", "The sixteenth settlement is chartered with five doors and a first Greenmoon Fair."],
@@ -199,6 +214,10 @@ const QUESTS = [
     charge: "Carry the sealed Greenmoon Compact and the first supplies to Hearthcross. Help the Hearthkeepers open the Greenmoon Fair, and bring back the count of beds, stalls and hearths.",
     price: "Paid in kind from the Ravensbridge barns, a line entered in the Rune of Aldur, and a name spoken at the hearth-fire of Hesta for one who returns with the fair's count whole. Speak no royal name and spend nothing.",
     href: "../chronicles/quest-the-hearthcross-fair.md" },
+  { posted: "Hall of the Sun · Haymoon 413", title: "The Crier’s Road",
+    charge: "Carry the First Broadsheet whole to the Warden's Holt, the Lamp Shore, the Last Gate, the Anvil Gate and Hearthcross. Read it aloud at each board, pin the copies, and bring back the witness-roll sealed as it left, with any found line entered not erased.",
+    price: "Paid in kind out of the Ravensbridge barns, a line entered in the Rune of Aldur, and — for one who returns with the roll whole — a name spoken at the hearth-fire of Hesta. Read whole or not at all; spend nothing; the shut harbour channel stays shut.",
+    href: "../chronicles/quest-the-criers-road.md" },
 ];
 
 let cache = {};          // dataset -> array
@@ -213,7 +232,7 @@ const nav = $("nav"), results = $("results"), searchInput = $("search");
 
 /* ---------- Wing navigation ---------- */
 function switchView(name) {
-  ["home", "codex", "atlas", "crown", "chronicle", "quests"].forEach(v => {
+  ["home", "codex", "atlas", "crown", "chronicle", "quests", "news"].forEach(v => {
     $("view-" + v).classList.toggle("hidden", v !== name);
   });
   document.querySelectorAll("#wings button").forEach(b => b.classList.toggle("active", b.dataset.view === name));
@@ -300,6 +319,7 @@ function tagFor(key, it) {
   if (key === "peoples") return `<span class="tag">${it.region}</span>`;
   if (key === "ruins") return `<span class="tag badge b-Legendary">${it.threatLabel}</span>`;
   if (key === "spells") return `<span class="tag">${it.sphere} · Tier ${it.tier}</span>`;
+  if (key === "press") return `<span class="tag">${it.status}</span>`;
   return "";
 }
 
@@ -349,7 +369,7 @@ function openDetail(key, it, backFn) {
     add("Type", it.type); add("Power", it.power);
     if (it.curse) add("Curse", it.curse);
     add("Lore", it.description);
-  } else if (key === "hearth") {
+  } else if (key === "hearth" || key === "press") {
     add("Type", it.type); add("Keeper", it.keeper); add("Status", it.status);
     add("Charge", it.charge); add("Lore", it.description);
   } else if (key === "heroes") {
@@ -612,8 +632,31 @@ function renderLedger() {
   $("ledger-verdict").textContent = verdict;
 }
 
+/* ---------- The News: True Word Press broadsheets, read live from data/press.json ---------- */
+async function buildNews() {
+  const wrap = $("news-issues");
+  if (!wrap) return;
+  try {
+    const entries = await load("press");
+    const items = entries.filter(e => e.type === "broadsheet item");
+    wrap.innerHTML = "";
+    items.forEach(it => {
+      const card = document.createElement("article");
+      card.className = "news-card";
+      card.innerHTML = `<p class="posted">True Word Press · ${it.keeper}</p><h3>${it.name}</h3><p>${it.description}</p><p class="mark">Mark — ${it.status}</p>`;
+      card.title = "Open in the Press volume";
+      card.style.cursor = "pointer";
+      card.onclick = () => openDetail("press", it, () => switchView("news"));
+      wrap.appendChild(card);
+    });
+  } catch (e) {
+    wrap.innerHTML = "<p class='hint'>The broadsheet could not be read. Serve the repo from its root (python3 -m http.server 8000) so /data resolves.</p>";
+  }
+}
+
 /* ---------- Boot ---------- */
 buildChronicle();
+buildNews();
 buildStats();
 buildAtlas().catch(() => {});
 buildCrownOffices().catch(() => {});
