@@ -5,6 +5,8 @@
 > **⚖ Seedmoon 413 — the answer came back, and it came in two packets.** The far shore wrote figures for our tally and sentences for our seal, and nothing at all as law. The Hall received it under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md), weighed it by [The Assay of the Two Tables](../chronicles/the-assay-of-the-two-tables.md), and opened a charge to walk the stair going down and west: [Quest Scroll: The Foot of the Stair](../chronicles/quest-the-foot-of-the-stair.md).
 >
 > **⚜ Bloommoon 413 — the brotherhood was renewed, not installed.** Talk from the far shore, filed as attributed intelligence in [The Fifth Dossier](../Rival/the-fifth-dossier.md), of a guarding guild to claim the sealed Core was answered at the Festival of Solvar by [The Brotherhood Renewed](../chronicles/the-brotherhood-renewed.md): the oath sworn by the true gods and the Old Ones, the Charter sealed, the Roll opened by name, and a charge to carry the charter to the watches — [Quest Scroll: The Keeper's Seal](../chronicles/quest-the-keepers-seal.md).
+>
+> **🌿 Greenmoon 413 — the realm keeps its own hearth.** The Council of Free Houses opened [The Greenmoon Hearth](../chronicles/the-greenmoon-hearth.md): a Hearth Roll of the Lost for Elowen, Bram and Serrick, a witnessed Drawer Watch in the Spire, and a charge to carry the realm's own count back to Alderhelm — [Quest Scroll: The Hearth Roll](../chronicles/quest-the-hearth-roll.md). The Thornwood debt remains bound and unpaid; remembrance is not pretended to be payment.
 
 The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.
 
@@ -23,6 +25,7 @@ The Codex is the written memory of the realm. Each volume below may be read on i
 - **[Finance of the Crown](finance.md)** — the Treasury tally of Year 412: income, expenditure, bonds, and an empty coin chest.
 - **[The Military of Alderich](military.md)** — Hall Spears, watches, Wardens, hired Iron Brothers, the hearth levy, and the four frontiers.
 - **[Politics of Alderich](politics.md)** — charter and oath, the Council of Free Houses, the seats of power, the laws that bite, and the present crisis.
+- **[The Hearth Roll of the Lost](hearth-roll.md)** — the Greenmoon keeping: the three names, the Drawer Watch, Hearthcross, the Keepers of the Hearth Roll, and the Roll of Nine Hearths.
 
 ## Chronicles and Quest Scrolls
 The scrolls kept in `chronicles/` record the realm's decrees, legends, and open charges:
@@ -61,6 +64,13 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[Quest Scroll: The Foot of the Stair](../chronicles/quest-the-foot-of-the-stair.md)** — Seedmoon 413: the first charge to leave the realm under the Ward as its own clause — walk the far shore's Lantern Road, count the stair going down and west, and set an Alderic lamp at its head.
 - **[The Brotherhood Renewed](../chronicles/the-brotherhood-renewed.md)** — Bloommoon 413: at the Festival of Solvar the brotherhood oath is renewed in the open, the Charter of the Brotherhood of the Sealed Core is sealed, the Roll is opened by name, and talk from the far shore of a guarding guild is answered with a keeping, not a counter-guild.
 - **[Quest Scroll: The Keeper's Seal](../chronicles/quest-the-keepers-seal.md)** — Bloommoon 413: carry the sealed charter to the Holt, the Lamp Shore, the Last Gate and the Hollow Quay, let each keeping enter it, and bring it home sealed as it left.
+- **[The Greenmoon Hearth](../chronicles/the-greenmoon-hearth.md)** — Greenmoon 413: the Council opens a Hearth Roll of the Lost and a witnessed Drawer Watch, and keeps the realm's own debts in view.
+- **[Quest Scroll: The Hearth Roll](../chronicles/quest-the-hearth-roll.md)** — Greenmoon 413: carry the Hearth Roll to the Holt, the Lamp Shore, the Last Gate and the Hearth of Hesta, and bring back the realm's own counts sealed as they left.
+- **[The Greenmoon Compact](../chronicles/the-greenmoon-compact.md)** — Greenmoon 413: five articles joining the Hearth Roll, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths.
+- **[The Drawer Watch](../chronicles/the-drawer-watch.md)** — Greenmoon 413: two keepers at every opening, counts before and after, and the nine-name leaf entered as found rather than explained.
+- **[The Hearthcross Charter](../chronicles/the-hearthcross-charter.md)** — Greenmoon 413: the sixteenth settlement chartered on the King's Road, with five doors and a first Greenmoon Fair.
+- **[Quest Scroll: The Drawer Watch](../chronicles/quest-the-drawer-watch.md)** — Greenmoon 413: count and witness the three drawers without opening the third or striking a name.
+- **[Quest Scroll: The Hearthcross Fair](../chronicles/quest-the-hearthcross-fair.md)** — Greenmoon 413: carry the Compact to Hearthcross and bring back the first fair's count of beds, stalls and hearths.
 
 ## Intelligence Dossiers
 Records gathered beyond the borders of Alderich and kept under guild seal. **Erathor follows false gods, not the true gods of this realm:** everything in `Rival/` is attributed foreign speech, sealed under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md) and never binding in Alderich's law, oaths, or Codex.

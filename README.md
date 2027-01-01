@@ -17,6 +17,10 @@
 
 > **⚜ Bloommoon 413 — the brotherhood was renewed, not installed.** Talk from the far shore, filed as attributed intelligence in [The Fifth Dossier](Rival/the-fifth-dossier.md), of a guarding guild to claim the sealed Core was answered at the Festival of Solvar by [The Brotherhood Renewed](chronicles/the-brotherhood-renewed.md): the oath sworn by the true gods and the Old Ones, the Charter sealed, the Roll opened by name, and a charge to carry the charter to the watches — [Quest Scroll: The Keeper's Seal](chronicles/quest-the-keepers-seal.md). The brotherhood roll that proves the memory seamless is [`tools/brotherhood_roll.py`](tools/brotherhood_roll.py).
 
+> **🌿 Greenmoon 413 — the realm keeps its own hearth.** Alderich opens [The Greenmoon Hearth](chronicles/the-greenmoon-hearth.md): a Hearth Roll of the Lost for Elowen, Bram and Serrick, a witnessed Drawer Watch in the Spire, and a charge to carry the realm's own counts home — [Quest Scroll: The Hearth Roll](chronicles/quest-the-hearth-roll.md). The Thornwood debt remains bound and unpaid; remembrance is not pretended to be payment.
+
+> **🌿 The Greenmoon Compact — a hearth-town and a keeper's roll.** Alderich seals [The Greenmoon Compact](chronicles/the-greenmoon-compact.md): the Hearth Roll of the Lost, the Drawer Watch, the Keepers of the Hearth Roll, **Hearthcross** and the **Roll of Nine Hearths**. The new [Hearth Roll volume](codex/hearth-roll.md) and [`data/hearth.json`](data/hearth.json) keep the names and counts; [The Hearthcross Charter](chronicles/the-hearthcross-charter.md) gives the sixteenth settlement five doors. Charges stand for [The Drawer Watch](chronicles/quest-the-drawer-watch.md) and [The Hearthcross Fair](chronicles/quest-the-hearthcross-fair.md), and [`tools/hearth_roll.py`](tools/hearth_roll.py) checks the keeping.
+
 ---
 
 **Alderich is not a setting described in this repository. This repository _is_ Alderich.**
@@ -38,8 +42,8 @@ Open the **Codex of Alderich** in your browser at
 served from this repo by GitHub Pages. The archive now stands as a small kingdom in itself, in six wings:
 
 - **The Gate** — Alderhelm at dawn, the realm's figures, and doors left ajar
-- **The Codex** — eleven searchable volumes (spells to ruins), filtered and read in full
-- **The Atlas** — fifteen settlements pinned upon the painted map, by region
+- **The Codex** — twelve searchable volumes (spells to ruins), filtered and read in full
+- **The Atlas** — sixteen settlements pinned upon the painted map, by region
 - **Crown & Council** — the seats of power, the laws that bite, and the interactive **Royal Ledger** on the sealed 412 tally
 - **The Chronicle** — the Year 412 Record as a timeline, with every scroll of the archive linked
 - **The Quest Board** — open charges on parchment, price always named

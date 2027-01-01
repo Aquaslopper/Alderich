@@ -50,3 +50,6 @@ jobs:
 
       - name: Prove the brotherhood's memory seamless
         run: python3 tools/brotherhood_roll.py --check --strict
+
+      - name: Prove the Greenmoon keeping
+        run: python3 tools/hearth_roll.py --check

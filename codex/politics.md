@@ -25,10 +25,12 @@ The line of the House, as the tally-books keep it:
 | **The King in the Hall of the Sun** | Aldric IV | Decree of Founding; Stillmoon oath | — (bound by his own oath) |
 | **Council of Free Houses** | Meets at Stillmoon; houses, reeves, chartered orders | Consent of the free houses, hands on the tree-and-crown | Withholding consent to levies, war-taxes, great debts |
 | **Keeper of the Tally** (Aldur clerks) | Tola Renwick | Aldur law; keeper of tally-sticks and hearth-roll | Declining to seal an account it cannot balance |
+| **Keeper of the Hearth Roll** | Bess the Hearthkeeper, with Tola Renwick | The Hearth Roll of the Lost and the memory-books at Hearthcross | Refusing an entry that cannot be balanced; no authority over licences or levies |
 | **Justiciar of the Rune** | Ysolde Mark | The Rune of Aldur; oath-bonds written until kept | Binding the Crown's own debts in the rune |
 | **Marshal of the Hall** | Osric Brant | Muster-law; King's household | Reporting a muster the levy will not answer |
 | **Archmage of the Circle** | Vell | Year 1 charter over the nine spheres; three-drawer Dark seal | Refusing a licence; sealing a working |
 | **High Matron of the Sanctum** | Elira | Care of the soul; templars & witch-hunters | Refusing shrine surrender — or demanding it |
+| **Warden of the Drawer Watch** | Vell and Elira jointly | Witnessing every opening and count of the Spire's licence drawers | Refusing a single-keeper opening; no authority to open the third drawer alone |
 | **Warden of Thornwood** | Cassa | "The land is the law"; cut-and-burn licences | Simply not sending a rider (as at Stillmoon 412) |
 | **Thane of the Embervein** | Borin Stonehand | Clan seal over the deep seam; Highcrag weighing | Sealing the seam the Crown's forges need |
 | **Reeve of the Silverflow** | Marda Toll | River guild charter; tolls and sandbar-names | Closing the river (the Bell's night — or a toll dispute) |
@@ -67,6 +69,14 @@ Six open questions are now the kingdom's politics, and a keeper will notice that
 4. **Who pays the hobgoblins?** Warbands under a grey crown of bone mustered below the Anvil Gate in Bone-moon and returned in Thawmoon with twice-marked iron. Iron and bone were spent by someone. See [The Anvil Gate Muster](../chronicles/the-anvil-gate-muster.md) and [The Western Watch](../chronicles/the-western-watch.md).
 5. **The broken drawer.** Vell's and Elira's names beneath a broken Dark seal. The two greatest offices of the realm are named, together, in a disappearance. *Unresolved.*
 6. **The grey lamp.** Maren refuses Elira; the Sanctum refuses Maren's refusal; the lamp's flame turned west in Thawmoon and the weekly tally goes on beside the new coastal count. A parish dispute is now part of a two-way census kept on both shores. See [The Lamp Ledgers](../chronicles/the-lamp-ledgers.md) and [The Western Watch](../chronicles/the-western-watch.md).
+
+## The Greenmoon Keeping (Greenmoon 413)
+
+The Council of Free Houses opened [The Greenmoon Hearth](../chronicles/the-greenmoon-hearth.md), keeping two of the realm's own accounts in view. **The Hearth Roll of the Lost**, kept by Bess the Hearthkeeper and Tola Renwick, names Elowen, Bram and Serrick with their kin while the three royal blank lines and the 1,800-Crown Rune debt remain unpaid. **The Drawer Watch**, kept jointly by Vell and Elira, requires two keepers at every opening and count of the Spire's drawers; the broken third seal and the nine-name leaf remain *Unresolved*. The charge of [Quest Scroll: The Hearth Roll](../chronicles/quest-the-hearth-roll.md) carries the realm's own counts to the Holt, the Lamp Shore, the Last Gate and the Hearth of Hesta, and brings them home sealed.
+
+### The Compact, Hearthcross and the Nine Hearths
+
+The Greenmoon Compact ([The Greenmoon Compact](../chronicles/the-greenmoon-compact.md)) joins the Hearth Roll, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths. Hearthcross is chartered on the King's Road with five doors and a first Greenmoon Fair ([The Hearthcross Charter](../chronicles/the-hearthcross-charter.md)); its keeping is entered in [Geography](geography.md) and [`data/towns.json`](../data/towns.json). The new civic offices are entered in [`data/government.json`](../data/government.json), and the keeping's structured volume is [`data/hearth.json`](../data/hearth.json). The two new charges — [Quest Scroll: The Drawer Watch](../chronicles/quest-the-drawer-watch.md) and [Quest Scroll: The Hearthcross Fair](../chronicles/quest-the-hearthcross-fair.md) — stand beside the earlier Hearth Roll charge.
 
 ## Wants and Leverages of the Great
 
