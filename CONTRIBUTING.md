@@ -32,11 +32,6 @@ record.
 
 ## The sealed Core
 
-`AGENTS.md` holds the **Axeon Core**, the sealed scripture of the world. Keepers
-do not edit it. Time moves by the chronicle, not by amending the seal: set every
-new turn in `chronicles/`, `codex/`, `Rival/`, `data/`, `site/` and the record
-above, and leave the Core as it was given.
-
 **Only Alderich follows the true gods; Erathor does not.** The rival kingdom
 knows our ink-hand watched it, and its wording is a vector, not merely colour.
 Keep western phrases — *"a name is spent, not borrowed,"* the **Price Law**, the
