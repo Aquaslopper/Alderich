@@ -19,6 +19,8 @@ Relics of the old ages still surface in ruin and crypt. The Circle catalogs them
 - **The Sea-Lord's Sextant** *(Lesser)* — a brass sextant of the old Sea-Lords of Stormreach; it reads the stars and the fate of the sea, and takes one memory of the sea, never returned.
 - **The Rune of Aldur** *(Greater)* — a law-rune of the first clerks of Aldur; it binds an oath written upon it until the oath is kept, and the oath-taker's name is written in the rune until the debt is paid.
 
+- **The Roll of Nine Hearths** *(Greater, Cursed)* — a waxed roll bound with nine hearth-coals, kept at Hearth Roll House, Hearthcross. Read by two keepers of different keepings, it carries every name entered in the Hearth Roll from hearth to hearth without consuming it; each reading aloud takes one memory of home, returned when another keeping reads the roll again. See [The Greenmoon Compact](../chronicles/the-greenmoon-compact.md) and [The Hearth Roll of the Lost](hearth-roll.md).
+
 ![The Far Lantern, brought across the western sea](../assets/far-lantern.png)
 
 > Full records live in [`data/artifacts.json`](../data/artifacts.json).

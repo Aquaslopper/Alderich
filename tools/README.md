@@ -46,6 +46,17 @@ python3 tools/far_shore_register.py --ward --strict    # audit the border of the
 
 `--ward` is the second instrument and the one the Justiciar asked for. [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md) forbids a sentence of Erathor's from standing in binding record unattributed, so the register walks `chronicles/`, `codex/`, `site/` and the root scrolls, lists every line carrying a false-god phrase, and marks whether the line or the leaves about it attribute the speech. `Rival/` is sealed intelligence and exempt by name; `AGENTS.md` is the Core and stands untouched. The audit reports and a keeper decides — with `--strict` it fails a build, which is how the Ward stops being a sentiment.
 
+## The Greenmoon Hearth Roll — [`hearth_roll.py`](hearth_roll.py)
+
+The Greenmoon Compact joins the Hearth Roll of the Lost, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths. This instrument proves that those keepings stand in both the human-readable Codex and the structured record: the three names, the two new offices, the new settlement, the civic faction, the relic and every new chronicle. It does not decide whether the Crown has paid its debt; it proves that the keeping was entered in every drawer that must carry it.
+
+```bash
+python3 tools/hearth_roll.py                 # report the keeping
+python3 tools/hearth_roll.py --check         # exit 1 on a gap
+```
+
+The state in [`hearth_roll.json`](hearth_roll.json) names what must be present. A keeper runs `--check` before a turn; [`.github/workflows/ward.yml`](https://github.com/Aquaslopper/Alderich/blob/main/.github/workflows/ward.yml) runs it with the other wards.
+
 ## The Ward of Links — [`ward_of_links.py`](ward_of_links.py)
 
 *What is written holds* — and a link that opens on nothing is the opposite of that. The living Codex links outward into the scrolls it displays, so a door can be true in the repository and broken on the water for want of a folder in the Pages artifact. This ward walks every door in `site/` and in every scroll, twice: against the shelves as kept, and against a built artifact as a traveller actually opens it.

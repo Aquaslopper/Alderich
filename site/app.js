@@ -9,6 +9,8 @@ const DATASETS = {
                blurb: "Beasts of field and forest, the goblinkin, the walking dead of the Mournlands, and things older than the Crown. Threats are catalogued, not exaggerated." },
   artifacts: { label: "Artifacts", file: "artifacts.json", title: "Artifacts of Power",           icon: "⚷", filter: "tier",
                blurb: "Relics catalogued by tier — Lesser, Greater, Legendary. Every one of them wants something; the curse column is where the truth lives." },
+  hearth:    { label: "Hearth Roll", file: "hearth.json", title: "The Hearth Roll of the Lost",   icon: "🕯", filter: "type",
+               blurb: "The Greenmoon keeping — the three names, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths." },
   heroes:    { label: "Heroes",    file: "heroes.json",    title: "Heroes of the Realm",          icon: "⚔", filter: "sphere",
                blurb: "The old vocations and the later callings — knights, paladins, witch-hunters, mariners, runescribes. Each class is bound to a sphere and an oath." },
   factions:  { label: "Factions",  file: "factions.json",  title: "Factions & Houses",            icon: "⚑", filter: "type",
@@ -18,9 +20,9 @@ const DATASETS = {
   military:  { label: "Military",  file: "military.json",  title: "The Military of Alderich",     icon: "♜", filter: "region",
                blurb: "Eleven forces held together by charter and contract: who holds each gate, what they are paid, and who they actually answer to." },
   government:{ label: "Offices",   file: "government.json",title: "Offices & Seats of Power",     icon: "♛", filter: null,
-               blurb: "Fourteen seats of power — who can say yes, and who can say no. Includes the Keeper of the Tally, the Justiciar of the Rune, and the Hand that holds no office at all." },
+               blurb: "Sixteen seats of power — who can say yes, and who can say no. Includes the Keeper of the Tally, the Justiciar of the Rune, and the Hand that holds no office at all." },
   towns:     { label: "Towns",     file: "towns.json",     title: "Settlements of Alderich",      icon: "⌂", filter: "region",
-               blurb: "Fifteen settlements of the named realm — 106,220 souls in the towns of record, every town with its five doors: inn, market, faith, defence. Open the Atlas to see them pinned upon the painted map." },
+               blurb: "Sixteen settlements of the named realm — 108,020 souls in the towns of record, every town with its five doors: inn, market, faith, defence. Open the Atlas to see them pinned upon the painted map." },
   peoples:   { label: "Peoples",   file: "peoples.json",   title: "The Peoples of Alderich",      icon: "♟", filter: "region",
                blurb: "Eight peoples by hearth, charter and custom — free houses, embervein clans, wardens, boatmen, lamp-shore folk, and the dead of the Mournlands, who remain a constituency." },
   ruins:     { label: "Ruins",     file: "ruins.json",     title: "Ruins & Endangered Places",    icon: "☠", filter: "region",
@@ -28,13 +30,13 @@ const DATASETS = {
 };
 
 const LIST_KEY = {
-  spells: "spells", monsters: "monsters", artifacts: "artifacts",
+  spells: "spells", monsters: "monsters", artifacts: "artifacts", hearth: "entries",
   heroes: "classes", factions: "factions", towns: "towns",
   economy: "commodities", military: "units", government: "offices",
   peoples: "peoples", ruins: "ruins",
 };
 const NAME_KEY = {
-  spells: "name", monsters: "name", artifacts: "name",
+  spells: "name", monsters: "name", artifacts: "name", hearth: "name",
   heroes: "class", factions: "name", towns: "name",
   economy: "name", military: "name", government: "name",
   peoples: "name", ruins: "name",
@@ -95,9 +97,31 @@ const TIMELINE = [
   { moon: "Bloommoon 413", title: "A charge to carry the charter home", dread: false,
     text: "Carry the sealed Charter of the Brotherhood to the Warden’s Holt, the Lamp Shore, the Last Gate and the Hollow Quay, let each keeping enter it, and bring it home sealed as it left — weighed twice, entered once, and entered, not erased, if it is written in.",
     href: "../chronicles/quest-the-keepers-seal.md", link: "Quest Scroll: The Keeper’s Seal" },
+  { moon: "Greenmoon 413", title: "The realm keeps its own hearth", dread: false,
+    text: "The Council of Free Houses opens a Hearth Roll of the Lost for Elowen, Bram and Serrick, and a Drawer Watch with Vell and Elira. The Thornwood debt remains bound and unpaid; remembrance is not pretended to be payment.",
+    href: "../chronicles/the-greenmoon-hearth.md", link: "The Greenmoon Hearth" },
+  { moon: "Greenmoon 413", title: "A charge to the realm’s own keepings", dread: false,
+    text: "Carry the Hearth Roll to the Warden’s Holt, the Lamp Shore, the Last Gate and the Hearth of Hesta. Bring back the realm’s own counts, sealed as they left and witnessed at both ends.",
+    href: "../chronicles/quest-the-hearth-roll.md", link: "Quest Scroll: The Hearth Roll" },
+  { moon: "Greenmoon 413", title: "The Greenmoon Compact is sealed", dread: false,
+    text: "Five articles join the Hearth Roll, the Drawer Watch, the Keepers of the Hearth Roll, Hearthcross and the Roll of Nine Hearths. The Thornwood debt remains bound and unpaid.",
+    href: "../chronicles/the-greenmoon-compact.md", link: "The Greenmoon Compact" },
+  { moon: "Greenmoon 413", title: "The Drawer Watch keeps the count", dread: true,
+    text: "Vell and Elira put two keepers at every opening of the Spire's licence drawers. The third seal remains broken and the nine-name leaf remains unclaimed; the watch enters what it finds without erasing it.",
+    href: "../chronicles/the-drawer-watch.md", link: "The Drawer Watch" },
+  { moon: "Greenmoon 413", title: "Hearthcross is chartered", dread: false,
+    text: "A new hearth-town on the King's Road receives five doors, the Compact Stone and a first Greenmoon Fair. The realm's structured record now holds sixteen settlements and 108,020 souls.",
+    href: "../chronicles/the-hearthcross-charter.md", link: "The Hearthcross Charter" },
 ];
 
 const SCROLLS = [
+  ["the-greenmoon-compact.md", "The Greenmoon Compact", "Greenmoon 413", "Five articles join the Hearth Roll, the Drawer Watch, the Keepers, Hearthcross and the Roll of Nine Hearths."],
+  ["the-drawer-watch.md", "The Drawer Watch", "Greenmoon 413", "Two keepers at every opening; the third drawer stays sealed and the nine-name leaf is entered as found."],
+  ["the-hearthcross-charter.md", "The Hearthcross Charter", "Greenmoon 413", "The sixteenth settlement is chartered with five doors and a first Greenmoon Fair."],
+  ["quest-the-drawer-watch.md", "Quest Scroll: The Drawer Watch", "Greenmoon 413", "Count and witness the three drawers. Do not open the third or strike a name."],
+  ["quest-the-hearthcross-fair.md", "Quest Scroll: The Hearthcross Fair", "Greenmoon 413", "Carry the Compact to Hearthcross and bring back the first fair's count of beds, stalls and hearths."],
+  ["the-greenmoon-hearth.md", "The Greenmoon Hearth", "Greenmoon 413", "The Council opens a Hearth Roll of the Lost and a Drawer Watch, keeping Alderich's own debts in view."],
+  ["quest-the-hearth-roll.md", "Quest Scroll: The Hearth Roll", "Greenmoon 413", "Carry the Hearth Roll to the Holt, the Lamp Shore, the Last Gate and the Hearth of Hesta. Bring the counts home sealed."],
   ["the-brotherhood-renewed.md", "The Brotherhood Renewed", "Bloommoon 413", "At the Festival of Solvar the brotherhood oath is renewed in the open; the Charter is sealed and the Roll opened by name."],
   ["quest-the-keepers-seal.md", "Quest Scroll: The Keeper’s Seal", "Bloommoon 413", "Carry the sealed charter to the Holt, the Lamp Shore, the Last Gate and the Hollow Quay. Bring it home sealed."],
   ["the-figures-from-aurenhold.md", "The Figures from Aurenhold", "Seedmoon 413", "Erathor's answer comes east in two packets: figures for the tally, sentences for the seal."],
@@ -163,6 +187,18 @@ const QUESTS = [
     charge: "Carry the sealed Charter of the Brotherhood of the Sealed Core to the Warden’s Holt, the Lamp Shore, the Last Gate and the Hollow Quay. Let each keeping enter it with its count, and bring the copy home sealed as it left, with every hand that held it named.",
     price: "Paid in kind out of the Ravensbridge barns, a line entered in the Rune of Aldur, and — for one who returns with the seal whole — a brother’s name spoken at the Festival of Solvar or the hearth-fire of Hesta. Speak no royal name, spend nothing, and bring back figures: the Ward and the Charter travel with you.",
     href: "../chronicles/quest-the-keepers-seal.md" },
+  { posted: "Hall of the Sun · Greenmoon 413", title: "The Hearth Roll",
+    charge: "Carry the Hearth Roll of the Lost to the Warden’s Holt, the Lamp Shore, the Last Gate and the Hearth of Hesta. Let each keeping enter its count, and bring the roll home sealed as it left, with every hand that held it named.",
+    price: "Paid in kind out of the Ravensbridge barns, a line entered in the Rune of Aldur, and — for one who returns with the roll whole — a name spoken at the hearth-fire of Hesta. Speak no royal name, spend nothing, and bring back figures: what is found written is entered, not erased.",
+    href: "../chronicles/quest-the-hearth-roll.md" },
+  { posted: "Spire of the Circle · Greenmoon 413", title: "The Drawer Watch",
+    charge: "Go to the Spire with two keepers, count the three licence drawers, witness their seals, and transcribe the nine-name leaf exactly as you find it. Do not open the third drawer and do not strike a name.",
+    price: "Paid in kind from the Ravensbridge barns, a line entered in the Rune of Aldur, and a name spoken at the hearth-fire of Hesta for one who returns with the count whole. The Hall will not pay for an opening it did not witness.",
+    href: "../chronicles/quest-the-drawer-watch.md" },
+  { posted: "Hall of the Sun · Greenmoon 413", title: "The Hearthcross Fair",
+    charge: "Carry the sealed Greenmoon Compact and the first supplies to Hearthcross. Help the Hearthkeepers open the Greenmoon Fair, and bring back the count of beds, stalls and hearths.",
+    price: "Paid in kind from the Ravensbridge barns, a line entered in the Rune of Aldur, and a name spoken at the hearth-fire of Hesta for one who returns with the fair's count whole. Speak no royal name and spend nothing.",
+    href: "../chronicles/quest-the-hearthcross-fair.md" },
 ];
 
 let cache = {};          // dataset -> array
@@ -313,6 +349,9 @@ function openDetail(key, it, backFn) {
     add("Type", it.type); add("Power", it.power);
     if (it.curse) add("Curse", it.curse);
     add("Lore", it.description);
+  } else if (key === "hearth") {
+    add("Type", it.type); add("Keeper", it.keeper); add("Status", it.status);
+    add("Charge", it.charge); add("Lore", it.description);
   } else if (key === "heroes") {
     add("Sphere", it.sphere); add("Oath", it.oath);
     add("Starting Spells", (it.startingSpells || []).map(id => spellNames[id] || id).join(", "));

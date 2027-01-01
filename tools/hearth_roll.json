@@ -1,0 +1,25 @@
+{
+  "roll": "The Hearth Roll and the Drawer Watch",
+  "keeper": "Bess the Hearthkeeper and Tola Renwick",
+  "turn": "Greenmoon 413",
+  "required_names": [
+    "Elowen of the Holt",
+    "Bram the Tracker",
+    "Serrick the Ford-Keeper"
+  ],
+  "required_offices": [
+    "keeper-hearth-roll",
+    "warden-drawer-watch"
+  ],
+  "required_town": "hearthcross",
+  "required_faction": "hearth-roll-keepers",
+  "required_artifact": "roll-of-nine-hearths",
+  "required_chronicles": [
+    "chronicles/the-greenmoon-compact.md",
+    "chronicles/the-drawer-watch.md",
+    "chronicles/the-hearthcross-charter.md",
+    "chronicles/quest-the-drawer-watch.md",
+    "chronicles/quest-the-hearthcross-fair.md"
+  ],
+  "note": "A keeper runs --check before a turn. A missing name, office, town, faction, relic or chronicle is a gap in the Greenmoon keeping; the roll reports, and a keeper mends the drawer or signs the record."
+}
