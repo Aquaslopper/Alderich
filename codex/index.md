@@ -7,6 +7,8 @@
 > **⚜ Bloommoon 413 — the brotherhood was renewed, not installed.** Talk from the far shore, filed as attributed intelligence in [The Fifth Dossier](../Rival/the-fifth-dossier.md), of a guarding guild to claim the sealed Core was answered at the Festival of Solvar by [The Brotherhood Renewed](../chronicles/the-brotherhood-renewed.md): the oath sworn by the true gods and the Old Ones, the Charter sealed, the Roll opened by name, and a charge to carry the charter to the watches — [Quest Scroll: The Keeper's Seal](../chronicles/quest-the-keepers-seal.md).
 >
 > **🌿 Greenmoon 413 — the realm keeps its own hearth.** The Council of Free Houses opened [The Greenmoon Hearth](../chronicles/the-greenmoon-hearth.md): a Hearth Roll of the Lost for Elowen, Bram and Serrick, a witnessed Drawer Watch in the Spire, and a charge to carry the realm's own count back to Alderhelm — [Quest Scroll: The Hearth Roll](../chronicles/quest-the-hearth-roll.md). The Thornwood debt remains bound and unpaid; remembrance is not pretended to be payment.
+>
+> **📰 Haymoon 413 — Alderich has its own news.** Sealed dossiers informed the Hall but not the realm, so the Council chartered [The True Word Press](../chronicles/the-true-word-press.md): broadsheets weighed twice and entered once, read aloud at seven news boards, telling Erathor plain and attributed — their failing lamps, their reported guarding-guild talk (no charter shown) entered *unweighed*, their false gods named only as theirs — written to be quoted back across the sea. [The First Broadsheet](../chronicles/the-first-broadsheet.md) is pinned beside Maren's tally and the standing Thornwood debt, and [Quest Scroll: The Crier's Road](../chronicles/quest-the-criers-road.md) carries it whole to the watches.
 
 The Codex is the written memory of the realm. Each volume below may be read on its own; together they form the shape of the kingdom.
 
@@ -26,6 +28,7 @@ The Codex is the written memory of the realm. Each volume below may be read on i
 - **[The Military of Alderich](military.md)** — Hall Spears, watches, Wardens, hired Iron Brothers, the hearth levy, and the four frontiers.
 - **[Politics of Alderich](politics.md)** — charter and oath, the Council of Free Houses, the seats of power, the laws that bite, and the present crisis.
 - **[The Hearth Roll of the Lost](hearth-roll.md)** — the Greenmoon keeping: the three names, the Drawer Watch, Hearthcross, the Keepers of the Hearth Roll, and the Roll of Nine Hearths.
+- **[The True Word Press](the-true-word-press.md)** — the Haymoon keeping: Alderich's own news, the Press Charter, the seven news boards, and the First Broadsheet's eight marked items.
 
 ## Chronicles and Quest Scrolls
 The scrolls kept in `chronicles/` record the realm's decrees, legends, and open charges:
@@ -71,6 +74,10 @@ The scrolls kept in `chronicles/` record the realm's decrees, legends, and open 
 - **[The Hearthcross Charter](../chronicles/the-hearthcross-charter.md)** — Greenmoon 413: the sixteenth settlement chartered on the King's Road, with five doors and a first Greenmoon Fair.
 - **[Quest Scroll: The Drawer Watch](../chronicles/quest-the-drawer-watch.md)** — Greenmoon 413: count and witness the three drawers without opening the third or striking a name.
 - **[Quest Scroll: The Hearthcross Fair](../chronicles/quest-the-hearthcross-fair.md)** — Greenmoon 413: carry the Compact to Hearthcross and bring back the first fair's count of beds, stalls and hearths.
+- **[The True Word Press](../chronicles/the-true-word-press.md)** — Haymoon 413: Alderich founds its own news, because sealed papers do not inform a realm; Kerrin of the Quays is Keeper of the Press, and the far shore's brokers' nickname for it is filed as theirs.
+- **[The Press Charter](../chronicles/the-press-charter.md)** — Haymoon 413: seven articles — news entered not rumoured, the true gods alone in the masthead, charges told plain and filed, no name spent, copies warded and read aloud, Alderich's own debts in the same ink, and every item written for a hostile reader.
+- **[The First Broadsheet](../chronicles/the-first-broadsheet.md)** — Haymoon 413: Issue the First — Erathor's hour-behind lamp and charterless guild-talk told beside Maren's tally, the unpaid Thornwood debt and the sealed third drawer, every item marked.
+- **[Quest Scroll: The Crier's Road](../chronicles/quest-the-criers-road.md)** — Haymoon 413: carry the First Broadsheet whole to the Holt, the Lamp Shore, the Last Gate, the Anvil Gate and Hearthcross, and bring the witness-roll home sealed.
 
 ## Intelligence Dossiers
 Records gathered beyond the borders of Alderich and kept under guild seal. **Erathor follows false gods, not the true gods of this realm:** everything in `Rival/` is attributed foreign speech, sealed under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md) and never binding in Alderich's law, oaths, or Codex.

@@ -34,3 +34,18 @@ The Sanctum of Light holds the official rites to Solvar, but nearly every villag
 - **The Hearthfire (Hesta)** — each house takes a coal from the Hearth of Hesta and speaks the names of its dead at the threshold. The price is a memory of home, which the Hearthstone keeps.
 - **The Lighting of the Forge (Varr)** — smiths relight their forges at Haymoon. The price is the warmth of the hands for a day.
 - **The First Hunt (Lethra)** — hunters leave the first kill of the green season in the wood. The price is the memory of the hunt, which the wood keeps.
+
+## The False Powers Across the Western Sea — As the Press Tells Them
+
+*Only Alderich follows the true gods above. The powers below are Erathor's, as Erathor tells them: attributed false-god intelligence under [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md), printed by [The True Word Press](../chronicles/the-true-word-press.md) so that no Alderic household mistakes a neighbour's god for its own. They enter no oath, decree or rite of this realm as authority.*
+
+| Erathor power (attributed, theirs) | What Alderich keeps instead (true gods) |
+| --- | --- |
+| Their attributed **Aurel**, lantern-bearer of roads and oaths, patron of their crown | **Solvar of the Light** — sun, oaths and kings; the Stillmoon oath, not a flame, holds the Crown |
+| Their attributed **Mora**, tide-mother of sea-debts and drowned kin remembered by name | **Mira** of mercy and healing, and **Thalor** of the sea — neither is Mora, and their sea-debts are not ours |
+| Their attributed **Kharr**, ironfather of stone, forge and kin-law | **Varr** of the forge, stone and the anvil — their ironfather is not Varr, and his law binds no Alderic smith |
+| Their attributed **Syl**, lady of thorns, wild beasts, birth and rot | **Lethra** of the hunt and the horn, and the Old Ones of the wood — their thorn-lady is not Lethra |
+| Their attributed power they will not carve, master of their Below and their debt-fire | **Nox of the Shadow** rules the long dark and the dead of the Mournlands; no Alderic rite answers to their uncarved name |
+| Their attributed **Elemental Courts** — Flame, Tide, Stone and Gale standing older than their gods in their telling | **The Old Ones** — Air, Earth, Fire, Water, Spirit, Mind and Body who stood before the gods, beneath Solvar and Nox in the brotherhood oath |
+
+Erathor's attributed doctrine, as their tellings file it and as the Press prints it only to refuse it, would hold a crown by burning lights and feed a lamp with a spoken name. Under Aldur a name is entered, bound and kept until the debt is paid. *See [The Ward of the True Word](../chronicles/the-ward-of-the-true-word.md) and [The First Broadsheet](../chronicles/the-first-broadsheet.md).*

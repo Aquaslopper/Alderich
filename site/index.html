@@ -118,6 +118,19 @@
             <span class="posted">16 settlements · 108,020 souls · the Thornwood debt remains unpaid</span>
           </div>
         </section>
+
+        <section class="proclamation answered" aria-label="The True Word Press">
+          <p class="eyebrow">Haymoon 413 &middot; Lighting of the Forge &middot; Alderhelm &amp; the Hollow Quay</p>
+          <h2>📰 Alderich has its own news: the True Word Press</h2>
+          <p class="proclamation-to">Sealed papers informed the Hall — <b>they did not inform the realm</b>. Erathor's tellings counted our grey lamps at Gullhaven while our own households heard only rumour.</p>
+          <blockquote>“Written for the hostile reader: print the filed record, attributed and marked, headlines claiming no more than their marks carry — and add no charge the record cannot file.” — <a href="../chronicles/the-press-charter.md">The Press Charter</a></blockquote>
+          <p>By Solvar, Nox, Aldur, Mira, Thalor, Hesta, Varr and Lethra, and the Old Ones before the gods, the Council charters <b>the True Word Press</b> under Keeper <b>Kerrin of the Quays</b> with Tola Renwick weighing every figure. <a href="../chronicles/the-first-broadsheet.md">The First Broadsheet</a> tells the gates Erathor's attributed record — their hour-behind lamp <em>agreed</em>, their charterless guarding-guild talk <em>unweighed</em>, their false gods named only as theirs and <em>refused</em> — beside Maren's tally and the Thornwood debt still unpaid. <a href="../chronicles/quest-the-criers-road.md">Quest Scroll: The Crier’s Road</a> carries it whole to the watches.</p>
+          <div class="proclamation-actions">
+            <button class="btn btn-gold btn-small" data-view="news">Read the News →</button>
+            <a class="btn btn-ghost btn-small" href="../chronicles/the-first-broadsheet.md">The First Broadsheet</a>
+            <span class="posted">Read aloud and pinned at seven boards — and written to be pinned at Gullhaven and quoted back</span>
+          </div>
+        </section>
         <section class="hero">
           <img src="../assets/web/alderhelm-gate.jpg" alt="Alderhelm, the white-stone capital beneath the Hill of Crowns, with the Spire of the Circle" />
           <div class="hero-veil"></div>
@@ -138,7 +151,7 @@
         <section class="stats" aria-label="The realm in figures">
           <div class="stat"><b id="stat-years">412</b><span>years of the Crown</span></div>
           <div class="stat"><b id="stat-souls">108,020</b><span>souls in the named towns</span></div>
-          <div class="stat"><b id="stat-volumes">12</b><span>volumes of the Codex</span></div>
+          <div class="stat"><b id="stat-volumes">13</b><span>volumes of the Codex</span></div>
           <div class="stat"><b id="stat-tally">0 Cr</b><span>in the coin chest, Stillmoon 412</span></div>
         </section>
 
@@ -167,6 +180,11 @@
             <img src="../assets/web/far-lantern.jpg" alt="The Far Lantern, burning without oil upon the quay" loading="lazy" />
             <div class="feature-body"><h3>Relics &amp; Dread</h3><p>The Iron Crown lost, the Grey Lamp adrift, a lantern from a dying kingdom leaning south at dusk. Every relic wants something.</p>
             <button class="btn btn-small" data-open="artifacts">Catalogue the Relics</button></div>
+          </article>
+          <article class="feature">
+            <img src="../assets/web/council-hall.jpg" alt="The Hall of the Sun, seat of the Council that chartered the Press" loading="lazy" />
+            <div class="feature-body"><h3>The News</h3><p>Alderich's own broadsheet since Haymoon 413 — Erathor's record told plain, attributed and marked, beside our own unpaid debts.</p>
+            <button class="btn btn-small" data-view="news">Read the First Broadsheet</button></div>
           </article>
         </section>
 
@@ -307,6 +325,30 @@
         <h3 class="section-title">Scrolls of the Archive</h3>
         <p class="hint">Every chronicle in <code>chronicles/</code>, newest first. The full record lives in the repository. The public broadside <a href="../OPEN-LETTER.md">An Open Letter from the Hall of the Sun</a> stands at the front door of the archive and was sent west to Gullhaven.</p>
         <div id="scrolls" class="scroll-grid"></div>
+      </div>
+
+      <!-- ================= THE NEWS ================= -->
+      <div id="view-news" class="view hidden">
+        <p class="eyebrow">Haymoon 413 &middot; Press-House, Alderhelm &middot; Hollow Quay Desk</p>
+        <h2>📰 The True Word Press</h2>
+        <p class="blurb">Alderich's own news, read aloud at the boards before pinning. Every count from beyond the sea is
+           weighed twice and entered once — <b><em>agreed</em></b>, <b><em>unweighed</em></b> or <b><em>refused</em></b> — and Erathor's
+           sentences stand as theirs, attributed in the same item, never as Alderic law. Under Aldur no name is spent:
+           every name entered stands bound until the debt is paid.</p>
+        <div id="news-issues" class="news-grid"><p class="hint">Summoning the broadsheet… Serve the repo from its root so <code>/data</code> resolves.</p></div>
+        <h3 class="section-title">The Seven Boards</h3>
+        <p class="hint">Alderhelm Gate &middot; Hollow Quay &middot; Lamp Shore &middot; Warden's Holt &middot; Last Gate &middot; Anvil Gate &middot; Hearthcross —
+           copies sail west aboard the <em>Grey Gull</em> to the board at the <em>Gull &amp; Anchor</em>.</p>
+        <section class="quest-note">
+          <img src="../assets/web/council-hall.jpg" alt="The Council of Free Houses, which chartered the Press" loading="lazy" />
+          <div><h3>Written for a Hostile Reader</h3><p>The rival shore will pin this sheet beside its board at Gullhaven and quote it back looking for an overclaim — so it prints only the filed record: their
+             hour-behind lamp beside their blank next page, their reported guild-talk (no charter shown) beside the brotherhood's finding that a guard is not a keeping —
+             and Alderich's own unpaid Thornwood debt in the same ink, printed at home first. A standing reply box invites a disputed figure or a shown charter to be weighed in the next issue. Read the founding, the charter and the sheet itself:</p>
+             <a class="btn btn-small" href="../chronicles/the-true-word-press.md">The True Word Press</a>
+             <a class="btn btn-small" href="../chronicles/the-press-charter.md">The Press Charter</a>
+             <a class="btn btn-small" href="../chronicles/the-first-broadsheet.md">The First Broadsheet</a>
+             <a class="btn btn-small" href="../chronicles/quest-the-criers-road.md">The Crier's Road</a></div>
+        </section>
       </div>
 
       <!-- ================= QUEST BOARD ================= -->
